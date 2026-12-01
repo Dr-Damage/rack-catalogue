@@ -2930,5 +2930,96 @@
     "prefix": "DC In"
    }
   ]
+ },
+ {
+  "id": "ross-rcp-nk1",
+  "manufacturer": "Ross Video",
+  "partNumber": "RCP-NK1",
+  "name": "RCP-NK1 40-button router control panel",
+  "family": "NK",
+  "category": "control",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Ross RCP-NK1 product page",
+  "productUrl": "https://www.rossvideo.com/products/routing-systems/rcp-nk1/",
+  "notes": "1RU, 2.8 cm deep. 40 programmable LED-backlit keys (32 + 8) as cut-bus, multi-cutbus or menu-driven source/destination panel; up to 8 levels across 16 breakaways, 48 sources or destinations with shift. Phantom-powered from the T-Bus, so no power inlet. Can mount on the front of an NK-16 router. Check: T-Bus connector count (2 RJ45 for loop-through assumed).",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "T-Bus"
+   }
+  ]
+ },
+ {
+  "id": "ross-rcp-qe18",
+  "manufacturer": "Ross Video",
+  "partNumber": "RCP-QE18",
+  "name": "RCP-QE18 18-key LCD router control panel",
+  "family": "NK",
+  "category": "control",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Ross RCP-QE product page",
+  "productUrl": "https://www.rossvideo.com/products/routing-systems/rcp-qe/",
+  "notes": "1RU, 4.4 cm deep. 18 colour backlit graphic LCD keys plus 8 programmable function keys, menu-driven or single-key source/destination switching with categories; Ethernet control with primary and backup addresses (Ultricore / NK). Universal external supply included (spare: NK-5V2A). Check: rear connector counts (page lists features, not counts).",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Ethernet"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "DC locking",
+    "count": 1,
+    "prefix": "DC In"
+   }
+  ]
+ },
+ {
+  "id": "ross-rcp-qe36",
+  "manufacturer": "Ross Video",
+  "partNumber": "RCP-QE36",
+  "name": "RCP-QE36 36-key LCD router control panel",
+  "family": "NK",
+  "category": "control",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Ross RCP-QE product page",
+  "productUrl": "https://www.rossvideo.com/products/routing-systems/rcp-qe/",
+  "notes": "1RU, 4.4 cm deep. 36 colour backlit graphic LCD keys plus 8 programmable function keys, menu-driven or single-key source/destination switching with categories; Ethernet control with primary and backup addresses (Ultricore / NK). Universal external supply included (spare: NK-5V2A). Check: rear connector counts (page lists features, not counts).",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Ethernet"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "DC locking",
+    "count": 1,
+    "prefix": "DC In"
+   }
+  ]
  }
 ]

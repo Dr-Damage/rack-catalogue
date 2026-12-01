@@ -228,6 +228,21 @@ for ru in (2, 4):
         ' Check: connector counts (page lists features, not counts).',
         'Ross Ultritouch specifications page', UT, verified=False, full=False)
 
+# Router control panels (NK and Ultrix). Ross product pages, 2026-12-01.
+add('rcp-nk1', 'RCP-NK1', 'RCP-NK1 40-button router control panel', 'NK', 'control', 1,
+    [R('io', 'Other', 'RJ45', 2, 'T-Bus')],
+    '1RU, 2.8 cm deep. 40 programmable LED-backlit keys (32 + 8) as cut-bus, multi-cutbus or menu-driven source/destination panel; '
+    'up to 8 levels across 16 breakaways, 48 sources or destinations with shift. Phantom-powered from the T-Bus, so no power inlet. '
+    'Can mount on the front of an NK-16 router. Check: T-Bus connector count (2 RJ45 for loop-through assumed).',
+    'Ross RCP-NK1 product page', 'https://www.rossvideo.com/products/routing-systems/rcp-nk1/', verified=False, full=False)
+for keys in (18, 36):
+    add(f'rcp-qe{keys}', f'RCP-QE{keys}', f'RCP-QE{keys} {keys}-key LCD router control panel', 'NK', 'control', 1,
+        [R('io', 'Ethernet', 'RJ45', 1, 'Ethernet'), R('in', 'Power', 'DC locking', 1, 'DC In')],
+        f'1RU, 4.4 cm deep. {keys} colour backlit graphic LCD keys plus 8 programmable function keys, menu-driven or single-key '
+        'source/destination switching with categories; Ethernet control with primary and backup addresses (Ultricore / NK). '
+        'Universal external supply included (spare: NK-5V2A). Check: rear connector counts (page lists features, not counts).',
+        'Ross RCP-QE product page', 'https://www.rossvideo.com/products/routing-systems/rcp-qe/', verified=False, full=False)
+
 ids = [m['id'] for m in M]; assert len(ids) == len(set(ids))
 json.dump(M, open(OUT, 'w'), indent=1)
 print(len(M), 'entries ->', os.path.abspath(OUT))

@@ -10,25 +10,57 @@
   "widthCols": 12,
   "fullDepth": false,
   "verified": false,
-  "source": "Tieline Gateway product page; Tieline G5/G6 codec comparison v10 (May 2026)",
+  "source": "Tieline Gateway product page and rear-panel photo; Tieline G5/G6 codec comparison v10 (May 2026)",
   "productUrl": "https://www.tieline.com/gateway/",
-  "notes": "1RU, 300 mm deep plus connectors, 4 kg. Up to 16 stereo / 32 mono codec streams (Gateway 16, TLR6200-16; the Gateway 8, TLR6200-8, is the same chassis licensed for 8 stereo streams). 8 analog and 16 AES3 channels in and out on RJ45, dual AoIP ports (AES67, ST 2110-30, ST 2022-7, Livewire+, RAVENNA; Dante or WheatNet-IP by option card), dual Gigabit LAN with automatic redundancy (SmartStream Plus), 16 GPIO on the Control Port, dual internal PSUs with two IEC inlets, front LCD, meters and keypad. Check: how many RJ45 sockets carry the analog and AES3 channels, and the Control Port (GPIO) connector type; the maker lists channel counts, not sockets.",
+  "notes": "1RU, 300 mm deep plus connectors, 4 kg. Up to 16 stereo / 32 mono codec streams (Gateway 16, TLR6200-16; the Gateway 8, TLR6200-8, is the same chassis licensed for 8 stereo streams). Dual AoIP ports (AES67, ST 2110-30, ST 2022-7, Livewire+, RAVENNA; Dante or WheatNet-IP by option card), dual Gigabit LAN with automatic redundancy (SmartStream Plus), 16 GPIO on the Control Ports, two sync BNCs, dual internal PSUs with two IEC inlets, front LCD, meters and keypad. Rear connectors counted from the rear-panel photos on the Tieline product pages (2026-12-01). Check: which RJ45 sockets you use for analog versus AES3 (each is switchable per channel pair).",
   "portGroups": [
    {
     "face": "rear",
-    "dir": "io",
+    "dir": "in",
     "type": "Analog audio",
     "connector": "RJ45",
-    "count": 2,
-    "prefix": "Analog I/O"
+    "count": 4,
+    "prefix": "Analog/AES3 In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "AES/EBU",
+    "connector": "RJ45",
+    "count": 4,
+    "prefix": "AES3 In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "RJ45",
+    "count": 4,
+    "prefix": "Analog/AES3 Out"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "AES/EBU",
+    "connector": "RJ45",
+    "count": 4,
+    "prefix": "AES3 Out"
    },
    {
     "face": "rear",
     "dir": "io",
-    "type": "AES/EBU",
-    "connector": "RJ45",
+    "type": "Reference",
+    "connector": "BNC",
     "count": 2,
-    "prefix": "AES3 I/O"
+    "prefix": "Sync IO"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "DB25",
+    "count": 2,
+    "prefix": "Control Port IO"
    },
    {
     "face": "rear",
@@ -44,15 +76,7 @@
     "type": "Ethernet",
     "connector": "RJ45",
     "count": 2,
-    "prefix": "LAN (WAN)"
-   },
-   {
-    "face": "rear",
-    "dir": "io",
-    "type": "Other",
-    "connector": "Other",
-    "count": 1,
-    "prefix": "Control Port (16 GPIO)"
+    "prefix": "LAN"
    },
    {
     "face": "rear",
@@ -64,11 +88,27 @@
    },
    {
     "face": "rear",
+    "dir": "io",
+    "type": "RS-232",
+    "connector": "DB9",
+    "count": 1,
+    "prefix": "RS232"
+   },
+   {
+    "face": "rear",
     "dir": "in",
     "type": "Power",
     "connector": "IEC",
     "count": 2,
-    "prefix": "AC In"
+    "prefix": "Mains"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 1,
+    "prefix": "USB"
    },
    {
     "face": "front",
@@ -77,6 +117,14 @@
     "connector": "Card slot",
     "count": 1,
     "prefix": "SD card"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "TRS 1/4\"",
+    "count": 1,
+    "prefix": "Headphones"
    }
   ]
  },
@@ -91,25 +139,49 @@
   "widthCols": 12,
   "fullDepth": false,
   "verified": false,
-  "source": "Tieline Gateway product page; Tieline G5/G6 codec comparison v10 (May 2026)",
-  "productUrl": "https://www.tieline.com/gateway/",
-  "notes": "1RU, 300 mm deep plus connectors, 4 kg. Up to 4 stereo / 8 mono codec streams. 4 analog and 4 AES3 channels in and out on RJ45, dual AoIP ports (AES67, ST 2110-30, ST 2022-7, Livewire+, RAVENNA; Dante or WheatNet-IP by option card), dual Gigabit LAN with automatic redundancy (SmartStream Plus), 8 GPIO on the Control Port, dual internal PSUs with two IEC inlets, front LCD, meters and keypad. Check: how many RJ45 sockets carry the analog and AES3 channels, and the Control Port (GPIO) connector type; the maker lists channel counts, not sockets.",
+  "source": "Tieline Gateway product page and rear-panel photo; Tieline G5/G6 codec comparison v10 (May 2026)",
+  "productUrl": "https://www.tieline.com/gateway-4/",
+  "notes": "1RU, 300 mm deep plus connectors, 4 kg. Up to 4 stereo / 8 mono codec streams. Dual AoIP ports (AES67, ST 2110-30, ST 2022-7, Livewire+, RAVENNA; Dante or WheatNet-IP by option card), dual Gigabit LAN with automatic redundancy (SmartStream Plus), 8 GPIO on the Control Port, two sync BNCs, dual internal PSUs with two IEC inlets, front LCD, meters and keypad. Rear connectors counted from the rear-panel photos on the Tieline product pages (2026-12-01). Check: which RJ45 sockets you use for analog versus AES3 (each is switchable per channel pair).",
   "portGroups": [
    {
     "face": "rear",
-    "dir": "io",
+    "dir": "in",
     "type": "Analog audio",
     "connector": "RJ45",
     "count": 2,
-    "prefix": "Analog I/O"
+    "prefix": "Analog/AES3 In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Analog/AES3 Out"
    },
    {
     "face": "rear",
     "dir": "io",
-    "type": "AES/EBU",
-    "connector": "RJ45",
+    "type": "Analog audio",
+    "connector": "DB25",
+    "count": 1,
+    "prefix": "Analog/AES3 In & Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Reference",
+    "connector": "BNC",
     "count": 2,
-    "prefix": "AES3 I/O"
+    "prefix": "Sync IO"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "DB25",
+    "count": 1,
+    "prefix": "Control Port IO"
    },
    {
     "face": "rear",
@@ -125,15 +197,7 @@
     "type": "Ethernet",
     "connector": "RJ45",
     "count": 2,
-    "prefix": "LAN (WAN)"
-   },
-   {
-    "face": "rear",
-    "dir": "io",
-    "type": "Other",
-    "connector": "Other",
-    "count": 1,
-    "prefix": "Control Port (8 GPIO)"
+    "prefix": "LAN"
    },
    {
     "face": "rear",
@@ -145,11 +209,27 @@
    },
    {
     "face": "rear",
+    "dir": "io",
+    "type": "RS-232",
+    "connector": "DB9",
+    "count": 1,
+    "prefix": "RS232"
+   },
+   {
+    "face": "rear",
     "dir": "in",
     "type": "Power",
     "connector": "IEC",
     "count": 2,
-    "prefix": "AC In"
+    "prefix": "Mains"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 1,
+    "prefix": "USB"
    },
    {
     "face": "front",
@@ -158,6 +238,14 @@
     "connector": "Card slot",
     "count": 1,
     "prefix": "SD card"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "TRS 1/4\"",
+    "count": 1,
+    "prefix": "Headphones"
    }
   ]
  },
@@ -172,25 +260,57 @@
   "widthCols": 12,
   "fullDepth": false,
   "verified": false,
-  "source": "Tieline Gateway product page; Tieline G5/G6 codec comparison v10 (May 2026)",
-  "productUrl": "https://tieline.com/?p=14613",
-  "notes": "1RU, 300 mm deep plus connectors, 4 kg. Up to 32 bidirectional mono / 16 stereo channels, built for AoIP-to-WAN bridging in large facilities. 8 analog and 16 AES3 channels in and out on RJ45, dual AoIP ports (AES67, ST 2110-30, ST 2022-7, Livewire+, RAVENNA; Dante or WheatNet-IP by option card), dual Gigabit LAN with automatic redundancy (SmartStream Plus), 16 GPIO on the Control Port, dual internal PSUs with two IEC inlets, front LCD, meters and keypad. Check: how many RJ45 sockets carry the analog and AES3 channels, and the Control Port (GPIO) connector type; the maker lists channel counts, not sockets.",
+  "source": "Tieline Gateway product page and rear-panel photo; Tieline G5/G6 codec comparison v10 (May 2026)",
+  "productUrl": "https://tieline.com/gateway-nexus/",
+  "notes": "1RU, 300 mm deep plus connectors, 4 kg. Up to 32 bidirectional mono / 16 stereo channels, built for AoIP-to-WAN bridging in large facilities. Tieline shows the Gateway rear for it. Dual AoIP ports (AES67, ST 2110-30, ST 2022-7, Livewire+, RAVENNA; Dante or WheatNet-IP by option card), dual Gigabit LAN with automatic redundancy (SmartStream Plus), 16 GPIO on the Control Ports, two sync BNCs, dual internal PSUs with two IEC inlets, front LCD, meters and keypad. Rear connectors counted from the rear-panel photos on the Tieline product pages (2026-12-01). Check: which RJ45 sockets you use for analog versus AES3 (each is switchable per channel pair).",
   "portGroups": [
    {
     "face": "rear",
-    "dir": "io",
+    "dir": "in",
     "type": "Analog audio",
     "connector": "RJ45",
-    "count": 2,
-    "prefix": "Analog I/O"
+    "count": 4,
+    "prefix": "Analog/AES3 In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "AES/EBU",
+    "connector": "RJ45",
+    "count": 4,
+    "prefix": "AES3 In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "RJ45",
+    "count": 4,
+    "prefix": "Analog/AES3 Out"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "AES/EBU",
+    "connector": "RJ45",
+    "count": 4,
+    "prefix": "AES3 Out"
    },
    {
     "face": "rear",
     "dir": "io",
-    "type": "AES/EBU",
-    "connector": "RJ45",
+    "type": "Reference",
+    "connector": "BNC",
     "count": 2,
-    "prefix": "AES3 I/O"
+    "prefix": "Sync IO"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "DB25",
+    "count": 2,
+    "prefix": "Control Port IO"
    },
    {
     "face": "rear",
@@ -206,15 +326,7 @@
     "type": "Ethernet",
     "connector": "RJ45",
     "count": 2,
-    "prefix": "LAN (WAN)"
-   },
-   {
-    "face": "rear",
-    "dir": "io",
-    "type": "Other",
-    "connector": "Other",
-    "count": 1,
-    "prefix": "Control Port (16 GPIO)"
+    "prefix": "LAN"
    },
    {
     "face": "rear",
@@ -226,11 +338,27 @@
    },
    {
     "face": "rear",
+    "dir": "io",
+    "type": "RS-232",
+    "connector": "DB9",
+    "count": 1,
+    "prefix": "RS232"
+   },
+   {
+    "face": "rear",
     "dir": "in",
     "type": "Power",
     "connector": "IEC",
     "count": 2,
-    "prefix": "AC In"
+    "prefix": "Mains"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 1,
+    "prefix": "USB"
    },
    {
     "face": "front",
@@ -239,6 +367,14 @@
     "connector": "Card slot",
     "count": 1,
     "prefix": "SD card"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "TRS 1/4\"",
+    "count": 1,
+    "prefix": "Headphones"
    }
   ]
  },
@@ -250,20 +386,28 @@
   "family": "Bridge-IT",
   "category": "audio",
   "ru": 1,
-  "widthCols": 12,
+  "widthCols": 6,
   "fullDepth": false,
   "verified": false,
-  "source": "Tieline G5/G6 codec comparison v10 (May 2026)",
+  "source": "Tieline G5/G6 codec comparison v10 (May 2026); Tieline Bridge-IT II product page",
   "productUrl": "https://www.tieline.com/bridge-it-ii/",
-  "notes": "1RU stereo IP codec for STL and remote broadcast links: 2 analog XLR in and out, AES3 in on XLR and out on RJ45, dual Gigabit Ethernet with LAN2 switchable to AES67 / ST 2110-30 / Livewire+, 4 relay GPI and 4 opto GPO, USB cellular port. Powered by a 12 V DC plug-pack. Check: GPIO connector type and which AES3 output connector your unit uses.",
+  "notes": "Half-rack 1RU stereo IP codec, 219 x 177 x 43 mm: two fit side by side in one rack unit. Powered by a 12 V DC plug-pack. For STL and remote broadcast links: 2 analog XLR in and out (In 1 doubles as AES3 in), AES3 out on RJ45, dual Gigabit Ethernet, 4 relay GPI and 4 opto GPO on the Control Port. Rear connectors counted from the rear-panel photos on the Tieline product pages (2026-12-01).",
   "portGroups": [
    {
     "face": "rear",
     "dir": "in",
     "type": "Analog audio",
     "connector": "XLR3F",
-    "count": 2,
-    "prefix": "Analog In"
+    "count": 1,
+    "prefix": "In 1 / AES3"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 1,
+    "prefix": "In 2"
    },
    {
     "face": "rear",
@@ -271,15 +415,7 @@
     "type": "Analog audio",
     "connector": "XLR3M",
     "count": 2,
-    "prefix": "Analog Out"
-   },
-   {
-    "face": "rear",
-    "dir": "in",
-    "type": "AES/EBU",
-    "connector": "XLR3F",
-    "count": 1,
-    "prefix": "AES3 In"
+    "prefix": "Out"
    },
    {
     "face": "rear",
@@ -295,23 +431,31 @@
     "type": "Ethernet",
     "connector": "RJ45",
     "count": 2,
-    "prefix": "LAN (LAN2 = AoIP)"
+    "prefix": "LAN (LAN 2 = AoIP)"
    },
    {
     "face": "rear",
     "dir": "io",
     "type": "Other",
-    "connector": "Other",
+    "connector": "DA15",
     "count": 1,
-    "prefix": "GPIO (4)"
+    "prefix": "Control Port (GPIO)"
    },
    {
     "face": "rear",
     "dir": "io",
-    "type": "USB",
-    "connector": "USB-A",
+    "type": "RS-232",
+    "connector": "DB9",
     "count": 1,
-    "prefix": "USB (cellular)"
+    "prefix": "RS232"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "TRS 1/4\"",
+    "count": 1,
+    "prefix": "Headphones"
    },
    {
     "face": "rear",
@@ -320,6 +464,22 @@
     "connector": "DC barrel",
     "count": 1,
     "prefix": "12V DC In"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 1,
+    "prefix": "USB"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 1,
+    "prefix": "SD card"
    }
   ]
  },
@@ -334,17 +494,25 @@
   "widthCols": 12,
   "fullDepth": false,
   "verified": false,
-  "source": "Tieline G5/G6 codec comparison v10 (May 2026)",
+  "source": "Tieline G5/G6 codec comparison v10 (May 2026); Tieline Bridge-IT II product page",
   "productUrl": "https://www.tieline.com/bridge-it-ii/",
-  "notes": "1RU stereo IP codec for STL and remote broadcast links: 2 analog XLR in and out, AES3 in on XLR and out on RJ45, dual Gigabit Ethernet with LAN2 switchable to AES67 / ST 2110-30 / Livewire+, 4 relay GPI and 4 opto GPO, USB cellular port. XTRA adds a second, redundant power input and extra algorithms. Check: GPIO connector type and which AES3 output connector your unit uses.",
+  "notes": "1RU full-width stereo IP codec, 483 x 174 x 44 mm, with dual AC PSUs (two IEC inlets) and separate AoIP ports. For STL and remote broadcast links: 2 analog XLR in and out (In 1 doubles as AES3 in), AES3 out on RJ45, dual Gigabit Ethernet, 4 relay GPI and 4 opto GPO on the Control Port. Rear connectors counted from the rear-panel photos on the Tieline product pages (2026-12-01).",
   "portGroups": [
    {
     "face": "rear",
     "dir": "in",
     "type": "Analog audio",
     "connector": "XLR3F",
-    "count": 2,
-    "prefix": "Analog In"
+    "count": 1,
+    "prefix": "In 1 / AES3"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 1,
+    "prefix": "In 2"
    },
    {
     "face": "rear",
@@ -352,15 +520,7 @@
     "type": "Analog audio",
     "connector": "XLR3M",
     "count": 2,
-    "prefix": "Analog Out"
-   },
-   {
-    "face": "rear",
-    "dir": "in",
-    "type": "AES/EBU",
-    "connector": "XLR3F",
-    "count": 1,
-    "prefix": "AES3 In"
+    "prefix": "Out"
    },
    {
     "face": "rear",
@@ -376,39 +536,63 @@
     "type": "Ethernet",
     "connector": "RJ45",
     "count": 2,
-    "prefix": "LAN (LAN2 = AoIP)"
+    "prefix": "LAN"
    },
    {
     "face": "rear",
     "dir": "io",
     "type": "Other",
-    "connector": "Other",
+    "connector": "DA15",
     "count": 1,
-    "prefix": "GPIO (4)"
+    "prefix": "Control Port (GPIO)"
    },
    {
     "face": "rear",
     "dir": "io",
-    "type": "USB",
-    "connector": "USB-A",
+    "type": "RS-232",
+    "connector": "DB9",
     "count": 1,
-    "prefix": "USB (cellular)"
+    "prefix": "RS232"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "AoIP"
    },
    {
     "face": "rear",
     "dir": "in",
     "type": "Power",
     "connector": "IEC",
-    "count": 1,
-    "prefix": "AC In"
+    "count": 2,
+    "prefix": "Mains"
    },
    {
-    "face": "rear",
-    "dir": "in",
-    "type": "Power",
-    "connector": "DC barrel",
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
     "count": 1,
-    "prefix": "12V DC In"
+    "prefix": "USB"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 1,
+    "prefix": "SD card"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "TRS 1/4\"",
+    "count": 1,
+    "prefix": "Headphones"
    }
   ]
  },
