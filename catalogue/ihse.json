@@ -4596,7 +4596,7 @@
   "verified": false,
   "source": "IHSE draco tera enterprise datasheet (EPS)",
   "productUrl": "https://www.eps-dc.com/wp-content/uploads/2020/06/EPS_KVM_Draco_Tera_Enterprise_KVM_Matrixswitche_Datenblatt.pdf",
-  "notes": "3RU, 483 x 133 x 230 mm (W x H x D), 1 controller card, 1 power supply (100-240 V 5 A). Ports sit on 8-port I/O boards and can be Cat X or fibre in any mix; shown here as Cat X, so change fibre boards in the editor. Ports are IHSE KVM links: Cat X (RJ45, up to 140 m, 100 m for 3G) or fibre (LC, multi-mode up to 1 km, single-mode up to 10 km). They are not Ethernet: patch them straight to the extenders, never through a network switch. Any port can take a CPU unit (computer) or a CON unit (console). Check: power inlet type and face, and the controller network ports.",
+  "notes": "3RU, 483 x 133 x 230 mm (W x H x D), 1 controller card, 1 power supply (100-240 V 5 A). Ports sit on 8-port I/O boards and can be Cat X or fibre in any mix; shown here as Cat X, so change fibre boards in the editor. Ports are IHSE KVM links: Cat X (RJ45, up to 140 m, 100 m for 3G) or fibre (LC, multi-mode up to 1 km, single-mode up to 10 km). They are not Ethernet: patch them straight to the extenders, never through a network switch. Any port can take a CPU unit (computer) or a CON unit (console). Everything is on the front (I/O boards, controller with 2 LAN, RS232, HDMI out and 2 USB, power supply with IEC inlet and switch), per the IHSE K480-080 product picture. Check: the same layout on other sizes.",
   "portGroups": [
    {
     "face": "front",
@@ -4615,10 +4615,34 @@
     "prefix": "Network (controller)"
    },
    {
-    "face": "rear",
+    "face": "front",
+    "dir": "io",
+    "type": "RS-232",
+    "connector": "RJ12",
+    "count": 1,
+    "prefix": "RS232 (controller)"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "HDMI",
+    "connector": "HDMI",
+    "count": 1,
+    "prefix": "HDMI out (controller)"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 2,
+    "prefix": "USB (controller)"
+   },
+   {
+    "face": "front",
     "dir": "in",
     "type": "Power",
-    "connector": "IEC",
+    "connector": "IEC C14",
     "count": 1,
     "prefix": "AC In"
    }
@@ -4637,7 +4661,7 @@
   "verified": false,
   "source": "IHSE draco tera enterprise datasheet (EPS)",
   "productUrl": "https://www.eps-dc.com/wp-content/uploads/2020/06/EPS_KVM_Draco_Tera_Enterprise_KVM_Matrixswitche_Datenblatt.pdf",
-  "notes": "4RU, 483 x 178 x 230 mm (W x H x D), 1 controller card, 1 power supply (100-240 V 5 A). Ports sit on 8-port I/O boards and can be Cat X or fibre in any mix; shown here as Cat X, so change fibre boards in the editor. Ports are IHSE KVM links: Cat X (RJ45, up to 140 m, 100 m for 3G) or fibre (LC, multi-mode up to 1 km, single-mode up to 10 km). They are not Ethernet: patch them straight to the extenders, never through a network switch. Any port can take a CPU unit (computer) or a CON unit (console). Check: power inlet type and face, and the controller network ports.",
+  "notes": "4RU, 483 x 178 x 230 mm (W x H x D), 1 controller card, 1 power supply (100-240 V 5 A). Ports sit on 8-port I/O boards and can be Cat X or fibre in any mix; shown here as Cat X, so change fibre boards in the editor. Ports are IHSE KVM links: Cat X (RJ45, up to 140 m, 100 m for 3G) or fibre (LC, multi-mode up to 1 km, single-mode up to 10 km). They are not Ethernet: patch them straight to the extenders, never through a network switch. Any port can take a CPU unit (computer) or a CON unit (console). Everything is on the front (I/O boards, controller with 2 LAN, RS232, HDMI out and 2 USB, power supply with IEC inlet and switch), per the IHSE K480-080 product picture. Check: the same layout on other sizes.",
   "portGroups": [
    {
     "face": "front",
@@ -4656,10 +4680,34 @@
     "prefix": "Network (controller)"
    },
    {
-    "face": "rear",
+    "face": "front",
+    "dir": "io",
+    "type": "RS-232",
+    "connector": "RJ12",
+    "count": 1,
+    "prefix": "RS232 (controller)"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "HDMI",
+    "connector": "HDMI",
+    "count": 1,
+    "prefix": "HDMI out (controller)"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 2,
+    "prefix": "USB (controller)"
+   },
+   {
+    "face": "front",
     "dir": "in",
     "type": "Power",
-    "connector": "IEC",
+    "connector": "IEC C14",
     "count": 1,
     "prefix": "AC In"
    }
@@ -4678,7 +4726,7 @@
   "verified": false,
   "source": "IHSE draco tera enterprise datasheet (EPS)",
   "productUrl": "https://www.eps-dc.com/wp-content/uploads/2020/06/EPS_KVM_Draco_Tera_Enterprise_KVM_Matrixswitche_Datenblatt.pdf",
-  "notes": "9RU, 483 x 400 x 330 mm (W x H x D), 1 controller card (second one optional, automatic failover), 2 power supplies (100-240 V 9 A). Ports sit on 8-port I/O boards and can be Cat X or fibre in any mix; shown here as Cat X, so change fibre boards in the editor. Ports are IHSE KVM links: Cat X (RJ45, up to 140 m, 100 m for 3G) or fibre (LC, multi-mode up to 1 km, single-mode up to 10 km). They are not Ethernet: patch them straight to the extenders, never through a network switch. Any port can take a CPU unit (computer) or a CON unit (console). Check: power inlet type and face, and the controller network ports.",
+  "notes": "9RU, 483 x 400 x 330 mm (W x H x D), 1 controller card (second one optional, automatic failover), 2 power supplies (100-240 V 9 A). Ports sit on 8-port I/O boards and can be Cat X or fibre in any mix; shown here as Cat X, so change fibre boards in the editor. Ports are IHSE KVM links: Cat X (RJ45, up to 140 m, 100 m for 3G) or fibre (LC, multi-mode up to 1 km, single-mode up to 10 km). They are not Ethernet: patch them straight to the extenders, never through a network switch. Any port can take a CPU unit (computer) or a CON unit (console). Everything is on the front (I/O boards, controller with 2 LAN, RS232, HDMI out and 2 USB, power supply with IEC inlet and switch), per the IHSE K480-080 product picture. Check: the same layout on other sizes.",
   "portGroups": [
    {
     "face": "front",
@@ -4697,10 +4745,34 @@
     "prefix": "Network (controller)"
    },
    {
-    "face": "rear",
+    "face": "front",
+    "dir": "io",
+    "type": "RS-232",
+    "connector": "RJ12",
+    "count": 1,
+    "prefix": "RS232 (controller)"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "HDMI",
+    "connector": "HDMI",
+    "count": 1,
+    "prefix": "HDMI out (controller)"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 2,
+    "prefix": "USB (controller)"
+   },
+   {
+    "face": "front",
     "dir": "in",
     "type": "Power",
-    "connector": "IEC",
+    "connector": "IEC C14",
     "count": 2,
     "prefix": "AC In"
    }
@@ -4719,7 +4791,7 @@
   "verified": false,
   "source": "IHSE draco tera enterprise datasheet (EPS)",
   "productUrl": "https://www.eps-dc.com/wp-content/uploads/2020/06/EPS_KVM_Draco_Tera_Enterprise_KVM_Matrixswitche_Datenblatt.pdf",
-  "notes": "9RU, 483 x 400 x 330 mm (W x H x D), 1 controller card, 1 power supply (100-240 V 9 A). Ports sit on 8-port I/O boards and can be Cat X or fibre in any mix; shown here as Cat X, so change fibre boards in the editor. Ports are IHSE KVM links: Cat X (RJ45, up to 140 m, 100 m for 3G) or fibre (LC, multi-mode up to 1 km, single-mode up to 10 km). They are not Ethernet: patch them straight to the extenders, never through a network switch. Any port can take a CPU unit (computer) or a CON unit (console). Check: power inlet type and face, and the controller network ports.",
+  "notes": "9RU, 483 x 400 x 330 mm (W x H x D), 1 controller card, 1 power supply (100-240 V 9 A). Ports sit on 8-port I/O boards and can be Cat X or fibre in any mix; shown here as Cat X, so change fibre boards in the editor. Ports are IHSE KVM links: Cat X (RJ45, up to 140 m, 100 m for 3G) or fibre (LC, multi-mode up to 1 km, single-mode up to 10 km). They are not Ethernet: patch them straight to the extenders, never through a network switch. Any port can take a CPU unit (computer) or a CON unit (console). Everything is on the front (I/O boards, controller with 2 LAN, RS232, HDMI out and 2 USB, power supply with IEC inlet and switch), per the IHSE K480-080 product picture. Check: the same layout on other sizes.",
   "portGroups": [
    {
     "face": "front",
@@ -4738,10 +4810,34 @@
     "prefix": "Network (controller)"
    },
    {
-    "face": "rear",
+    "face": "front",
+    "dir": "io",
+    "type": "RS-232",
+    "connector": "RJ12",
+    "count": 1,
+    "prefix": "RS232 (controller)"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "HDMI",
+    "connector": "HDMI",
+    "count": 1,
+    "prefix": "HDMI out (controller)"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 2,
+    "prefix": "USB (controller)"
+   },
+   {
+    "face": "front",
     "dir": "in",
     "type": "Power",
-    "connector": "IEC",
+    "connector": "IEC C14",
     "count": 1,
     "prefix": "AC In"
    }
@@ -4760,7 +4856,7 @@
   "verified": false,
   "source": "IHSE draco tera enterprise datasheet (EPS)",
   "productUrl": "https://www.eps-dc.com/wp-content/uploads/2020/06/EPS_KVM_Draco_Tera_Enterprise_KVM_Matrixswitche_Datenblatt.pdf",
-  "notes": "13RU, 483 x 578 x 330 mm (W x H x D), 1 controller card, 1 power supply (100-240 V 12 A). Ports sit on 8-port I/O boards and can be Cat X or fibre in any mix; shown here as Cat X, so change fibre boards in the editor. Ports are IHSE KVM links: Cat X (RJ45, up to 140 m, 100 m for 3G) or fibre (LC, multi-mode up to 1 km, single-mode up to 10 km). They are not Ethernet: patch them straight to the extenders, never through a network switch. Any port can take a CPU unit (computer) or a CON unit (console). Check: power inlet type and face, and the controller network ports.",
+  "notes": "13RU, 483 x 578 x 330 mm (W x H x D), 1 controller card, 1 power supply (100-240 V 12 A). Ports sit on 8-port I/O boards and can be Cat X or fibre in any mix; shown here as Cat X, so change fibre boards in the editor. Ports are IHSE KVM links: Cat X (RJ45, up to 140 m, 100 m for 3G) or fibre (LC, multi-mode up to 1 km, single-mode up to 10 km). They are not Ethernet: patch them straight to the extenders, never through a network switch. Any port can take a CPU unit (computer) or a CON unit (console). Everything is on the front (I/O boards, controller with 2 LAN, RS232, HDMI out and 2 USB, power supply with IEC inlet and switch), per the IHSE K480-080 product picture. Check: the same layout on other sizes.",
   "portGroups": [
    {
     "face": "front",
@@ -4779,10 +4875,34 @@
     "prefix": "Network (controller)"
    },
    {
-    "face": "rear",
+    "face": "front",
+    "dir": "io",
+    "type": "RS-232",
+    "connector": "RJ12",
+    "count": 1,
+    "prefix": "RS232 (controller)"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "HDMI",
+    "connector": "HDMI",
+    "count": 1,
+    "prefix": "HDMI out (controller)"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 2,
+    "prefix": "USB (controller)"
+   },
+   {
+    "face": "front",
     "dir": "in",
     "type": "Power",
-    "connector": "IEC",
+    "connector": "IEC C14",
     "count": 1,
     "prefix": "AC In"
    }
@@ -4801,7 +4921,7 @@
   "verified": false,
   "source": "IHSE draco tera enterprise datasheet (EPS)",
   "productUrl": "https://www.eps-dc.com/wp-content/uploads/2020/06/EPS_KVM_Draco_Tera_Enterprise_KVM_Matrixswitche_Datenblatt.pdf",
-  "notes": "25RU, 450 x 1108 x 435 mm (W x H x D), 2 controller cards, 2 power supplies (100-240 V 20 A). Ports sit on 8-port I/O boards and can be Cat X or fibre in any mix; shown here as Cat X, so change fibre boards in the editor. Ports are IHSE KVM links: Cat X (RJ45, up to 140 m, 100 m for 3G) or fibre (LC, multi-mode up to 1 km, single-mode up to 10 km). They are not Ethernet: patch them straight to the extenders, never through a network switch. Any port can take a CPU unit (computer) or a CON unit (console). Check: power inlet type and face, and the controller network ports.",
+  "notes": "25RU, 450 x 1108 x 435 mm (W x H x D), 2 controller cards, 2 power supplies (100-240 V 20 A). Ports sit on 8-port I/O boards and can be Cat X or fibre in any mix; shown here as Cat X, so change fibre boards in the editor. Ports are IHSE KVM links: Cat X (RJ45, up to 140 m, 100 m for 3G) or fibre (LC, multi-mode up to 1 km, single-mode up to 10 km). They are not Ethernet: patch them straight to the extenders, never through a network switch. Any port can take a CPU unit (computer) or a CON unit (console). Everything is on the front (I/O boards, controller with 2 LAN, RS232, HDMI out and 2 USB, power supply with IEC inlet and switch), per the IHSE K480-080 product picture. Check: the same layout on other sizes.",
   "portGroups": [
    {
     "face": "front",
@@ -4820,10 +4940,34 @@
     "prefix": "Network (controller)"
    },
    {
-    "face": "rear",
+    "face": "front",
+    "dir": "io",
+    "type": "RS-232",
+    "connector": "RJ12",
+    "count": 1,
+    "prefix": "RS232 (controller)"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "HDMI",
+    "connector": "HDMI",
+    "count": 1,
+    "prefix": "HDMI out (controller)"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 2,
+    "prefix": "USB (controller)"
+   },
+   {
+    "face": "front",
     "dir": "in",
     "type": "Power",
-    "connector": "IEC",
+    "connector": "IEC C14",
     "count": 2,
     "prefix": "AC In"
    }
@@ -4842,7 +4986,7 @@
   "verified": false,
   "source": "IHSE draco tera enterprise datasheet (EPS)",
   "productUrl": "https://www.eps-dc.com/wp-content/uploads/2020/06/EPS_KVM_Draco_Tera_Enterprise_KVM_Matrixswitche_Datenblatt.pdf",
-  "notes": "25RU, 450 x 1108 x 435 mm (W x H x D), 2 controller cards, 2 power supplies (100-240 V 20 A). Fixed split: ports 1-288 are inputs (CPU side), 289-576 outputs (CON side). Ports are IHSE KVM links: Cat X (RJ45, up to 140 m, 100 m for 3G) or fibre (LC, multi-mode up to 1 km, single-mode up to 10 km). They are not Ethernet: patch them straight to the extenders, never through a network switch. Any port can take a CPU unit (computer) or a CON unit (console). Check: power inlet type and face, and the controller network ports.",
+  "notes": "25RU, 450 x 1108 x 435 mm (W x H x D), 2 controller cards, 2 power supplies (100-240 V 20 A). Fixed split: ports 1-288 are inputs (CPU side), 289-576 outputs (CON side). Ports are IHSE KVM links: Cat X (RJ45, up to 140 m, 100 m for 3G) or fibre (LC, multi-mode up to 1 km, single-mode up to 10 km). They are not Ethernet: patch them straight to the extenders, never through a network switch. Any port can take a CPU unit (computer) or a CON unit (console). Everything is on the front (I/O boards, controller with 2 LAN, RS232, HDMI out and 2 USB, power supply with IEC inlet and switch), per the IHSE K480-080 product picture. Check: the same layout on other sizes.",
   "portGroups": [
    {
     "face": "front",
@@ -4869,10 +5013,34 @@
     "prefix": "Network (controller)"
    },
    {
-    "face": "rear",
+    "face": "front",
+    "dir": "io",
+    "type": "RS-232",
+    "connector": "RJ12",
+    "count": 1,
+    "prefix": "RS232 (controller)"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "HDMI",
+    "connector": "HDMI",
+    "count": 1,
+    "prefix": "HDMI out (controller)"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 2,
+    "prefix": "USB (controller)"
+   },
+   {
+    "face": "front",
     "dir": "in",
     "type": "Power",
-    "connector": "IEC",
+    "connector": "IEC C14",
     "count": 2,
     "prefix": "AC In"
    }

@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "version": "def880f26c2b",
- "updated": "2026-12-01T05:28:14Z",
- "entries": 3590,
+ "version": "b471b592b563",
+ "updated": "2026-12-01T06:24:34Z",
+ "entries": 3600,
  "files": {
   "ross.json": {
    "sha256": "868838662436963a0e32d178c1c0265017718a2c35d8f151cc29fd859ae2417b",
@@ -285,9 +285,9 @@
    "bytes": 3023
   },
   "ihse.json": {
-   "sha256": "a5d217fb2efc5e63252ae4fc22d5de3a7ac8cb22a3e2702a64995c2198c8b25b",
+   "sha256": "d93796396da5b6e7e75f45a35cb6f70106091526bceccb35dfb5723ebca7d0cd",
    "entries": 672,
-   "bytes": 1301823
+   "bytes": 1305918
   },
   "bmd-desktop.json": {
    "sha256": "6776b3d7e4d38a54afed6bd677f8d8251761791096199e3b0f3d9871d4ea2b17",
@@ -1328,6 +1328,11 @@
    "sha256": "68f310561e542a0a02357135c1f44b07279e041016a33fdea708e59950e6612b",
    "entries": 13,
    "bytes": 31326
+  },
+  "dell-kvm.json": {
+   "sha256": "dbb068c7439c82a3464fc1b6d93b62be137604f9d7cc19d673dcf4063ffd8a9c",
+   "entries": 10,
+   "bytes": 15126
   }
  }
 }

@@ -131,11 +131,13 @@ for pn, n, ru, ctrl, psu, dims, amps in [
     split = pn.startswith('K480-576S')
     io = [g('front', 'in', KVM, 'RJ45', 288, 'In'), g('front', 'out', KVM, 'RJ45', 288, 'Out')] if split else [cat_x(n)]
     IH(pn.lower(), pn, f'draco tera enterprise {n}-port KVM matrix' + (' (288 in / 288 out)' if split else ''), 'draco tera enterprise',
-       'router', ru, io + [F('io', 'Ethernet', 'RJ45', 2, 'Network (controller)'), R('in', 'Power', 'IEC', psu, 'AC In')],
+       'router', ru, io + [F('io', 'Ethernet', 'RJ45', 2, 'Network (controller)'), F('io', 'RS-232', 'RJ12', 1, 'RS232 (controller)'),
+                            F('out', 'HDMI', 'HDMI', 1, 'HDMI out (controller)'), F('io', 'USB', 'USB-A', 2, 'USB (controller)'),
+                            F('in', 'Power', 'IEC C14', psu, 'AC In')],
        f'{ru}RU, {dims} mm (W x H x D), {ctrl}, {psu} power suppl{"ies" if psu > 1 else "y"} (100-240 V {amps}). '
        + ('Fixed split: ports 1-288 are inputs (CPU side), 289-576 outputs (CON side). ' if split else
           'Ports sit on 8-port I/O boards and can be Cat X or fibre in any mix; shown here as Cat X, so change fibre boards in the editor. ')
-       + LINK_NOTE + ' Check: power inlet type and face, and the controller network ports.',
+       + LINK_NOTE + ' Everything is on the front (I/O boards, controller with 2 LAN, RS232, HDMI out and 2 USB, power supply with IEC inlet and switch), per the IHSE K480-080 product picture. Check: the same layout on other sizes.',
        'IHSE draco tera enterprise datasheet (EPS)', ENT_DS, verified=False, full=ru >= 9)
 
 # ======================= draco vario chassis (474 series) as card frames =======================
