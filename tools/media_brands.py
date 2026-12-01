@@ -22,37 +22,48 @@ AA, ETH, USB, PWR = 'Analog audio', 'Ethernet', 'USB', 'Power'
 TL = lambda *a, **k: add('tieline.json', 'tieline-', 'Tieline', *a, **k)
 TCMP = 'Tieline G5/G6 codec comparison v10 (May 2026)'
 TCMP_URL = 'https://tieline.com/wp-content/uploads/bsk-pdf-manager/2026/05/Tieline-G5-G6-Codec-Comparison-v10_-20260528-1.pdf'
-GW_CHECK = ('Check: how many RJ45 sockets carry the analog and AES3 channels, and the Control Port (GPIO) connector type; '
-            'the maker lists channel counts, not sockets.')
-def gateway(id, pn, name, ana, aes, gpio, notes, url):
+GW_CHECK = 'Check: which RJ45 sockets you use for analog versus AES3 (each is switchable per channel pair).'
+REAR_PIC = 'Rear connectors counted from the rear-panel photos on the Tieline product pages (2026-12-01).'
+def gateway(id, pn, name, nin, ctl, gpio, notes, url):
+    # Gateway 8/16 and Nexus: 8 RJ45 in (1-4 analog/AES3, 5-8 AES3) and 8 out, two DB25 control ports (GPIO 1-8, 9-16).
+    # Gateway 4: 2 RJ45 analog/AES3 in, 2 out, plus one DB25 analog/AES3 in-and-out breakout and one DB25 control port.
+    io = ([R('in', AA, 'RJ45', 4, 'Analog/AES3 In'), R('in', 'AES/EBU', 'RJ45', 4, 'AES3 In'),
+           R('out', AA, 'RJ45', 4, 'Analog/AES3 Out'), R('out', 'AES/EBU', 'RJ45', 4, 'AES3 Out')] if nin == 8 else
+          [R('in', AA, 'RJ45', 2, 'Analog/AES3 In'), R('out', AA, 'RJ45', 2, 'Analog/AES3 Out'),
+           R('io', AA, 'DB25', 1, 'Analog/AES3 In & Out')])
     TL(id, pn, name, 'Gateway', 'audio', 1,
-       [R('io', AA, 'RJ45', 2, 'Analog I/O'), R('io', 'AES/EBU', 'RJ45', 2, 'AES3 I/O'), R('io', 'Dante/AES67', 'RJ45', 2, 'AoIP'),
-        R('io', ETH, 'RJ45', 2, 'LAN (WAN)'), R('io', 'Other', 'Other', 1, f'Control Port ({gpio} GPIO)'), R('io', USB, 'USB-A', 1, 'USB'),
-        R('in', PWR, 'IEC', 2, 'AC In'), F('io', 'Other', 'Card slot', 1, 'SD card')],
-       f'1RU, 300 mm deep plus connectors, 4 kg. {notes} {ana} analog and {aes} AES3 channels in and out on RJ45, dual AoIP ports '
-       f'(AES67, ST 2110-30, ST 2022-7, Livewire+, RAVENNA; Dante or WheatNet-IP by option card), dual Gigabit LAN with automatic '
-       f'redundancy (SmartStream Plus), {gpio} GPIO on the Control Port, dual internal PSUs with two IEC inlets, front LCD, meters and '
-       f'keypad. {GW_CHECK}', 'Tieline Gateway product page; ' + TCMP, url, verified=False)
-gateway('gateway', 'TLR6200-16', 'Gateway 8/16 multichannel IP audio codec', 8, 16, 16,
+       io + [R('io', 'Reference', 'BNC', 2, 'Sync IO'), R('io', 'Other', 'DB25', ctl, 'Control Port IO'),
+             R('io', 'Dante/AES67', 'RJ45', 2, 'AoIP'), R('io', ETH, 'RJ45', 2, 'LAN'), R('io', USB, 'USB-A', 1, 'USB'),
+             R('io', 'RS-232', 'DB9', 1, 'RS232'), R('in', PWR, 'IEC', 2, 'Mains'), F('io', USB, 'USB-A', 1, 'USB'),
+             F('io', 'Other', 'Card slot', 1, 'SD card'), F('out', AA, 'TRS 1/4"', 1, 'Headphones')],
+       f'1RU, 300 mm deep plus connectors, 4 kg. {notes} Dual AoIP ports (AES67, ST 2110-30, ST 2022-7, Livewire+, RAVENNA; '
+       f'Dante or WheatNet-IP by option card), dual Gigabit LAN with automatic redundancy (SmartStream Plus), {gpio} GPIO on the '
+       f'Control Port{"s" if ctl > 1 else ""}, two sync BNCs, dual internal PSUs with two IEC inlets, front LCD, meters and keypad. '
+       f'{REAR_PIC} {GW_CHECK}', 'Tieline Gateway product page and rear-panel photo; ' + TCMP, url, verified=False)
+gateway('gateway', 'TLR6200-16', 'Gateway 8/16 multichannel IP audio codec', 8, 2, 16,
         'Up to 16 stereo / 32 mono codec streams (Gateway 16, TLR6200-16; the Gateway 8, TLR6200-8, is the same chassis licensed for '
         '8 stereo streams).', 'https://www.tieline.com/gateway/')
-gateway('gateway4', 'Gateway 4', 'Gateway 4 IP audio codec', 4, 4, 8,
-        'Up to 4 stereo / 8 mono codec streams.', 'https://www.tieline.com/gateway/')
-gateway('gateway-nexus', 'Gateway Nexus', 'Gateway Nexus multichannel IP audio codec', 8, 16, 16,
-        'Up to 32 bidirectional mono / 16 stereo channels, built for AoIP-to-WAN bridging in large facilities.',
-        'https://tieline.com/?p=14613')
-for id, pn, name, dual, url in [('bridge-it-ii', 'TLB6150', 'Bridge-IT II IP audio codec', False, 'https://www.tieline.com/bridge-it-ii/'),
+gateway('gateway4', 'Gateway 4', 'Gateway 4 IP audio codec', 2, 1, 8,
+        'Up to 4 stereo / 8 mono codec streams.', 'https://www.tieline.com/gateway-4/')
+gateway('gateway-nexus', 'Gateway Nexus', 'Gateway Nexus multichannel IP audio codec', 8, 2, 16,
+        'Up to 32 bidirectional mono / 16 stereo channels, built for AoIP-to-WAN bridging in large facilities. Tieline shows the '
+        'Gateway rear for it.', 'https://tieline.com/gateway-nexus/')
+for id, pn, name, xtra, url in [('bridge-it-ii', 'TLB6150', 'Bridge-IT II IP audio codec', False, 'https://www.tieline.com/bridge-it-ii/'),
                                 ('bridge-it-xtra-ii', 'TLB6150-XTRA', 'Bridge-IT XTRA II IP audio codec', True,
                                  'https://www.tieline.com/bridge-it-ii/')]:
     TL(id, pn, name, 'Bridge-IT', 'audio', 1,
-       [R('in', AA, 'XLR3F', 2, 'Analog In'), R('out', AA, 'XLR3M', 2, 'Analog Out'), R('in', 'AES/EBU', 'XLR3F', 1, 'AES3 In'),
-        R('out', 'AES/EBU', 'RJ45', 1, 'AES3 Out'), R('io', ETH, 'RJ45', 2, 'LAN (LAN2 = AoIP)'), R('io', 'Other', 'Other', 1, 'GPIO (4)'),
-        R('io', USB, 'USB-A', 1, 'USB (cellular)')] + ([R('in', PWR, 'IEC', 1, 'AC In'), R('in', PWR, 'DC barrel', 1, '12V DC In')] if dual
-                                                     else [R('in', PWR, 'DC barrel', 1, '12V DC In')]),
-       '1RU stereo IP codec for STL and remote broadcast links: 2 analog XLR in and out, AES3 in on XLR and out on RJ45, dual Gigabit '
-       'Ethernet with LAN2 switchable to AES67 / ST 2110-30 / Livewire+, 4 relay GPI and 4 opto GPO, USB cellular port. '
-       + ('XTRA adds a second, redundant power input and extra algorithms. ' if dual else 'Powered by a 12 V DC plug-pack. ')
-       + 'Check: GPIO connector type and which AES3 output connector your unit uses.', TCMP, url, verified=False)
+       [R('in', AA, 'XLR3F', 1, 'In 1 / AES3'), R('in', AA, 'XLR3F', 1, 'In 2'), R('out', AA, 'XLR3M', 2, 'Out'),
+        R('out', 'AES/EBU', 'RJ45', 1, 'AES3 Out'), R('io', ETH, 'RJ45', 2, 'LAN (LAN 2 = AoIP)' if not xtra else 'LAN'),
+        R('io', 'Other', 'DA15', 1, 'Control Port (GPIO)'), R('io', 'RS-232', 'DB9', 1, 'RS232')]
+       + ([R('io', 'Dante/AES67', 'RJ45', 2, 'AoIP'), R('in', PWR, 'IEC', 2, 'Mains')] if xtra
+          else [R('out', AA, 'TRS 1/4"', 1, 'Headphones'), R('in', PWR, 'DC barrel', 1, '12V DC In')])
+       + [F('io', USB, 'USB-A', 1, 'USB'), F('io', 'Other', 'Card slot', 1, 'SD card')]
+       + ([F('out', AA, 'TRS 1/4"', 1, 'Headphones')] if xtra else []),
+       ('1RU full-width stereo IP codec, 483 x 174 x 44 mm, with dual AC PSUs (two IEC inlets) and separate AoIP ports. ' if xtra else
+        'Half-rack 1RU stereo IP codec, 219 x 177 x 43 mm: two fit side by side in one rack unit. Powered by a 12 V DC plug-pack. ')
+       + 'For STL and remote broadcast links: 2 analog XLR in and out (In 1 doubles as AES3 in), AES3 out on RJ45, dual Gigabit '
+       'Ethernet, 4 relay GPI and 4 opto GPO on the Control Port. ' + REAR_PIC, TCMP + '; Tieline Bridge-IT II product page', url,
+       verified=False, w=12 if xtra else 6)
 TL('mpx-ii', 'MPX II', 'MPX II FM composite (MPX) IP codec', 'MPX', 'audio', 1,
    [R('in', 'Other', 'BNC', 2, 'MPX In'), R('out', 'Other', 'BNC', 2, 'MPX Out'), R('in', AA, 'XLR3F', 2, 'Analog In'),
     R('out', AA, 'XLR3M', 2, 'Analog Out'), R('io', 'AES/EBU', 'XLR', 2, 'AES3/AES192 I/O'), R('io', ETH, 'RJ45', 2, 'LAN'),
