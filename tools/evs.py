@@ -83,6 +83,24 @@ def neuron(id, name, sdi):
 neuron('neuron-sdi', 'Neuron 1RU with SDI (2 boards)', True)
 neuron('neuron-ip', 'Neuron 1RU IP only (2 boards)', False)
 
+# ---------------- Software servers (XTAccess, IPDirector) ----------------
+# EVS ships these applications on EVS-supplied 1RU servers whose make changes over time (Dell PowerEdge or HPE ProLiant),
+# so these are generic entries that racks can show as "EVS xtA", "EVS IPD" and "EVS DB".
+SW_CHECK = ('Check: the server hardware varies by delivery (EVS supplies Dell PowerEdge or HPE ProLiant 1RU servers). If you know '
+            'the make and model, use that catalogue entry instead, or correct the ports.')
+def sw_server(id, pn, name, role, url, sfp=2):
+    add(id, pn, name, 'Software servers', 'computer', 1,
+        [R('io', 'Ethernet', 'RJ45', 2, 'LAN (GbE)')] + ([R('io', 'Ethernet', 'SFP+', sfp, '10GbE media')] if sfp else []) +
+        [R('io', 'Ethernet', 'RJ45', 1, 'BMC (iDRAC/iLO)'), R('out', 'Other', 'VGA', 1, 'VGA'), R('io', 'USB', 'USB-A', 2, 'USB'),
+         R('in', 'Power', 'IEC', 2, 'PSU'), F('io', 'USB', 'USB-A', 1, 'USB')],
+        f'1RU server running {role}. ' + SW_CHECK, 'EVS product pages (software); generic server ports', url)
+sw_server('xtaccess-server', 'XTAccess server', 'XTAccess (xtA) gateway server', 'EVS XTAccess, the file gateway that moves clips '
+          'between XT/XS servers (over 10GbE / XNet) and storage, edit and archive systems', 'https://evs.com/products/media-infrastructure/xtaccess')
+sw_server('ipdirector-server', 'IPDirector server', 'IPDirector (IPD) workstation server', 'EVS IPDirector, the production asset '
+          'management suite (ingest scheduling, logging, playlists, clip browsing) for XT/XS servers', 'https://evs.com/products/production-asset-management/ipdirector', sfp=0)
+sw_server('ipdirector-db-server', 'IPDirector database server', 'IPDirector database (DB) server', 'the IPDirector database '
+          '(SQL Server) that holds clips, logs and playlists for every IPDirector workstation', 'https://evs.com/products/production-asset-management/ipdirector', sfp=0)
+
 ids = [m['id'] for m in M]; assert len(ids) == len(set(ids))
 json.dump(M, open(OUT, 'w'), indent=1)
 print(len(M), 'entries,', sum(m['verified'] for m in M), 'verified')

@@ -1120,5 +1120,208 @@
     "prefix": "PSU"
    }
   ]
+ },
+ {
+  "id": "evs-xtaccess-server",
+  "manufacturer": "EVS",
+  "partNumber": "XTAccess server",
+  "name": "XTAccess (xtA) gateway server",
+  "family": "Software servers",
+  "category": "computer",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": true,
+  "verified": false,
+  "source": "EVS product pages (software); generic server ports",
+  "productUrl": "https://evs.com/products/media-infrastructure/xtaccess",
+  "notes": "1RU server running EVS XTAccess, the file gateway that moves clips between XT/XS servers (over 10GbE / XNet) and storage, edit and archive systems. Check: the server hardware varies by delivery (EVS supplies Dell PowerEdge or HPE ProLiant 1RU servers). If you know the make and model, use that catalogue entry instead, or correct the ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "LAN (GbE)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "SFP+",
+    "count": 2,
+    "prefix": "10GbE media"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "BMC (iDRAC/iLO)"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Other",
+    "connector": "VGA",
+    "count": 1,
+    "prefix": "VGA"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 2,
+    "prefix": "USB"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC",
+    "count": 2,
+    "prefix": "PSU"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 1,
+    "prefix": "USB"
+   }
+  ]
+ },
+ {
+  "id": "evs-ipdirector-server",
+  "manufacturer": "EVS",
+  "partNumber": "IPDirector server",
+  "name": "IPDirector (IPD) workstation server",
+  "family": "Software servers",
+  "category": "computer",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": true,
+  "verified": false,
+  "source": "EVS product pages (software); generic server ports",
+  "productUrl": "https://evs.com/products/production-asset-management/ipdirector",
+  "notes": "1RU server running EVS IPDirector, the production asset management suite (ingest scheduling, logging, playlists, clip browsing) for XT/XS servers. Check: the server hardware varies by delivery (EVS supplies Dell PowerEdge or HPE ProLiant 1RU servers). If you know the make and model, use that catalogue entry instead, or correct the ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "LAN (GbE)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "BMC (iDRAC/iLO)"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Other",
+    "connector": "VGA",
+    "count": 1,
+    "prefix": "VGA"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 2,
+    "prefix": "USB"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC",
+    "count": 2,
+    "prefix": "PSU"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 1,
+    "prefix": "USB"
+   }
+  ]
+ },
+ {
+  "id": "evs-ipdirector-db-server",
+  "manufacturer": "EVS",
+  "partNumber": "IPDirector database server",
+  "name": "IPDirector database (DB) server",
+  "family": "Software servers",
+  "category": "computer",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": true,
+  "verified": false,
+  "source": "EVS product pages (software); generic server ports",
+  "productUrl": "https://evs.com/products/production-asset-management/ipdirector",
+  "notes": "1RU server running the IPDirector database (SQL Server) that holds clips, logs and playlists for every IPDirector workstation. Check: the server hardware varies by delivery (EVS supplies Dell PowerEdge or HPE ProLiant 1RU servers). If you know the make and model, use that catalogue entry instead, or correct the ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "LAN (GbE)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "BMC (iDRAC/iLO)"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Other",
+    "connector": "VGA",
+    "count": 1,
+    "prefix": "VGA"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 2,
+    "prefix": "USB"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC",
+    "count": 2,
+    "prefix": "PSU"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 1,
+    "prefix": "USB"
+   }
+  ]
  }
 ]
