@@ -1,0 +1,612 @@
+[
+ {
+  "id": "dell-dav2108",
+  "manufacturer": "Dell",
+  "partNumber": "DAV2108",
+  "name": "Digital KVM switch DAV2108, 8 ports, 1 local + 1 remote user",
+  "family": "Dell Digital KVM (DAV)",
+  "category": "control",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Dell KVM switch and rack console user guides (Avocent-built); port counts from the model number",
+  "productUrl": "https://www.dell.com/en-au/shop/kvm-switches/ar/8326",
+  "notes": "1U KVM over IP switch: 8 servers through Dell SIP dongles (VGA/USB, DVI, HDMI or DisplayPort) on Cat 5, one remote user over IP and one local console (pairs with the Dell 18.5 in LED rack console). Single internal supply. Check: LAN count, power inlets and local console ports against your unit.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "KVM link",
+    "connector": "RJ45",
+    "count": 8,
+    "prefix": "ARI port (Cat 5 to SIP dongle)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "LAN"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Other",
+    "connector": "VGA",
+    "count": 1,
+    "prefix": "Local console VGA"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 2,
+    "prefix": "Local console USB"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "dell-dav2216",
+  "manufacturer": "Dell",
+  "partNumber": "DAV2216",
+  "name": "Digital KVM switch DAV2216, 16 ports, 1 local + 2 remote users",
+  "family": "Dell Digital KVM (DAV)",
+  "category": "control",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Dell KVM switch and rack console user guides (Avocent-built); port counts from the model number",
+  "productUrl": "https://www.dell.com/en-au/shop/kvm-switches/ar/8326",
+  "notes": "1U KVM over IP switch: 16 servers through Dell SIP dongles on Cat 5, two remote users over IP and one local console. Single internal supply. Check: LAN count, power inlets and local console ports against your unit.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "KVM link",
+    "connector": "RJ45",
+    "count": 16,
+    "prefix": "ARI port (Cat 5 to SIP dongle)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "LAN"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Other",
+    "connector": "VGA",
+    "count": 1,
+    "prefix": "Local console VGA"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 2,
+    "prefix": "Local console USB"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "dell-dmpu108e",
+  "manufacturer": "Dell",
+  "partNumber": "DMPU108E",
+  "name": "Remote Console Switch DMPU108E, 8 ports, 1 local + 1 remote user",
+  "family": "Dell Remote Console Switch (DMPU)",
+  "category": "control",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Dell KVM switch and rack console user guides (Avocent-built); port counts from the model number",
+  "productUrl": "https://www.dell.com/en-au/shop/kvm-switches/ar/8326",
+  "notes": "1U KVM over IP switch (Avocent MergePoint Unity based): 8 ARI ports for Dell SIP / MPUIQ modules, one remote user and one local console, serial setup port. Check: LAN count, power inlets and local console ports against your unit.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "KVM link",
+    "connector": "RJ45",
+    "count": 8,
+    "prefix": "ARI port (Cat 5 to SIP dongle)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "LAN"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Other",
+    "connector": "VGA",
+    "count": 1,
+    "prefix": "Local console VGA"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 2,
+    "prefix": "Local console USB"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "RS-232",
+    "connector": "DB9",
+    "count": 1,
+    "prefix": "Setup (serial)"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "dell-dmpu2016",
+  "manufacturer": "Dell",
+  "partNumber": "DMPU2016",
+  "name": "Remote Console Switch DMPU2016, 16 ports, 1 local + 2 remote users",
+  "family": "Dell Remote Console Switch (DMPU)",
+  "category": "control",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Dell KVM switch and rack console user guides (Avocent-built); port counts from the model number",
+  "productUrl": "https://www.dell.com/en-au/shop/kvm-switches/ar/8326",
+  "notes": "1U KVM over IP switch (Avocent MergePoint Unity based): 16 ARI ports, two remote users plus a local console, dual LAN and dual power. Check: LAN count, power inlets and local console ports against your unit.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "KVM link",
+    "connector": "RJ45",
+    "count": 16,
+    "prefix": "ARI port (Cat 5 to SIP dongle)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "LAN"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Other",
+    "connector": "VGA",
+    "count": 1,
+    "prefix": "Local console VGA"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 2,
+    "prefix": "Local console USB"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "RS-232",
+    "connector": "DB9",
+    "count": 1,
+    "prefix": "Setup (serial)"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 2,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "dell-dmpu4032",
+  "manufacturer": "Dell",
+  "partNumber": "DMPU4032",
+  "name": "Remote Console Switch DMPU4032, 32 ports, 1 local + 4 remote users",
+  "family": "Dell Remote Console Switch (DMPU)",
+  "category": "control",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Dell KVM switch and rack console user guides (Avocent-built); port counts from the model number",
+  "productUrl": "https://www.dell.com/en-au/shop/kvm-switches/ar/8326",
+  "notes": "1U KVM over IP switch (Avocent MergePoint Unity based): 32 ARI ports, four remote users plus a local console, dual LAN and dual power. Check: LAN count, power inlets and local console ports against your unit.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "KVM link",
+    "connector": "RJ45",
+    "count": 32,
+    "prefix": "ARI port (Cat 5 to SIP dongle)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "LAN"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Other",
+    "connector": "VGA",
+    "count": 1,
+    "prefix": "Local console VGA"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 2,
+    "prefix": "Local console USB"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "RS-232",
+    "connector": "DB9",
+    "count": 1,
+    "prefix": "Setup (serial)"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 2,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "dell-2161ds-2",
+  "manufacturer": "Dell",
+  "partNumber": "2161DS-2",
+  "name": "Console Switch 2161DS-2, 16 ports, 1 local + 2 remote users (legacy)",
+  "family": "Dell Remote Console Switch (legacy)",
+  "category": "control",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Dell KVM switch and rack console user guides (Avocent-built); port counts from the model number",
+  "productUrl": "https://www.dell.com/en-au/shop/kvm-switches/ar/8326",
+  "notes": "Legacy 1U KVM over IP switch: 16 ARI ports for Dell SIP dongles, two remote users and one local console (PS/2 or USB). Single supply. Check: LAN count, power inlets and local console ports against your unit.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "KVM link",
+    "connector": "RJ45",
+    "count": 16,
+    "prefix": "ARI port (Cat 5 to SIP dongle)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "LAN"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Other",
+    "connector": "VGA",
+    "count": 1,
+    "prefix": "Local console VGA"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 2,
+    "prefix": "Local console USB"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "PS/2",
+    "count": 2,
+    "prefix": "Local console PS/2"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "RS-232",
+    "connector": "DB9",
+    "count": 1,
+    "prefix": "Setup (serial)"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "dell-4161ds",
+  "manufacturer": "Dell",
+  "partNumber": "4161DS",
+  "name": "Console Switch 4161DS, 16 ports, 1 local + 4 remote users (legacy)",
+  "family": "Dell Remote Console Switch (legacy)",
+  "category": "control",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Dell KVM switch and rack console user guides (Avocent-built); port counts from the model number",
+  "productUrl": "https://www.dell.com/en-au/shop/kvm-switches/ar/8326",
+  "notes": "Legacy 1U KVM over IP switch: 16 ARI ports, four remote users and one local console, dual supply. Check: LAN count, power inlets and local console ports against your unit.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "KVM link",
+    "connector": "RJ45",
+    "count": 16,
+    "prefix": "ARI port (Cat 5 to SIP dongle)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "LAN"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Other",
+    "connector": "VGA",
+    "count": 1,
+    "prefix": "Local console VGA"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 2,
+    "prefix": "Local console USB"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "PS/2",
+    "count": 2,
+    "prefix": "Local console PS/2"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "RS-232",
+    "connector": "DB9",
+    "count": 1,
+    "prefix": "Setup (serial)"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 2,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "dell-2160as",
+  "manufacturer": "Dell",
+  "partNumber": "2160AS",
+  "name": "Console Switch 2160AS, 16 ports, 2 local users, analogue (legacy)",
+  "family": "Dell Remote Console Switch (legacy)",
+  "category": "control",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Dell KVM switch and rack console user guides (Avocent-built); port counts from the model number",
+  "productUrl": "https://www.dell.com/en-au/shop/kvm-switches/ar/8326",
+  "notes": "Legacy 1U analogue KVM switch: 16 ARI ports, one local console and one extended analogue user over Cat 5. No IP access. Check: LAN count, power inlets and local console ports against your unit.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "KVM link",
+    "connector": "RJ45",
+    "count": 16,
+    "prefix": "ARI port (Cat 5 to SIP dongle)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "KVM link",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Analog user (Cat 5 to user station)"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Other",
+    "connector": "VGA",
+    "count": 1,
+    "prefix": "Local console VGA"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 2,
+    "prefix": "Local console USB"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "PS/2",
+    "count": 2,
+    "prefix": "Local console PS/2"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "dell-dkmmled185",
+  "manufacturer": "Dell",
+  "partNumber": "DKMMLED185-001",
+  "name": "18.5 in LED rack console, 1U (KMM)",
+  "family": "Dell rack console",
+  "category": "control",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Dell KVM switch and rack console user guides (Avocent-built); port counts from the model number",
+  "productUrl": "https://www.dell.com/en-au/shop/kvm-switches/ar/8326",
+  "notes": "1U slide-out 18.5 in LED monitor, keyboard and touch pad for the local console of a Dell KVM switch, which usually sits in the U below or mounts behind the tray. Check: power inlet (some ship with an external adapter).",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Other",
+    "connector": "VGA",
+    "count": 1,
+    "prefix": "Video In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 1,
+    "prefix": "Keyboard/mouse (USB)"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "dell-17fp",
+  "manufacturer": "Dell",
+  "partNumber": "17FP",
+  "name": "PowerEdge 17FP 17 in rack console, 1U (legacy)",
+  "family": "Dell rack console",
+  "category": "control",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Dell KVM switch and rack console user guides (Avocent-built); port counts from the model number",
+  "productUrl": "https://www.dell.com/en-au/shop/kvm-switches/ar/8326",
+  "notes": "Legacy 1U slide-out 17 in LCD, keyboard and touch pad for a Dell KVM switch local console. Check: connectors.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Other",
+    "connector": "VGA",
+    "count": 1,
+    "prefix": "Video In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Other",
+    "connector": "PS/2",
+    "count": 2,
+    "prefix": "Keyboard/mouse (PS/2)"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 1,
+    "prefix": "Keyboard/mouse (USB)"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ }
+]
