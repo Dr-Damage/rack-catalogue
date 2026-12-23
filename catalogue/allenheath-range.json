@@ -1,0 +1,1041 @@
+[
+ {
+  "id": "ah-sq-rack",
+  "manufacturer": "Allen & Heath",
+  "partNumber": "SQ-Rack",
+  "name": "SQ-Rack digital rack mixer",
+  "family": "SQ",
+  "category": "audio",
+  "ru": 4,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Allen & Heath SQ-Rack data sheet",
+  "productUrl": "https://www.allen-heath.com/hardware/sq/",
+  "notes": "48-channel 96 kHz mixer in a rack box. Stage boxes join on SLink. Dante comes on an optional card.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 16,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 4,
+    "prefix": "Stereo In ST1/ST2 (L/R)"
+   },
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "3.5mm TRS",
+    "count": 1,
+    "prefix": "Stereo In ST3"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 12,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 2,
+    "prefix": "Line Out (jack)"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "AES/EBU",
+    "connector": "XLR3M",
+    "count": 1,
+    "prefix": "AES Out"
+   },
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 1,
+    "prefix": "Talkback"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "etherCON",
+    "count": 1,
+    "prefix": "SLink"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 1,
+    "prefix": "I/O Port (Dante, Waves, MADI card)"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 1,
+    "prefix": "USB-A"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-B",
+    "count": 1,
+    "prefix": "USB-B"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "1/4\" TRS",
+    "count": 1,
+    "prefix": "Footswitch"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 1,
+    "prefix": "Headphone"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 75,
+  "weightKg": 5.8,
+  "depthMm": 173
+ },
+ {
+  "id": "ah-cq-18t",
+  "manufacturer": "Allen & Heath",
+  "partNumber": "CQ-18T",
+  "name": "CQ-18T digital mixer",
+  "family": "CQ",
+  "category": "audio",
+  "ru": 6,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Allen & Heath CQ data sheet",
+  "productUrl": "https://www.allen-heath.com/hardware/cq/",
+  "notes": "Touchscreen mixer, 346 mm wide; rack mounts with an optional kit. Check: rack height with the kit.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 8,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR/TRS combo",
+    "count": 8,
+    "prefix": "Mic/Line In (combo)"
+   },
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 2,
+    "prefix": "Stereo In (L/R)"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 2,
+    "prefix": "Main Out"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 6,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 2,
+    "prefix": "Headphone"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 1,
+    "prefix": "USB-A"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-B",
+    "count": 1,
+    "prefix": "USB-B"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "1/4\" TRS",
+    "count": 1,
+    "prefix": "Footswitch"
+   },
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Power",
+    "connector": "DC jack",
+    "count": 1,
+    "prefix": "12 V DC In"
+   }
+  ],
+  "powerW": 35,
+  "weightKg": 3,
+  "depthMm": 89,
+  "boxMm": {
+   "w": 346,
+   "h": 242
+  }
+ },
+ {
+  "id": "ah-cq-12t",
+  "manufacturer": "Allen & Heath",
+  "partNumber": "CQ-12T",
+  "name": "CQ-12T digital mixer",
+  "family": "CQ",
+  "category": "audio",
+  "ru": 6,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Allen & Heath CQ data sheet",
+  "productUrl": "https://www.allen-heath.com/hardware/cq/",
+  "notes": "Touchscreen mixer; rack mounts with an optional kit. Check: rack height with the kit.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 5,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR/TRS combo",
+    "count": 5,
+    "prefix": "Mic/Line In (combo)"
+   },
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 2,
+    "prefix": "Stereo In (L/R)"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 2,
+    "prefix": "Main Out"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 6,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 1,
+    "prefix": "Headphone"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 1,
+    "prefix": "USB-A"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-B",
+    "count": 1,
+    "prefix": "USB-B"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Power",
+    "connector": "DC jack",
+    "count": 1,
+    "prefix": "12 V DC In"
+   }
+  ]
+ },
+ {
+  "id": "ah-cq-20b",
+  "manufacturer": "Allen & Heath",
+  "partNumber": "CQ-20B",
+  "name": "CQ-20B digital rack mixer",
+  "family": "CQ",
+  "category": "audio",
+  "ru": 3,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Allen & Heath CQ data sheet",
+  "productUrl": "https://www.allen-heath.com/hardware/cq/",
+  "notes": "Screenless mixer run from an app; rack mounts with an optional kit. Check: rack height with the kit.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 8,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR/TRS combo",
+    "count": 6,
+    "prefix": "Mic/Line In (combo)"
+   },
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 2,
+    "prefix": "Hi-Z In"
+   },
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 2,
+    "prefix": "Stereo In (L/R)"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 2,
+    "prefix": "Main Out"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 6,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 2,
+    "prefix": "Alt Out"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 1,
+    "prefix": "Headphone"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 1,
+    "prefix": "USB-A"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-B",
+    "count": 1,
+    "prefix": "USB-B"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "ah-qu-sb",
+  "manufacturer": "Allen & Heath",
+  "partNumber": "Qu-SB",
+  "name": "Qu-SB digital rack mixer",
+  "family": "Qu",
+  "category": "audio",
+  "ru": 4,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Allen & Heath Qu-SB data sheet",
+  "productUrl": "https://www.allen-heath.com/hardware/",
+  "notes": "Portable 18-in 14-out rack mixer with a dSNAKE port for stage boxes. Check: XLR output count.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR/TRS combo",
+    "count": 16,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 2,
+    "prefix": "Stereo In (L/R)"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 12,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 2,
+    "prefix": "Matrix Out"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 1,
+    "prefix": "Headphone"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 1,
+    "prefix": "USB-A"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-B",
+    "count": 1,
+    "prefix": "USB-B"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "etherCON",
+    "count": 1,
+    "prefix": "dSNAKE"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 55,
+  "weightKg": 5.7
+ },
+ {
+  "id": "ah-ar84",
+  "manufacturer": "Allen & Heath",
+  "partNumber": "AR84",
+  "name": "AR84 dSNAKE expander, 8 in / 4 out",
+  "family": "dSNAKE",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Allen & Heath AR84 data sheet",
+  "productUrl": "https://www.allen-heath.com/hardware/",
+  "notes": "Stage box for GLD, Qu and SQ. Check: which face the XLRs are on.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 8,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 4,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "etherCON",
+    "count": 1,
+    "prefix": "dSNAKE"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "etherCON",
+    "count": 1,
+    "prefix": "Expander"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 20
+ },
+ {
+  "id": "ah-idr-16",
+  "manufacturer": "Allen & Heath",
+  "partNumber": "iDR-16",
+  "name": "iDR-16 MixRack, 16 in / 8 out",
+  "family": "iLive",
+  "category": "audio",
+  "ru": 3,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Allen & Heath iDR getting started guide",
+  "productUrl": "https://www.allen-heath.com/hardware/",
+  "notes": "MixRack for iLive consoles, still common in churches and theatres. Check: depth and weight.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 16,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 8,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 3,
+    "prefix": "Network"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "ACE (Port A)"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "PL-Anet"
+   },
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Other",
+    "connector": "MIDI DIN",
+    "count": 1,
+    "prefix": "MIDI In"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Other",
+    "connector": "MIDI DIN",
+    "count": 1,
+    "prefix": "MIDI Out"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 1,
+    "prefix": "Port B Card (Dante, MADI, ACE)"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 1,
+    "prefix": "Headphone"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "Locking DC",
+    "count": 1,
+    "prefix": "Backup DC In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "ah-idr-32",
+  "manufacturer": "Allen & Heath",
+  "partNumber": "iDR-32",
+  "name": "iDR-32 MixRack, 32 in / 16 out",
+  "family": "iLive",
+  "category": "audio",
+  "ru": 6,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Allen & Heath iDR getting started guide",
+  "productUrl": "https://www.allen-heath.com/hardware/",
+  "notes": "MixRack for iLive consoles, still common in churches and theatres. Check: depth and weight.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 32,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 16,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 3,
+    "prefix": "Network"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "ACE (Port A)"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "PL-Anet"
+   },
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Other",
+    "connector": "MIDI DIN",
+    "count": 1,
+    "prefix": "MIDI In"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Other",
+    "connector": "MIDI DIN",
+    "count": 1,
+    "prefix": "MIDI Out"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 1,
+    "prefix": "Port B Card (Dante, MADI, ACE)"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 1,
+    "prefix": "Headphone"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "Locking DC",
+    "count": 1,
+    "prefix": "Backup DC In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "ah-idr-48",
+  "manufacturer": "Allen & Heath",
+  "partNumber": "iDR-48",
+  "name": "iDR-48 MixRack, 48 in / 24 out",
+  "family": "iLive",
+  "category": "audio",
+  "ru": 8,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Allen & Heath iDR getting started guide",
+  "productUrl": "https://www.allen-heath.com/hardware/",
+  "notes": "MixRack for iLive consoles, still common in churches and theatres. Check: depth and weight.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 48,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 24,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 3,
+    "prefix": "Network"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "ACE (Port A)"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "PL-Anet"
+   },
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Other",
+    "connector": "MIDI DIN",
+    "count": 1,
+    "prefix": "MIDI In"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Other",
+    "connector": "MIDI DIN",
+    "count": 1,
+    "prefix": "MIDI Out"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 1,
+    "prefix": "Port B Card (Dante, MADI, ACE)"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 1,
+    "prefix": "Headphone"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "Locking DC",
+    "count": 1,
+    "prefix": "Backup DC In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "ah-idr-64",
+  "manufacturer": "Allen & Heath",
+  "partNumber": "iDR-64",
+  "name": "iDR-64 MixRack, 64 in / 32 out",
+  "family": "iLive",
+  "category": "audio",
+  "ru": 9,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Allen & Heath iDR getting started guide",
+  "productUrl": "https://www.allen-heath.com/hardware/",
+  "notes": "MixRack for iLive consoles, still common in churches and theatres. Check: depth and weight.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 64,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 32,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 3,
+    "prefix": "Network"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "ACE (Port A)"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "PL-Anet"
+   },
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Other",
+    "connector": "MIDI DIN",
+    "count": 1,
+    "prefix": "MIDI In"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Other",
+    "connector": "MIDI DIN",
+    "count": 1,
+    "prefix": "MIDI Out"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 1,
+    "prefix": "Port B Card (Dante, MADI, ACE)"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 1,
+    "prefix": "Headphone"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "Locking DC",
+    "count": 1,
+    "prefix": "Backup DC In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ }
+]

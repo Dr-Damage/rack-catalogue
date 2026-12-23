@@ -1,0 +1,342 @@
+[
+ {
+  "id": "nexo-nxamp4x1mk2",
+  "manufacturer": "NEXO",
+  "partNumber": "NXAMP4x1mk2",
+  "name": "NXAMP4x1mk2 4-channel powered controller",
+  "family": "NXAMPmk2",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": true,
+  "verified": true,
+  "source": "NEXO and Yamaha NXAMPmk2 product pages",
+  "productUrl": "https://www.nexo-sa.com/",
+  "notes": "Four-channel amplifier and processor for NEXO loudspeakers. Dante, AES/EBU or EtherSound come on an optional card.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 1,
+    "prefix": "Network card slot (Dante, AES67, EtherSound)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "RS-232",
+    "connector": "DB9",
+    "count": 1,
+    "prefix": "RS-232"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "DB25",
+    "count": 1,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "powerCON",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 15.7,
+  "depthMm": 502
+ },
+ {
+  "id": "nexo-nxamp4x2mk2",
+  "manufacturer": "NEXO",
+  "partNumber": "NXAMP4x2mk2",
+  "name": "NXAMP4x2mk2 4-channel powered controller",
+  "family": "NXAMPmk2",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": true,
+  "verified": true,
+  "source": "NEXO and Yamaha NXAMPmk2 product pages",
+  "productUrl": "https://www.nexo-sa.com/",
+  "notes": "Four-channel amplifier and processor for NEXO loudspeakers. Dante, AES/EBU or EtherSound come on an optional card.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 1,
+    "prefix": "Network card slot (Dante, AES67, EtherSound)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "RS-232",
+    "connector": "DB9",
+    "count": 1,
+    "prefix": "RS-232"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "DB25",
+    "count": 1,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "powerCON",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 16.1,
+  "depthMm": 502
+ },
+ {
+  "id": "nexo-nxamp4x4mk2",
+  "manufacturer": "NEXO",
+  "partNumber": "NXAMP4x4mk2",
+  "name": "NXAMP4x4mk2 4-channel powered controller",
+  "family": "NXAMPmk2",
+  "category": "audio",
+  "ru": 3,
+  "widthCols": 12,
+  "fullDepth": true,
+  "verified": true,
+  "source": "NEXO and Yamaha NXAMPmk2 product pages",
+  "productUrl": "https://www.nexo-sa.com/",
+  "notes": "Four-channel amplifier and processor for NEXO loudspeakers. Dante, AES/EBU or EtherSound come on an optional card. Two mains inlets.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 1,
+    "prefix": "Network card slot (Dante, AES67, EtherSound)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "RS-232",
+    "connector": "DB9",
+    "count": 1,
+    "prefix": "RS-232"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "DB25",
+    "count": 1,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "powerCON",
+    "count": 2,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 24.9,
+  "depthMm": 502
+ },
+ {
+  "id": "nexo-dtdcontroller-t",
+  "manufacturer": "NEXO",
+  "partNumber": "DTDcontroller-T",
+  "name": "DTDcontroller TD loudspeaker controller",
+  "family": "DTD",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 6,
+  "fullDepth": false,
+  "verified": false,
+  "source": "General product knowledge, not checked against the maker's sheet",
+  "productUrl": "https://www.nexo-sa.com/",
+  "notes": "Two in, three out loudspeaker controller, half rack width. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 2,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 3,
+    "prefix": "Analogue Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "AES/EBU",
+    "connector": "RCA",
+    "count": 1,
+    "prefix": "S/PDIF In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-B",
+    "count": 1,
+    "prefix": "USB Audio In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "nexo-dtdamp4x0-7",
+  "manufacturer": "NEXO",
+  "partNumber": "DTDAMP4x0.7",
+  "name": "DTDAMP4x0.7 4-channel amplifier",
+  "family": "DTD",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "General product knowledge, not checked against the maker's sheet",
+  "productUrl": "https://www.nexo-sa.com/",
+  "notes": "Four-channel amplifier for use with the DTDcontroller. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "powerCON",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "nexo-dtdamp4x1-3",
+  "manufacturer": "NEXO",
+  "partNumber": "DTDAMP4x1.3",
+  "name": "DTDAMP4x1.3 4-channel amplifier",
+  "family": "DTD",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "General product knowledge, not checked against the maker's sheet",
+  "productUrl": "https://www.nexo-sa.com/",
+  "notes": "Four-channel amplifier for use with the DTDcontroller. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "powerCON",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ }
+]

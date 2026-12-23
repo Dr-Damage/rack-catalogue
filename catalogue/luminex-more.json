@@ -1,0 +1,349 @@
+[
+ {
+  "id": "luminex-gigacore-30i",
+  "manufacturer": "Luminex",
+  "partNumber": "GigaCore 30i",
+  "name": "GigaCore 30i AV network switch",
+  "family": "GigaCore",
+  "category": "network",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Luminex product specification sheet",
+  "productUrl": "https://www.luminex.be/products/",
+  "notes": "24 gigabit ports and six SFP+ cages for Dante, AVB and lighting networks. One or two plug-in supplies, up to 1050 W with PoE. The 10G model runs the SFP+ cages at 10 Gb/s. Check: serial port face.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 24,
+    "prefix": "LAN"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "SFP",
+    "connector": "SFP+",
+    "count": 6,
+    "prefix": "SFP+"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-C",
+    "count": 1,
+    "prefix": "Serial"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 2,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 50,
+  "weightKg": 4.7,
+  "depthMm": 309
+ },
+ {
+  "id": "luminex-gigacore-10i",
+  "manufacturer": "Luminex",
+  "partNumber": "GigaCore 10i",
+  "name": "GigaCore 10i AV network switch",
+  "family": "GigaCore",
+  "category": "network",
+  "ru": 1,
+  "widthCols": 6,
+  "fullDepth": false,
+  "verified": false,
+  "source": "General product knowledge, not checked against the maker's sheet",
+  "productUrl": "https://www.luminex.be/products/",
+  "notes": "Eight ports and two SFP+ cages. Made for Dante, AVB and lighting networks; PoE is an option. Check: ports, width and size.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 8,
+    "prefix": "LAN"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "SFP",
+    "connector": "SFP+",
+    "count": 2,
+    "prefix": "SFP+"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "luminex-gigacore-10t",
+  "manufacturer": "Luminex",
+  "partNumber": "GigaCore 10t",
+  "name": "GigaCore 10t AV network switch",
+  "family": "GigaCore",
+  "category": "network",
+  "ru": 1,
+  "widthCols": 6,
+  "fullDepth": false,
+  "verified": false,
+  "source": "General product knowledge, not checked against the maker's sheet",
+  "productUrl": "https://www.luminex.be/products/",
+  "notes": "Eight etherCON ports and two fibre ports for touring. Made for Dante, AVB and lighting networks; PoE is an option. Check: ports, width and size.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "etherCON",
+    "count": 8,
+    "prefix": "LAN"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Fibre",
+    "connector": "opticalCON DUO",
+    "count": 2,
+    "prefix": "Fibre"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "luminex-gigacore-14r",
+  "manufacturer": "Luminex",
+  "partNumber": "GigaCore 14R",
+  "name": "GigaCore 14R AV network switch",
+  "family": "GigaCore",
+  "category": "network",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "General product knowledge, not checked against the maker's sheet",
+  "productUrl": "https://www.luminex.be/products/",
+  "notes": "12 etherCON ports and two SFP cages for touring. Made for Dante, AVB and lighting networks; PoE is an option. Check: ports, width and size.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "etherCON",
+    "count": 12,
+    "prefix": "LAN"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "SFP",
+    "connector": "SFP",
+    "count": 2,
+    "prefix": "SFP"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "luminex-gigacore-16xt",
+  "manufacturer": "Luminex",
+  "partNumber": "GigaCore 16Xt",
+  "name": "GigaCore 16Xt AV network switch",
+  "family": "GigaCore",
+  "category": "network",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "General product knowledge, not checked against the maker's sheet",
+  "productUrl": "https://www.luminex.be/products/",
+  "notes": "12 etherCON ports and four fibre ports for touring. Made for Dante, AVB and lighting networks; PoE is an option. Check: ports, width and size.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "etherCON",
+    "count": 12,
+    "prefix": "LAN"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Fibre",
+    "connector": "opticalCON DUO",
+    "count": 4,
+    "prefix": "Fibre"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "luminex-gigacore-16i",
+  "manufacturer": "Luminex",
+  "partNumber": "GigaCore 16i",
+  "name": "GigaCore 16i AV network switch",
+  "family": "GigaCore",
+  "category": "network",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "General product knowledge, not checked against the maker's sheet",
+  "productUrl": "https://www.luminex.be/products/",
+  "notes": "12 ports and four SFP+ cages. Made for Dante, AVB and lighting networks; PoE is an option. Check: ports, width and size.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 12,
+    "prefix": "LAN"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "SFP",
+    "connector": "SFP+",
+    "count": 4,
+    "prefix": "SFP+"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "luminex-gigacore-20t",
+  "manufacturer": "Luminex",
+  "partNumber": "GigaCore 20t",
+  "name": "GigaCore 20t AV network switch",
+  "family": "GigaCore",
+  "category": "network",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "General product knowledge, not checked against the maker's sheet",
+  "productUrl": "https://www.luminex.be/products/",
+  "notes": "Eight etherCON, eight RJ45 and four SFP+ cages. Made for Dante, AVB and lighting networks; PoE is an option. Check: ports, width and size.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "etherCON",
+    "count": 8,
+    "prefix": "LAN"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 8,
+    "prefix": "LAN (RJ45)"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "SFP",
+    "connector": "SFP+",
+    "count": 4,
+    "prefix": "SFP+"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "luminex-gigacore-26i",
+  "manufacturer": "Luminex",
+  "partNumber": "GigaCore 26i",
+  "name": "GigaCore 26i AV network switch",
+  "family": "GigaCore",
+  "category": "network",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "General product knowledge, not checked against the maker's sheet",
+  "productUrl": "https://www.luminex.be/products/",
+  "notes": "24 ports and two SFP cages. Made for Dante, AVB and lighting networks; PoE is an option. Check: ports, width and size.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 24,
+    "prefix": "LAN"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "SFP",
+    "connector": "SFP",
+    "count": 2,
+    "prefix": "SFP"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ }
+]

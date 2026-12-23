@@ -1,0 +1,605 @@
+[
+ {
+  "id": "glensound-dark88-mkii",
+  "manufacturer": "Glensound",
+  "partNumber": "DARK88 MKII",
+  "name": "DARK88 MKII Dante break-out box, 8 in / 8 out",
+  "family": "DARK",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Glensound product listing",
+  "productUrl": "https://www.glensound.com/",
+  "notes": "Eight analogue inputs and outputs. Redundant network (copper or fibre) and mains. Check: a GPO connector is listed but its type is not.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 8,
+    "prefix": "Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 8,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "SFP",
+    "connector": "SFP",
+    "count": 2,
+    "prefix": "Dante SFP Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 2,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 16,
+  "weightKg": 3,
+  "depthMm": 303,
+  "dante": {
+   "tx": 8,
+   "rx": 8
+  }
+ },
+ {
+  "id": "glensound-dark8lo",
+  "manufacturer": "Glensound",
+  "partNumber": "DARK8LO",
+  "name": "DARK8LO Dante break-out box",
+  "family": "DARK",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "General product knowledge, not checked against the maker's sheet",
+  "productUrl": "https://www.glensound.com/",
+  "notes": "Eight analogue outputs. Redundant network (copper or fibre) and mains. Check: ports taken from the DARK88 MKII.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 8,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "SFP",
+    "connector": "SFP",
+    "count": 2,
+    "prefix": "Dante SFP Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 2,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 16,
+  "depthMm": 303,
+  "dante": {
+   "tx": 0,
+   "rx": 8
+  }
+ },
+ {
+  "id": "glensound-dark8mai",
+  "manufacturer": "Glensound",
+  "partNumber": "DARK8MAI",
+  "name": "DARK8MAI Dante break-out box",
+  "family": "DARK",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "General product knowledge, not checked against the maker's sheet",
+  "productUrl": "https://www.glensound.com/",
+  "notes": "Eight mic or line inputs. Redundant network (copper or fibre) and mains. Check: ports taken from the DARK88 MKII.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 8,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "SFP",
+    "connector": "SFP",
+    "count": 2,
+    "prefix": "Dante SFP Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 2,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 16,
+  "depthMm": 303,
+  "dante": {
+   "tx": 8,
+   "rx": 0
+  }
+ },
+ {
+  "id": "glensound-dark8mair",
+  "manufacturer": "Glensound",
+  "partNumber": "DARK8MAIR",
+  "name": "DARK8MAIR Dante 8-channel mic / line input",
+  "family": "DARK",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Glensound product listing",
+  "productUrl": "https://www.glensound.com/",
+  "notes": "Eight switchable mic or line inputs, powered over PoE. Check: other power inputs and network port face.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 8,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "etherCON",
+    "count": 2,
+    "prefix": "Dante Pri/Sec (PoE)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "SFP",
+    "connector": "SFP",
+    "count": 2,
+    "prefix": "Dante SFP Pri/Sec"
+   }
+  ],
+  "weightKg": 1.9,
+  "dante": {
+   "tx": 8,
+   "rx": 0
+  }
+ },
+ {
+  "id": "glensound-dark1616m",
+  "manufacturer": "Glensound",
+  "partNumber": "DARK1616M",
+  "name": "DARK1616M Dante interface",
+  "family": "DARK",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Glensound product listing",
+  "productUrl": "https://www.glensound.com/",
+  "notes": "16 mic or line inputs, 16 line outputs and eight AES3 in and out, with redundant network (copper or fibre) and mains.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "DB25",
+    "count": 2,
+    "prefix": "Analogue In (8 ch each)"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "DB25",
+    "count": 2,
+    "prefix": "Analogue Out (8 ch each)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "AES/EBU",
+    "connector": "DB25",
+    "count": 2,
+    "prefix": "AES In/Out (8 ch each)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "etherCON",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "SFP",
+    "connector": "SFP",
+    "count": 2,
+    "prefix": "Dante SFP Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "DB9",
+    "count": 1,
+    "prefix": "GPO"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "Mini-USB",
+    "count": 1,
+    "prefix": "USB"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 2,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 3.3,
+  "depthMm": 300,
+  "dante": {
+   "tx": 32,
+   "rx": 32
+  }
+ },
+ {
+  "id": "glensound-dark1616",
+  "manufacturer": "Glensound",
+  "partNumber": "DARK1616",
+  "name": "DARK1616 Dante interface",
+  "family": "DARK",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "General product knowledge, not checked against the maker's sheet",
+  "productUrl": "https://www.glensound.com/",
+  "notes": "16 line inputs, 16 line outputs and eight AES3 in and out, with redundant network (copper or fibre) and mains. Check: ports taken from the DARK1616M.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "DB25",
+    "count": 2,
+    "prefix": "Analogue In (8 ch each)"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "DB25",
+    "count": 2,
+    "prefix": "Analogue Out (8 ch each)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "AES/EBU",
+    "connector": "DB25",
+    "count": 2,
+    "prefix": "AES In/Out (8 ch each)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "etherCON",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "SFP",
+    "connector": "SFP",
+    "count": 2,
+    "prefix": "Dante SFP Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "DB9",
+    "count": 1,
+    "prefix": "GPO"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "Mini-USB",
+    "count": 1,
+    "prefix": "USB"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 2,
+    "prefix": "AC In"
+   }
+  ],
+  "depthMm": 300,
+  "dante": {
+   "tx": 32,
+   "rx": 32
+  }
+ },
+ {
+  "id": "glensound-dark1616d",
+  "manufacturer": "Glensound",
+  "partNumber": "DARK1616D",
+  "name": "DARK1616D Dante interface",
+  "family": "DARK",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "General product knowledge, not checked against the maker's sheet",
+  "productUrl": "https://www.glensound.com/",
+  "notes": "Eight AES3 in and out, with redundant network (copper or fibre) and mains. Check: ports taken from the DARK1616M.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "AES/EBU",
+    "connector": "DB25",
+    "count": 2,
+    "prefix": "AES In/Out (8 ch each)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "etherCON",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "SFP",
+    "connector": "SFP",
+    "count": 2,
+    "prefix": "Dante SFP Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "DB9",
+    "count": 1,
+    "prefix": "GPO"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "Mini-USB",
+    "count": 1,
+    "prefix": "USB"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 2,
+    "prefix": "AC In"
+   }
+  ],
+  "depthMm": 300,
+  "dante": {
+   "tx": 16,
+   "rx": 16
+  }
+ },
+ {
+  "id": "glensound-dark16o",
+  "manufacturer": "Glensound",
+  "partNumber": "DARK16O",
+  "name": "DARK16O Dante interface",
+  "family": "DARK",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "General product knowledge, not checked against the maker's sheet",
+  "productUrl": "https://www.glensound.com/",
+  "notes": "16 analogue outputs, with redundant network (copper or fibre) and mains. Check: ports taken from the DARK1616M.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "DB25",
+    "count": 2,
+    "prefix": "Analogue Out (8 ch each)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "etherCON",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "SFP",
+    "connector": "SFP",
+    "count": 2,
+    "prefix": "Dante SFP Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "DB9",
+    "count": 1,
+    "prefix": "GPO"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "Mini-USB",
+    "count": 1,
+    "prefix": "USB"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 2,
+    "prefix": "AC In"
+   }
+  ],
+  "depthMm": 300,
+  "dante": {
+   "tx": 0,
+   "rx": 16
+  }
+ },
+ {
+  "id": "glensound-dark16i",
+  "manufacturer": "Glensound",
+  "partNumber": "DARK16I",
+  "name": "DARK16I Dante interface",
+  "family": "DARK",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "General product knowledge, not checked against the maker's sheet",
+  "productUrl": "https://www.glensound.com/",
+  "notes": "16 analogue inputs, with redundant network (copper or fibre) and mains. Check: ports taken from the DARK1616M.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "DB25",
+    "count": 2,
+    "prefix": "Analogue In (8 ch each)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "etherCON",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "SFP",
+    "connector": "SFP",
+    "count": 2,
+    "prefix": "Dante SFP Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "DB9",
+    "count": 1,
+    "prefix": "GPO"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "Mini-USB",
+    "count": 1,
+    "prefix": "USB"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 2,
+    "prefix": "AC In"
+   }
+  ],
+  "depthMm": 300,
+  "dante": {
+   "tx": 16,
+   "rx": 0
+  }
+ }
+]

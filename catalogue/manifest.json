@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "version": "20ebed71aaa5",
- "updated": "2026-12-23T14:57:30Z",
- "entries": 3600,
+ "version": "e56cc9447f7c",
+ "updated": "2026-12-23T15:15:40Z",
+ "entries": 4374,
  "files": {
   "ross.json": {
    "sha256": "add560230d3a8086d9711e1a9fab4b14553a3502d36b2d07c7d51bbed4eb3146",
@@ -1333,6 +1333,266 @@
    "sha256": "dbb068c7439c82a3464fc1b6d93b62be137604f9d7cc19d673dcf4063ffd8a9c",
    "entries": 10,
    "bytes": 15126
+  },
+  "l-acoustics.json": {
+   "sha256": "7a996e00e75f33fa3bf978d5b8b27d8a42096f7272f4f302a40185b1dd979216",
+   "entries": 12,
+   "bytes": 19471
+  },
+  "dbaudio.json": {
+   "sha256": "9f33d8120835018cbebea192b53c5ba847b90f496c60e40226e338e28dc8a01c",
+   "entries": 16,
+   "bytes": 27646
+  },
+  "powersoft.json": {
+   "sha256": "f65d4bd950cad54ad35e13882ef9002c1fae19fc410479d65131f1d381ed9e76",
+   "entries": 57,
+   "bytes": 82379
+  },
+  "labgruppen.json": {
+   "sha256": "884392c6786e32f50639cb878441dc28d76b00d00a3e7bc868e6805dfc5bdd32",
+   "entries": 22,
+   "bytes": 28312
+  },
+  "nexo.json": {
+   "sha256": "d357e199b5fcf3181bb8be538f3077728ecee130a13c8c5c3b035292a81cd6b9",
+   "entries": 6,
+   "bytes": 7325
+  },
+  "martinaudio.json": {
+   "sha256": "1173918512611defc2a86f4d6a57c6065740c0f58683f17c5ede7c6f2fc83214",
+   "entries": 10,
+   "bytes": 13450
+  },
+  "meyersound.json": {
+   "sha256": "b47682b0372d66dd60bb10ea762f390c3795a33bbcc0d241cb1826f64658d585",
+   "entries": 6,
+   "bytes": 7465
+  },
+  "crown.json": {
+   "sha256": "4143a19d88f22017f388bb791287eb1a2067dc9f04e8040ff59c1077f11ffba8",
+   "entries": 47,
+   "bytes": 63996
+  },
+  "qsc.json": {
+   "sha256": "cc08c841dd1f141cf53ad9e6f7565ab233dad87c0b18b7cf8fece589f8c5ef06",
+   "entries": 33,
+   "bytes": 40603
+  },
+  "linea.json": {
+   "sha256": "26269823ec75b8b85f1da374c314ecd8fb94b68fee4617ef9865565ef738dac4",
+   "entries": 15,
+   "bytes": 20793
+  },
+  "rcf.json": {
+   "sha256": "28e870e6264cf974132ea285ae18b2cc5e0ba34e251f254191a6226a90d99727",
+   "entries": 2,
+   "bytes": 3054
+  },
+  "bose.json": {
+   "sha256": "2ef090c6f49226a46adbe9830e12791c256a0741d52b671ac6601d079cf1e376",
+   "entries": 14,
+   "bytes": 21641
+  },
+  "dynacord-more.json": {
+   "sha256": "e6f216079fdbe1fa98e0e9cb3d04801accac31592787543ba2ce159ca07c1ad3",
+   "entries": 11,
+   "bytes": 14209
+  },
+  "yamaha-more.json": {
+   "sha256": "e10463cf7feb1c05964dd76eeb3c2c8e8ea287c2ad2da4b002f71517ac6ff0c0",
+   "entries": 63,
+   "bytes": 89267
+  },
+  "midas.json": {
+   "sha256": "8bce535b0d144387f8759207f3e8394933f8d67b9db123df5a80cfeafe05e838",
+   "entries": 16,
+   "bytes": 24763
+  },
+  "klarkteknik-more.json": {
+   "sha256": "266eab0f824aac8adefa053a2037401a858cda68137945ba574d033c54b54d48",
+   "entries": 6,
+   "bytes": 5783
+  },
+  "allenheath-range.json": {
+   "sha256": "569c94b6690b6162cb38cfa8baccd105f6031ef7f20ec99e799d0be0b5870b0f",
+   "entries": 10,
+   "bytes": 20407
+  },
+  "digico-more.json": {
+   "sha256": "6e1588578be5249d952ac36e4b03439f275f4611fb68bbf1df5160ab07e45c6e",
+   "entries": 7,
+   "bytes": 8596
+  },
+  "avid-venue.json": {
+   "sha256": "a908fcdd6b8c6f7d05f26bdbeabea5162dbcd68dcb9711995d9b4774043e84f1",
+   "entries": 8,
+   "bytes": 10998
+  },
+  "ssl-more.json": {
+   "sha256": "1abf80b12d98d4030e4df140ca9bdd48928ab8f31fd923421a2b9210fed2e4a1",
+   "entries": 13,
+   "bytes": 19230
+  },
+  "soundcraft.json": {
+   "sha256": "ac5ddac286f3d19ce32d17936e7a963b82677b141c9dc0b8eda098a3193b6963",
+   "entries": 7,
+   "bytes": 10185
+  },
+  "behringer-more.json": {
+   "sha256": "fd535c81a2ebe8793901c2813abcf78132e4d04099787bb400b8b5668c0885d0",
+   "entries": 11,
+   "bytes": 14744
+  },
+  "presonus.json": {
+   "sha256": "826fd32ae812382343c1e87395159e47a2e6a5d561ee7b8da3ee083a77d7e740",
+   "entries": 7,
+   "bytes": 9199
+  },
+  "klang.json": {
+   "sha256": "bbe0996be60ef4e878e1048d6570d26e69e56d63cac7b4f6c1e515c1a5ba610f",
+   "entries": 2,
+   "bytes": 3374
+  },
+  "shure-range.json": {
+   "sha256": "54399d9d114b860e37bf0a7ab22a6f63164d07e1ae4a66931aab15fdab4d8bec",
+   "entries": 23,
+   "bytes": 30504
+  },
+  "sennheiser-range.json": {
+   "sha256": "5ee596dd7061a8312557612fff9faa3db9d1634e2c45e198220b130589a4fc8a",
+   "entries": 10,
+   "bytes": 15215
+  },
+  "focusrite-more.json": {
+   "sha256": "7448544170eb66e1c4aa677ead5ac33e6dbbdb3c4f029975b16b54f4dd1d1257",
+   "entries": 19,
+   "bytes": 36876
+  },
+  "rme.json": {
+   "sha256": "436f2d5adb3766d0d3085cd3d1546e3be6d1e8265b0c0e3b86b98669a64ab63a",
+   "entries": 15,
+   "bytes": 30442
+  },
+  "rupertneve.json": {
+   "sha256": "92db0bd5456122b14ef14c2a846b06885854a6025eb025ce1ee37ab31a6c3400",
+   "entries": 7,
+   "bytes": 7456
+  },
+  "ferrofish-more.json": {
+   "sha256": "7a273d5058d6e7b2b4a208c3874556d6a2bfee58581bb0315f64faa7dac838b0",
+   "entries": 7,
+   "bytes": 13640
+  },
+  "antelope.json": {
+   "sha256": "177287452f840d9d750d2045a7c1dce264aadf949c3e82795e1c9fb528bbb757",
+   "entries": 7,
+   "bytes": 13554
+  },
+  "lynxstudio.json": {
+   "sha256": "f4ac2787a9b6ac3902bc28c214efe0e7811f92eacb5d0d3af151eb6cf8409166",
+   "entries": 5,
+   "bytes": 9546
+  },
+  "apogee.json": {
+   "sha256": "1d828d9123e84fc8f53ff584eb6e1e9e637c02270d6c872ff1db33ea549cb052",
+   "entries": 3,
+   "bytes": 5993
+  },
+  "motu-more.json": {
+   "sha256": "f2e7ec39eb39fb93e4c08c20462bb942755b6cbf2f6211da7c56dbaf47b6c020",
+   "entries": 11,
+   "bytes": 19716
+  },
+  "glensound.json": {
+   "sha256": "730f07cb702d163797544cb791fcd3fe89f130c632e10a205c1342e900684d3f",
+   "entries": 9,
+   "bytes": 12455
+  },
+  "studiotechnologies.json": {
+   "sha256": "7b9764e4be5d59c9f45900bf92262e34c6ed67d9130e87e7d6cc7bf21723ea2d",
+   "entries": 9,
+   "bytes": 11530
+  },
+  "sonifex.json": {
+   "sha256": "b4737bc57906c2d6fb5bb7e240ce86b5be857e909d3d95525654ed5c6d28615d",
+   "entries": 20,
+   "bytes": 21892
+  },
+  "optocore.json": {
+   "sha256": "2e454c861fad74fced9b14439a559e104b13d32361dde9fbed10e1fb0a7f1c10",
+   "entries": 7,
+   "bytes": 11512
+  },
+  "auvitran.json": {
+   "sha256": "5fe4e3f2b23ccec8bd90538de3aa21efd01d63ee50b50dcb860909ce8981c303",
+   "entries": 2,
+   "bytes": 2462
+  },
+  "appsys.json": {
+   "sha256": "22c286bc6cf994f640e1e911c9aef8f0871913d24f65620011cb60f397a4c962",
+   "entries": 2,
+   "bytes": 3661
+  },
+  "soundgrid.json": {
+   "sha256": "95f55455620ef9c0823a12ff1948e0d9864101d90866657f29e8d2cc78f44585",
+   "entries": 13,
+   "bytes": 17741
+  },
+  "joeco.json": {
+   "sha256": "8c2e9ee8703353fc52a8499165303073a6b6638782c850b4382fa2d96665fcb1",
+   "entries": 4,
+   "bytes": 7146
+  },
+  "biamp.json": {
+   "sha256": "4846bcadc6c44db83a1c28bb1033a0e60e2adceb27efd6ea89d1300e573138cd",
+   "entries": 23,
+   "bytes": 27894
+  },
+  "bss.json": {
+   "sha256": "b9ea4f2f7bf7b0214e189724398ceba228239d9c7e93bc7c9a9d4caa8ae27dae",
+   "entries": 16,
+   "bytes": 23420
+  },
+  "symetrix.json": {
+   "sha256": "b0ae9c5ec663cd410cfa033e3a75cc2e24aba21344cd767a1739e11d64860fbb",
+   "entries": 14,
+   "bytes": 20757
+  },
+  "xilica.json": {
+   "sha256": "c891e064c0b1a80b634bfb34022f286ab4b658021a05c243e83b396b0b89001b",
+   "entries": 6,
+   "bytes": 7309
+  },
+  "ashly.json": {
+   "sha256": "689a182ed56ea967f742a3634648bf7ce0934ec4bd1a52cb3ed2431e59351ffe",
+   "entries": 9,
+   "bytes": 11466
+  },
+  "extron-audio.json": {
+   "sha256": "e4ee7869981bb3f29c179abcdeb15db23fcdf813f1f21d97e0ca675b0ed648bd",
+   "entries": 8,
+   "bytes": 12792
+  },
+  "clearone.json": {
+   "sha256": "03d88382f59d436948155933f1421a1ed06d621c31ef6f23b0f5c41dba0fd239",
+   "entries": 6,
+   "bytes": 10979
+  },
+  "luminex-more.json": {
+   "sha256": "5a93a0411ba474252975238c17c8628a862a7fccb48e1b6503d91db3fb333379",
+   "entries": 8,
+   "bytes": 8125
+  },
+  "dbx.json": {
+   "sha256": "dc29f3b124bb777abc69edbff76525bcb0f6347a7933799a18d38ba0dff4d706",
+   "entries": 14,
+   "bytes": 16014
+  },
+  "studio-outboard.json": {
+   "sha256": "649f04a1ab0ba7d8e818c1f981847421dc2deeae7ed7cdae085e0feed80269f5",
+   "entries": 96,
+   "bytes": 115909
   }
  }
 }
