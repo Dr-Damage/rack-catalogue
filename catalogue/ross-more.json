@@ -472,7 +472,8 @@
     "prefix": "USB-C"
    }
   ],
-  "depth_mm": 656,
+  "depthMm": 656,
+  "depthSrc": "XPression 1RU SDI hardware specs (3509DR-549)",
   "weightKg": 12.42,
   "powerW": 675
  },

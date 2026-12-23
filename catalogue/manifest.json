@@ -1,18 +1,18 @@
 {
  "schema": 1,
- "version": "0eaeea44369c",
- "updated": "2026-12-23T14:49:18Z",
+ "version": "e56cc9447f7c",
+ "updated": "2026-12-23T15:15:40Z",
  "entries": 4374,
  "files": {
   "ross.json": {
-   "sha256": "868838662436963a0e32d178c1c0265017718a2c35d8f151cc29fd859ae2417b",
+   "sha256": "add560230d3a8086d9711e1a9fab4b14553a3502d36b2d07c7d51bbed4eb3146",
    "entries": 40,
-   "bytes": 70569
+   "bytes": 71752
   },
   "grassvalley.json": {
-   "sha256": "dd70b2d580a2bec7013f95733f747d6c03a12fb92c418c4a742e9d4d7f7f853c",
+   "sha256": "5ceea28e6430bce6c8be3c253e2d663671907ffaddead21e25dc364e8033f1b8",
    "entries": 26,
-   "bytes": 47185
+   "bytes": 47705
   },
   "sony.json": {
    "sha256": "c1f067e37c65bbba21e86105ca2c3461eff6999249575e63650df28457093511",
@@ -35,14 +35,14 @@
    "bytes": 4611
   },
   "allenheath.json": {
-   "sha256": "ed04406ccf64ae180480bb552e323ce35705bf2604d83b2d965f8f0d01965f2c",
+   "sha256": "2b7b37592a9e5ea1a62cee88179f902846e9e5406075811b6403855b781fe9bc",
    "entries": 9,
-   "bytes": 14814
+   "bytes": 14933
   },
   "aja.json": {
-   "sha256": "5184d70147630c62a49c1c006307aa86a5a327d18f4e48f703517e519d2217fd",
+   "sha256": "f11cf2688b80af7eab881a5bbce2464732794ec3f5287be4078b048a5a5efa7f",
    "entries": 9,
-   "bytes": 35385
+   "bytes": 35620
   },
   "decimator.json": {
    "sha256": "1e2482ab1cd474b173dbf09b3fe13b2991afc1b2c36f3e207e0a5eaae8263664",
@@ -50,9 +50,9 @@
    "bytes": 1327
   },
   "riedel.json": {
-   "sha256": "8f2cffa5f0b2fda80b57bc4fcebfa7e27c9530d219e76762b2b1e9e9d0d16fc6",
+   "sha256": "34c5b664a78c016df6286ebefebb5bdf3ded95fcf5252f8fc6e5299fbaf04436",
    "entries": 16,
-   "bytes": 27378
+   "bytes": 28245
   },
   "lawo.json": {
    "sha256": "59bd33668092e322f584f8956e6295623ee6cb4404f7f96a4ff3b902a1fc99c0",
@@ -65,24 +65,24 @@
    "bytes": 1901
   },
   "frames-opengear.json": {
-   "sha256": "2af151af0d98e76d772b8a050fd64152cb5d50cbd9a89129564a5935c484039b",
+   "sha256": "3374852f5cc78288417e505fd4ccf3f39d285178c29d334d6cc4d0eafd6f60ca",
    "entries": 83,
-   "bytes": 133941
+   "bytes": 134028
   },
   "evertz-frames.json": {
-   "sha256": "6bdfd6384aa12015ffafcfbc0b3a6f4a235d35179fc36dded2094869b8257666",
+   "sha256": "5d832139f34af401d27fd5cd9d35e23bf669cc70ff0e86e0adf872902f096982",
    "entries": 18,
-   "bytes": 34102
+   "bytes": 34373
   },
   "gv-densite.json": {
-   "sha256": "8928620428b95e4dc40ba09d4c90ec889ac2861218ebdcdcc4b1a682af6ebc28",
+   "sha256": "894fc4da0bfb0467ffd2153b82c7bf1a4839b9d1907cd0d5775569a1d6b59e87",
    "entries": 5,
-   "bytes": 12370
+   "bytes": 12723
   },
   "evs.json": {
-   "sha256": "7682f91e38fd83130ac4e26d5373067ccd94e56f1cefd38c9ed1dacbc2582319",
+   "sha256": "d92106ce88737c8bee20e295b16c5e9726582534d1c6fe53bdbe1d651807be6c",
    "entries": 13,
-   "bytes": 29618
+   "bytes": 29737
   },
   "evs-synapse.json": {
    "sha256": "ad7470cc2102ec1d5334d30e0271437a055b1ba1f9f8838b2dc0ea28b21c2bbb",
@@ -90,14 +90,14 @@
    "bytes": 51314
   },
   "clearcom.json": {
-   "sha256": "549fc87ef3a75255ecfd8051c627edd39f3d37f748c70ab24b2a4b3eceb28494",
+   "sha256": "dd1f4b7d236b9104b424013fc79967eca5bcd8a92d3db3dd2aaebee6bfcb9e54",
    "entries": 6,
-   "bytes": 10876
+   "bytes": 10965
   },
   "rts.json": {
-   "sha256": "f985c57a7a838cc3a84404b484db09a484bed0721fc730fb3ec54257925814e9",
+   "sha256": "7ac7d4870f39e91772de8abad8e68bea843d6ea1af3f9346ef3fad5e841a6323",
    "entries": 30,
-   "bytes": 38921
+   "bytes": 39386
   },
   "canare.json": {
    "sha256": "2cc34ef9579c93c6ad24d5516d92e35e3f350c24271bb9a07dde97757d788fcc",
@@ -165,14 +165,14 @@
    "bytes": 1853
   },
   "dell.json": {
-   "sha256": "8829fd1bc50fd067da38f8bcd3d513608526964eab71c26790573b475444226a",
+   "sha256": "bbccff10846dadb2a06c1a42a1fd6416c158b307afe5c359901c7d99c7a92f12",
    "entries": 27,
-   "bytes": 68436
+   "bytes": 68991
   },
   "apc.json": {
-   "sha256": "99f8c541e885c47de532b8cd5c5864c7d68a13b5932f3223d23ac7a369a8aba5",
+   "sha256": "9b1b5341c85a88024ea65add09d5c39ed5544f4d7ed524470c1112558e4e1fff",
    "entries": 26,
-   "bytes": 38504
+   "bytes": 38607
   },
   "evertz.json": {
    "sha256": "133d78f0113f8faf4a5ee81c343fb2e760e4bf912844d5fdbb278a43c6dbd9cb",
@@ -185,9 +185,9 @@
    "bytes": 26842
   },
   "synology.json": {
-   "sha256": "41a61104c31613de4db6577729711e821d254bdd709b555a88548d2d20a85daa",
+   "sha256": "cf4b0fc4f07c3b5532b2c3a71fd3b55e0a7cb6cb05aeadacc5b35e2a374f1969",
    "entries": 29,
-   "bytes": 37528
+   "bytes": 37882
   },
   "hpe.json": {
    "sha256": "8429801a3f9d16c95f402d4bca45b18bb75b97405dda810d5340f09f3152f48b",
@@ -205,9 +205,9 @@
    "bytes": 4073
   },
   "bmd-legacy.json": {
-   "sha256": "41b07fccdef8e66344d91f190c136826f19ef7f63504863093faaffcddef7d65",
+   "sha256": "c24922233a8a9318a202ea084bfa75cc81453ff0ef7b814f8c14b51c20b43dad",
    "entries": 2,
-   "bytes": 4087
+   "bytes": 4212
   },
   "haivision.json": {
    "sha256": "ce8e1bf8e92cb6ba4341094ef255256ed300bc4720aacd9245345aea8fc4a236",
@@ -240,19 +240,19 @@
    "bytes": 2298
   },
   "mikrotik.json": {
-   "sha256": "218e90c524e13e201b0abe642d0f66a69f5590bb68365e4840de694b85e9578a",
+   "sha256": "a6c633d1d0f7e02f7240bcc9de9fe32d13ef6db5d68b3e40e87d4c77fbe0e123",
    "entries": 21,
-   "bytes": 26514
+   "bytes": 26957
   },
   "cisco.json": {
-   "sha256": "e13249464bb1e1fcf3eb14c8a51e4db2ffeb28dfb0ac841ff463c5ec1aec9efb",
+   "sha256": "4a7d09a43cd0ccc2f7a6da7ca4b5e3a8bcc99b962c931d1587595a0c2e053180",
    "entries": 49,
-   "bytes": 77521
+   "bytes": 82209
   },
   "ubiquiti.json": {
-   "sha256": "61d5911c58d3ac30303c19ee137305483ed74de3acb4ad7e038d7f205c9e9096",
+   "sha256": "8aa1eca7e3e38644a2b28aaba8bc0b931dc0d3f7018e3a8abda845185623765e",
    "entries": 46,
-   "bytes": 53571
+   "bytes": 53757
   },
   "apple.json": {
    "sha256": "816d96617518d88485ba67e78f86f63eb78fce9cec5a9f617fcd0badf86f7924",
@@ -285,9 +285,9 @@
    "bytes": 3023
   },
   "ihse.json": {
-   "sha256": "d93796396da5b6e7e75f45a35cb6f70106091526bceccb35dfb5723ebca7d0cd",
+   "sha256": "e59ef9297b693e3df5353c932ea764375a27571324c782089bd749be69125f66",
    "entries": 672,
-   "bytes": 1305918
+   "bytes": 1318110
   },
   "bmd-desktop.json": {
    "sha256": "6776b3d7e4d38a54afed6bd677f8d8251761791096199e3b0f3d9871d4ea2b17",
@@ -315,9 +315,9 @@
    "bytes": 95530
   },
   "ross-more.json": {
-   "sha256": "3c62a96be1d043863174d652a555c526ed6c8714ddb5d594c17746c46416e21d",
+   "sha256": "a9bc10551175edcc87b4aaffa72951fecfe474e35179473a645b599ec3669a5f",
    "entries": 22,
-   "bytes": 43350
+   "bytes": 43412
   },
   "kvmtec.json": {
    "sha256": "9c2ce23abe3f283cfc8d71032ef4a2b102358d918db1c0f3aa7666be941d0066",
@@ -325,9 +325,9 @@
    "bytes": 79890
   },
   "aten.json": {
-   "sha256": "85a77ccb94e179b8bc550ee773e9a3d56862ddcc4c04448d0f277a10f9f7d449",
+   "sha256": "4cd0da548e3ce2265bb4d346339d6b4297509e2da3a55794cb49e730e11b4861",
    "entries": 53,
-   "bytes": 94586
+   "bytes": 94912
   },
   "novastar.json": {
    "sha256": "c7a7ec2f4e1fc118a17ff001d447845a3d39f56e9cf0e9cb81812957616be46d",
@@ -335,14 +335,14 @@
    "bytes": 28019
   },
   "netgear.json": {
-   "sha256": "493773e6266f69d7da4026801881ace7e3802353b87f98ab9735ecca3b3b3723",
+   "sha256": "2f1b62ffc92e67199ca65b68e10d825495a518d8397c3219582e72cac01dea15",
    "entries": 38,
-   "bytes": 67633
+   "bytes": 70260
   },
   "allenheath-more.json": {
-   "sha256": "4c5fb18eff24f65a7003826913a884331f5f52e5aa948c3f3f4f860ae25ecff8",
+   "sha256": "5a9b8a0333c603736a5a5addce2688e2f54b4a00f5b111ef3b44cf77a506c040",
    "entries": 10,
-   "bytes": 15841
+   "bytes": 15960
   },
   "roland-more.json": {
    "sha256": "6e96fb9024268ac082fbd815de103868c9ccb4c999c15dee189dbcdfb0cb7883",
@@ -375,29 +375,29 @@
    "bytes": 2132
   },
   "arista.json": {
-   "sha256": "dd143fb8ede461434fb6f3381290355c8e029b7fdc937cf9f554684c3b8443dd",
+   "sha256": "8a5a91c78fbd727cd6616fbfca2be714838a4919c6f92f81f59090cbf304564c",
    "entries": 22,
-   "bytes": 33340
+   "bytes": 34765
   },
   "juniper.json": {
-   "sha256": "3794bb9e6eee5bccddb02f2339b118e30127ed9b92ee0a5dd587dc33629ada86",
+   "sha256": "22916a86fef3b4e4faf8c9e129e3653fe91e295a696bfa0c82876c784a7ca9cb",
    "entries": 19,
-   "bytes": 30733
+   "bytes": 32803
   },
   "aruba.json": {
-   "sha256": "d5653640c9a1f60acf2457d78290bb40d8bc3eed5befd132dea93ce50c7506b4",
+   "sha256": "bd23851131cc6798b0ec03f8b2cdb424080352a8b747c80da2f7e839b28eabba",
    "entries": 26,
-   "bytes": 37820
+   "bytes": 40544
   },
   "fortinet.json": {
-   "sha256": "97f1e0b2903126026365e71280ee50fa80e639abdeaf80ec51b4443ec8750c63",
+   "sha256": "da0f9f81bbd19dffc38da82bbe72ee7b09d2fe85eb3e6425ce0efcbbd07f6cbe",
    "entries": 13,
-   "bytes": 17537
+   "bytes": 17809
   },
   "dell-network.json": {
-   "sha256": "403c1c0d29e6664711d4cf01e8f7abba9aeda13132b93b7ca703c4ec424db8e3",
+   "sha256": "8bd0278ed5bb298d4957283bd1a90bfbb666683d0bcfe0607bc81493a28d5660",
    "entries": 13,
-   "bytes": 21008
+   "bytes": 21169
   },
   "multidyne.json": {
    "sha256": "1b0014e72f3f53a5a5ac061745d1e095640c89b691329d893b3c857328b47729",
@@ -430,14 +430,14 @@
    "bytes": 1015
   },
   "eaton.json": {
-   "sha256": "2eb170d71d8702e34554260c3140c5531592d35ce23b7947d6353fdc670b610a",
+   "sha256": "7ac76d19f5b7b941a52338a274bb77a2e05b372767b74410b82070dc75e8d063",
    "entries": 6,
-   "bytes": 10697
+   "bytes": 11264
   },
   "vertiv.json": {
-   "sha256": "68537c37ee1a48eb9005f7bcb1c701acc0f8b863e7ca88b9c65290a299adfac2",
+   "sha256": "673b2614ac062d6ec6c942f1c473751b92d8f0add8455d5ae1c6a949d560791f",
    "entries": 6,
-   "bytes": 10642
+   "bytes": 11527
   },
   "raritan-pdu.json": {
    "sha256": "62b764e59a0e3e5018ab216c17c0fff3c2feae9eafe07321d0787402a91ba124",
@@ -640,9 +640,9 @@
    "bytes": 1451
   },
   "leader.json": {
-   "sha256": "9759b88a281f285aafc3d73811eeffad8051091a4b00b10f60dc8749e47e9ca7",
+   "sha256": "978413893d4bde4b281279b4e80f5e8f869fb9e48489f84e375012fe7587f575",
    "entries": 4,
-   "bytes": 6391
+   "bytes": 6492
   },
   "telestream-video.json": {
    "sha256": "3f2338bf83ac5dfa4e472f7c4226f0bbfc572e9663c322cc44920ec7a667b2b7",
@@ -860,9 +860,9 @@
    "bytes": 10364
   },
   "extron.json": {
-   "sha256": "08505513fcb5b0b71b3334e415393909840fa1b975b73be7659a4aea31aefedf",
+   "sha256": "0557c5244c23f36c03db012bf837fecd8f5b49a2674af6684a677d1ad67ed1f8",
    "entries": 24,
-   "bytes": 35153
+   "bytes": 35498
   },
   "kramer.json": {
    "sha256": "84092e873908ca403d8d6b3898c31fb208b7f614c2062d05add7c952e1a7bfd7",
@@ -1015,14 +1015,14 @@
    "bytes": 1224
   },
   "wohler-more.json": {
-   "sha256": "c67b1134033f83c2deb02108d3dceb768f574db1dfacc269e38bc40192777ec9",
+   "sha256": "83ce55151e19871e8595f449bdb31cbef59668e93c79eb03b0d0209bfe4062f4",
    "entries": 45,
-   "bytes": 75056
+   "bytes": 75337
   },
   "clearcom-more.json": {
-   "sha256": "7c8459f4020652f8ab338feb2e57b49248872df691e8f37134b09eb9878a0c20",
+   "sha256": "01ec86ad67871d6ba619700285f560cd9789f63e197a82fc0bd7a81d99d47264",
    "entries": 24,
-   "bytes": 35133
+   "bytes": 36213
   },
   "gv-miranda.json": {
    "sha256": "a67edc3e4990b0bad5132f930de06fad7d0e5c0f3bd446f10d0f4eb5e5084389",
@@ -1040,14 +1040,14 @@
    "bytes": 3624
   },
   "telestream-more.json": {
-   "sha256": "6678317b5e7a1956d26b9dfb87d6647a6fb8f7f999aa28f7c0a9fec462ff2460",
+   "sha256": "f244ad695a4e8d57f06b4887c5cb5449744085cab12f94e555d0b6712a0e6376",
    "entries": 14,
-   "bytes": 22618
+   "bytes": 22871
   },
   "leader-more.json": {
-   "sha256": "a0b919f5f8caef7df6d489a9972c7c8b0af191f4c61f4521fc07c85a6fb0e63e",
+   "sha256": "af0a4be4f05363581221146b83815fe8a0900239b6e5a431ce2239bf015c6729",
    "entries": 8,
-   "bytes": 11321
+   "bytes": 11638
   },
   "rts-more.json": {
    "sha256": "4609e8d582a46180348b606cda852d1dedc1f1e95f09f6b55f05714a936f287c",
@@ -1230,9 +1230,9 @@
    "bytes": 11683
   },
   "hpe-more.json": {
-   "sha256": "223ad77d56d4b8bb1c5dd0ff88f3bd8b6e62b8056d2c409d9c96367e36987cb2",
+   "sha256": "cbb2d699a18836cdd3f5db5972125bc43a7911886e7fbdfdb1be2f69202a4091",
    "entries": 44,
-   "bytes": 71714
+   "bytes": 71844
   },
   "hp.json": {
    "sha256": "1de1967bc15bbea6a2e27fa8a5f37290d2f0e4ca73c03f04e45bac27edb23d3a",
@@ -1255,9 +1255,9 @@
    "bytes": 12058
   },
   "f5.json": {
-   "sha256": "bd2f816a5d66d1578b1f4ca2ee84759abc851a2fd326c9bd42dd6110e82b52c1",
+   "sha256": "af0f70d5b4e216044768ecc9b7d12bcd865c0d508ca69649a9588030da7fa525",
    "entries": 32,
-   "bytes": 48852
+   "bytes": 50442
   },
   "vmware.json": {
    "sha256": "e1f2cbed4d2f7a4f9b47a4c28e8ef6607b37f4c372d70f28d00f8c366a4c1302",
@@ -1265,9 +1265,9 @@
    "bytes": 11318
   },
   "eaton-more.json": {
-   "sha256": "f40229d4cb09d0689499034d67807f083d6d601982f98968885f8d9eec54bc10",
+   "sha256": "a23d99b497cd5c9e2e5e001a553c9f2db8724d557cc55724880359bb162fffe1",
    "entries": 26,
-   "bytes": 40151
+   "bytes": 41843
   },
   "vertiv-more.json": {
    "sha256": "d3400c8926bd33b4a74c92248d71e7d4ac100929c5630fe49ff09818674858db",
