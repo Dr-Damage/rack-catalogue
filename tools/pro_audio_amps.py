@@ -26,26 +26,26 @@ a('la7-16i', 'LA7.16i', 'LA7.16i 16-channel installation amplified controller', 
 a('la7-16', 'LA7.16', 'LA7.16 16-channel touring amplified controller', 'Amplified controllers', 'audio', 2,
   [R('out', AN, 'SC32 multipin', 1, 'Speaker Out 1-16'), MIL('Milan-AVB / AES67 (Pri/Sec)'), AIN(1, 'AES3 / Analogue In', EB), LINK(1, 'AES3 / Analogue Link', EB),
    R('in', PWR, EB, 1, '24 V DC Backup In'), GPIO(3), AC('powerCON 32 A')],
-  '16 x 16 touring amplified controller; all 16 speaker channels are on one SC32 connector.', None, True, u=LP + 'la7-16/', kg=15.8, d=407)
+  '16 x 16 touring amplified controller; all 16 speaker channels are on one SC32 connector.', 'L-Acoustics product page', True, u=LP + 'la7-16/', kg=15.8, d=407)
 a('la1-16i', 'LA1.16i', 'LA1.16i 16-channel installation amplified controller', 'Amplified controllers', 'audio', 1,
   [SPK(16, 'Speaker Out', EB), MIL('Milan-AVB / AES67 (Pri/Sec)'), AIN(1, 'AES3 / Analogue In', EB), LINK(1, 'AES3 / Analogue Link', EB),
    R('in', PWR, EB, 1, '24 V DC Backup In'), GPIO(3), AC('IEC (V-lock)')],
   'Low-power 16-channel controller for small installed speakers. Speaker channels leave on eight 4-point terminal blocks (two each).',
-  None, True, u=LP + 'la1-16i/', kg=5.6)
+  'L-Acoustics product page', True, u=LP + 'la1-16i/', kg=5.6)
 a('la2xi', 'LA2Xi', 'LA2Xi 4-channel installation amplified controller', 'Amplified controllers', 'audio', 1,
   [SPK(4, 'Speaker Out', EB), MIL(), AIN(4, 'Analogue In', EB), AESO(2, 'AES3 Link', EB), GPIO(4),
    R('in', PWR, EB, 1, '24 V DC Backup In'), AC('IEC (V-lock)')],
   '4 x 4 amplified controller for fixed installs. Two of the four analogue inputs can be switched to AES3. Check: mains inlet type.',
-  None, True, u=LP + 'la2xi/', kg=4.4)
+  'L-Acoustics product page', True, u=LP + 'la2xi/', kg=4.4)
 a('la4x', 'LA4X', 'LA4X 4-channel amplified controller', 'Amplified controllers', 'audio', 2,
   [SPK(4), MIL(), AIN(4, 'Analogue / AES3 In'), LINK(4, 'Analogue / AES3 Link'), AC('powerCON')],
-  '4 x 4 amplified controller, 4 x 1000 W. Two of the XLR inputs can be switched to AES3. Check: mains inlet type.', None, True,
+  '4 x 4 amplified controller, 4 x 1000 W. Two of the XLR inputs can be switched to AES3. Check: mains inlet type.', 'L-Acoustics product page', True,
   u=LP + 'la4x/', kg=11.3)
 a('la12x', 'LA12X', 'LA12X 4-channel amplified controller', 'Amplified controllers', 'audio', 2,
   [SPK(2, 'Speaker Out (2 ch each)'), R('out', AN, 'CA-COM (8-pin)', 1, 'Speaker Out 1-4 (CA-COM)'), MIL(), AIN(4, 'Analogue / AES3 In'),
    LINK(4, 'Analogue / AES3 Link'), AC('powerCON 32 A')],
   '4 x 4 amplified controller, 4 x 3300 W at 2.7 ohm. Speakers leave on two 4-point speakON (two channels each) or one 8-point CA-COM. '
-  'Two of the XLR inputs can be switched to AES3.', None, True, u=LP + 'la12x/', kg=14.5)
+  'Two of the XLR inputs can be switched to AES3.', 'L-Acoustics product page', True, u=LP + 'la12x/', kg=14.5)
 a('la8', 'LA8', 'LA8 4-channel amplified controller', 'Amplified controllers', 'audio', 2,
   [SPK(2, 'Speaker Out (2 ch each)'), R('out', AN, 'CA-COM (8-pin)', 1, 'Speaker Out 1-4 (CA-COM)'), AIN(2), LINK(2), LAN(2, 'L-NET'), AC('powerCON 32 A')],
   'Discontinued 2 in, 4 out amplified controller, still common in touring racks. Check: mains inlet type.', 'L-Acoustics LA8 user manual', True,
@@ -56,18 +56,18 @@ a('la4', 'LA4', 'LA4 4-channel amplified controller', 'Amplified controllers', '
 a('p1', 'P1', 'P1 AVB processor and measurement platform', 'Processors', 'audio', 1,
   [MIL(), AIN(4, 'Line In'), AOUT(4, 'Line Out'), AESI(2), AESO(2), F('in', AN, 'XLR3F', 4, 'Mic/Line In'), PH(), R('io', GP, 'DB9', 1, 'GPIO'), AC()],
   'System processor for L-Acoustics rigs: matrix, delay and EQ on Milan-AVB, AES and analogue, plus four measurement mic inputs on the front.',
-  None, True, u=LP + 'p1/', kg=3.7)
+  'L-Acoustics product page', True, u=LP + 'p1/', kg=3.7)
 a('lc16d', 'LC16D', 'LC16D network audio converter', 'Processors', 'audio', 1,
   [LAN(2, 'AVB / AES67 (Pri/Sec)', 'etherCON'), AESI(1, 'AES In 1-16', 'DB25')] + COAXM() + WCK() + [GPIO(1), AC('IEC (V-lock)')],
-  'Converts MADI (64 ch) or AES/EBU (16 ch) to AVB and AES67. Also runs from PoE.', None, True, u=LP + 'lc16d/', kg=2, watts=12)
+  'Converts MADI (64 ch) or AES/EBU (16 ch) to AVB and AES67. Also runs from PoE.', 'L-Acoustics product page', True, u=LP + 'lc16d/', kg=2, watts=12)
 a('ls10', 'LS10', 'LS10 AVB switch', 'Network', 'network', 1,
   [F('io', ETH, 'etherCON', 5, 'AVB Port (front)'), R('io', ETH, 'etherCON', 3, 'AVB Port (rear)'), R('io', SFP, 'SFP', 2, 'SFP'),
    R('in', PWR, EB, 1, '24 V DC In'), R('out', PWR, EB, 1, '24 V DC Out'), GPIO(1, 'GPO'), AC()],
-  'Milan / AVB switch, half rack width: eight etherCON and two SFP ports. Two fit side by side in 1U.', None, True, w=6, u=LP + 'ls10/', kg=1.5, watts=20)
+  'Milan / AVB switch, half rack width: eight etherCON and two SFP ports. Two fit side by side in 1U.', 'L-Acoustics product page', True, w=6, u=LP + 'ls10/', kg=1.5, watts=20)
 a('l-isa-processor-ii', 'L-ISA Processor II', 'L-ISA Processor II immersive sound processor', 'L-ISA', 'audio', 3,
   [MIL('Milan-AVB (Pri/Sec)'), AESI(1), AESO(1)] + COAXM(3, 1) + WCK() + [LAN(1, 'Control'), R('io', USB, 'USB-A', 2, 'USB'),
    R('out', 'HDMI', 'HDMI', 1, 'Monitor'), PH(), AC('IEC C14', 2)],
-  'Object-based mixing processor for L-ISA systems, up to 128 in and 128 out. Dual power supplies. Check: MADI coax and optical split.', None, True,
+  'Object-based mixing processor for L-ISA systems, up to 128 in and 128 out. Dual power supplies. Check: MADI coax and optical split.', 'L-Acoustics product page', True,
   u=LP + 'l-isa-processor/', kg=11, watts=350)
 
 # ======================= d&b audiotechnik =======================

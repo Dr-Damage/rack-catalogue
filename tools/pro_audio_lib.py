@@ -60,8 +60,13 @@ class Book:
         def add(id, pn, name, fam, cat, ru, ports, notes, src=None, verified=False, w=12, full=False, u=None,
                 kg=None, d=None, watts=None, dante=None, box=None, **kw):
             ps = flat(ports)
+            # no source named: say so, never credit a page nobody read
+            if not src:
+                if verified: print('verified with no source:', prefix + id)
+                src = "General product knowledge, not checked against the maker's sheet"
+            if not verified and 'Check' not in notes: notes += " Check: ports and size against the maker's sheet."
             m = dict(id=prefix + id, manufacturer=mfr, partNumber=pn, name=name, family=fam, category=cat, ru=ru,
-                     widthCols=w, fullDepth=full or bool(d and d >= 450), verified=verified, source=src or f'{mfr} product page',
+                     widthCols=w, fullDepth=full or bool(d and d >= 450), verified=verified, source=src,
                      productUrl=u or url, notes=notes, portGroups=ps)
             if watts: m['powerW'] = watts
             if kg: m['weightKg'] = kg

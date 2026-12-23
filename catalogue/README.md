@@ -124,5 +124,5 @@ Amplifiers, processors, stage racks, wireless and Dante gear come from `tools/pr
 - `dante: {"tx": 32, "rx": 16}` is how many Dante channels the unit sends and receives. The app's Dante & MADI page reads it, and works the numbers out from the notes and audio ports when it is missing.
 - Speaker outputs are type `Analog audio` with a `speakON NL4`, `speakON NL8`, `Euroblock`, `Phoenix` or `Binding post` connector, so an amplifier channel can be cabled to a loudspeaker end point.
 - Milan and AVB ports are type `Ethernet`, with the use in the port name.
-- `depthMm` is filled in wherever the maker publishes it, for side views.
-- `verified: false` with a note starting `Check:` means the entry was written without the maker's sheet in front of us. Correct it from the real unit or its manual.
+- `depthMm` is filled in wherever we found it, for side views. Where it comes from a sister model, the `Check:` note says so.
+- `verified: false` means the entry was not checked against the maker's own sheet for that model, and its notes carry a `Check:` saying what to confirm. Its `source` says when it is general product knowledge only.
