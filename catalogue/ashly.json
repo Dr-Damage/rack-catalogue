@@ -1,0 +1,555 @@
+[
+ {
+  "id": "ashly-aqm408",
+  "manufacturer": "Ashly Audio",
+  "partNumber": "AQM408",
+  "name": "AquaControl AQM408 processor",
+  "family": "AquaControl",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Ashly Audio product page",
+  "productUrl": "https://ashly.com/",
+  "notes": "Installed sound processor; Dante is an option. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 1,
+    "prefix": "Dante Card Slot"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "ashly-aqm1208",
+  "manufacturer": "Ashly Audio",
+  "partNumber": "AQM1208",
+  "name": "AquaControl AQM1208 processor",
+  "family": "AquaControl",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Ashly Audio product page",
+  "productUrl": "https://ashly.com/",
+  "notes": "Installed sound processor; Dante is an option. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 12,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 1,
+    "prefix": "Dante Card Slot"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "ashly-nx1504",
+  "manufacturer": "Ashly Audio",
+  "partNumber": "nX1504",
+  "name": "nX1504 4-channel amplifier",
+  "family": "nX",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Ashly Audio product page",
+  "productUrl": "https://ashly.com/",
+  "notes": "4-channel installation amplifier; Dante is an option. Check: ports and mains inlet.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 1,
+    "prefix": "Dante Card Slot"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 1,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "ashly-nx3-02",
+  "manufacturer": "Ashly Audio",
+  "partNumber": "nX3.02",
+  "name": "nX3.02 2-channel amplifier",
+  "family": "nX",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Ashly Audio product page",
+  "productUrl": "https://ashly.com/",
+  "notes": "2-channel installation amplifier; Dante is an option. Check: ports and mains inlet.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 2,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 1,
+    "prefix": "Dante Card Slot"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 1,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "ashly-nx4004",
+  "manufacturer": "Ashly Audio",
+  "partNumber": "nX4004",
+  "name": "nX4004 4-channel amplifier",
+  "family": "nX",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Ashly Audio product page",
+  "productUrl": "https://ashly.com/",
+  "notes": "4-channel installation amplifier; Dante is an option. Check: ports and mains inlet.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 1,
+    "prefix": "Dante Card Slot"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 1,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "ashly-nx8002",
+  "manufacturer": "Ashly Audio",
+  "partNumber": "nX8002",
+  "name": "nX8002 2-channel amplifier",
+  "family": "nX",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Ashly Audio product page",
+  "productUrl": "https://ashly.com/",
+  "notes": "2-channel installation amplifier; Dante is an option. Check: ports and mains inlet.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 2,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 1,
+    "prefix": "Dante Card Slot"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 1,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "ashly-nxp8004",
+  "manufacturer": "Ashly Audio",
+  "partNumber": "nXp8004",
+  "name": "nXp8004 4-channel amplifier",
+  "family": "nX",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Ashly Audio product page",
+  "productUrl": "https://ashly.com/",
+  "notes": "4-channel installation amplifier; Dante is an option. Check: ports and mains inlet.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 1,
+    "prefix": "Dante Card Slot"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 1,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "ashly-nxe4004",
+  "manufacturer": "Ashly Audio",
+  "partNumber": "nXe4004",
+  "name": "nXe4004 4-channel amplifier",
+  "family": "nX",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Ashly Audio product page",
+  "productUrl": "https://ashly.com/",
+  "notes": "4-channel installation amplifier; Dante is an option. Check: ports and mains inlet.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 1,
+    "prefix": "Dante Card Slot"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 1,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "ashly-mxa-1502",
+  "manufacturer": "Ashly Audio",
+  "partNumber": "mXa-1502",
+  "name": "mXa-1502 mixer, processor and 2-channel amplifier",
+  "family": "mXa",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Ashly Audio product page",
+  "productUrl": "https://ashly.com/",
+  "notes": "Zone mixer, processor and amplifier in one unit. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ }
+]

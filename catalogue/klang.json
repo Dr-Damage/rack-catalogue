@@ -1,0 +1,170 @@
+[
+ {
+  "id": "klang-konductor",
+  "manufacturer": "KLANG",
+  "partNumber": "KLANG:konductor",
+  "name": "KLANG:konductor immersive in-ear mixing processor",
+  "family": "KLANG",
+  "category": "audio",
+  "ru": 3,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "KLANG:konductor data sheet",
+  "productUrl": "https://www.klang.com/",
+  "notes": "128 inputs to 16 immersive in-ear mixes, on up to three DMI cards (MADI, Dante, Optocore). Dual power supplies.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 3,
+    "prefix": "DMI Card Slot"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "etherCON",
+    "count": 2,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "etherCON",
+    "count": 1,
+    "prefix": "Link"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control (PoE)"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 2,
+    "prefix": "USB"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 1,
+    "prefix": "Headphone"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 2,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 6.3,
+  "depthMm": 268
+ },
+ {
+  "id": "klang-fabrik",
+  "manufacturer": "KLANG",
+  "partNumber": "KLANG:fabrik",
+  "name": "KLANG:fabrik immersive in-ear mixing processor",
+  "family": "KLANG",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "KLANG product page",
+  "productUrl": "https://www.klang.com/",
+  "notes": "Discontinued 56-input immersive in-ear processor on Dante and ADAT. Check: rack height and ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "etherCON",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "AES/EBU",
+    "connector": "TOSLINK",
+    "count": 3,
+    "prefix": "ADAT In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "AES/EBU",
+    "connector": "TOSLINK",
+    "count": 3,
+    "prefix": "ADAT Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "dante": {
+   "tx": 56,
+   "rx": 56
+  }
+ }
+]

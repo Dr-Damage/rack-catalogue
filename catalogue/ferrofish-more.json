@@ -1,0 +1,696 @@
+[
+ {
+  "id": "ferrofish-pulse16-dx",
+  "manufacturer": "Ferrofish",
+  "partNumber": "Pulse16 DX",
+  "name": "Pulse16 DX 16 x 16 converter with Dante and MADI",
+  "family": "Pulse16",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Ferrofish Pulse16 DX dealer page",
+  "productUrl": "https://www.ferrofish.com/",
+  "notes": "16 analogue channels each way to Dante (64 x 64), MADI and ADAT. Fanless.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 16,
+    "prefix": "Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 16,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "AES/EBU",
+    "connector": "TOSLINK",
+    "count": 4,
+    "prefix": "ADAT In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "AES/EBU",
+    "connector": "TOSLINK",
+    "count": 4,
+    "prefix": "ADAT Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Other",
+    "connector": "MIDI DIN",
+    "count": 1,
+    "prefix": "MIDI In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Other",
+    "connector": "MIDI DIN",
+    "count": 1,
+    "prefix": "MIDI Out"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 1,
+    "prefix": "Headphone"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "MADI audio",
+    "connector": "SFP",
+    "count": 1,
+    "prefix": "MADI Optical (SFP)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "Locking DC jack",
+    "count": 1,
+    "prefix": "12 V DC In"
+   }
+  ],
+  "powerW": 12,
+  "weightKg": 2,
+  "depthMm": 190,
+  "dante": {
+   "tx": 64,
+   "rx": 64
+  }
+ },
+ {
+  "id": "ferrofish-pulse16-mx",
+  "manufacturer": "Ferrofish",
+  "partNumber": "Pulse16 MX",
+  "name": "Pulse16 MX 16 x 16 converter with MADI",
+  "family": "Pulse16",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Ferrofish product page",
+  "productUrl": "https://www.ferrofish.com/",
+  "notes": "16 analogue channels each way to MADI and ADAT. Check: ports, size and weight taken from the Pulse16 DX.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 16,
+    "prefix": "Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 16,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "AES/EBU",
+    "connector": "TOSLINK",
+    "count": 4,
+    "prefix": "ADAT In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "AES/EBU",
+    "connector": "TOSLINK",
+    "count": 4,
+    "prefix": "ADAT Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Other",
+    "connector": "MIDI DIN",
+    "count": 1,
+    "prefix": "MIDI In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Other",
+    "connector": "MIDI DIN",
+    "count": 1,
+    "prefix": "MIDI Out"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 1,
+    "prefix": "Headphone"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "MADI audio",
+    "connector": "SFP",
+    "count": 1,
+    "prefix": "MADI Optical (SFP)"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "MADI audio",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "MADI In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "MADI audio",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "MADI Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "Locking DC jack",
+    "count": 1,
+    "prefix": "12 V DC In"
+   }
+  ],
+  "weightKg": 2,
+  "depthMm": 190
+ },
+ {
+  "id": "ferrofish-pulse16",
+  "manufacturer": "Ferrofish",
+  "partNumber": "Pulse16",
+  "name": "Pulse16 16 x 16 ADAT converter",
+  "family": "Pulse16",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Ferrofish product page",
+  "productUrl": "https://www.ferrofish.com/",
+  "notes": "16 analogue channels each way to ADAT. Check: ports, size and weight taken from the Pulse16 DX.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 16,
+    "prefix": "Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 16,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "AES/EBU",
+    "connector": "TOSLINK",
+    "count": 4,
+    "prefix": "ADAT In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "AES/EBU",
+    "connector": "TOSLINK",
+    "count": 4,
+    "prefix": "ADAT Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Other",
+    "connector": "MIDI DIN",
+    "count": 1,
+    "prefix": "MIDI In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Other",
+    "connector": "MIDI DIN",
+    "count": 1,
+    "prefix": "MIDI Out"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 1,
+    "prefix": "Headphone"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "Locking DC jack",
+    "count": 1,
+    "prefix": "12 V DC In"
+   }
+  ],
+  "weightKg": 2,
+  "depthMm": 190
+ },
+ {
+  "id": "ferrofish-a32pro",
+  "manufacturer": "Ferrofish",
+  "partNumber": "A32pro",
+  "name": "A32pro 32 x 32 converter (MADI and ADAT)",
+  "family": "A32",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Ferrofish product page",
+  "productUrl": "https://www.ferrofish.com/",
+  "notes": "32 analogue channels each way to MADI and ADAT. The Dante version is a separate entry. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "DB25",
+    "count": 4,
+    "prefix": "Line In (8 ch each)"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "DB25",
+    "count": 4,
+    "prefix": "Line Out (8 ch each)"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "AES/EBU",
+    "connector": "TOSLINK",
+    "count": 4,
+    "prefix": "ADAT In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "AES/EBU",
+    "connector": "TOSLINK",
+    "count": 4,
+    "prefix": "ADAT Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "MADI audio",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "MADI In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "MADI audio",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "MADI Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "MADI audio",
+    "connector": "SFP",
+    "count": 1,
+    "prefix": "MADI Optical (SFP)"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-B",
+    "count": 1,
+    "prefix": "USB"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 1,
+    "prefix": "Headphone"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 2,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "ferrofish-verto-64",
+  "manufacturer": "Ferrofish",
+  "partNumber": "Verto 64",
+  "name": "Verto 64 Dante / ADAT converter",
+  "family": "Verto",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Ferrofish product page",
+  "productUrl": "https://www.ferrofish.com/",
+  "notes": "64 channels each way between Dante and ADAT. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "AES/EBU",
+    "connector": "TOSLINK",
+    "count": 8,
+    "prefix": "ADAT In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "AES/EBU",
+    "connector": "TOSLINK",
+    "count": 8,
+    "prefix": "ADAT Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-B",
+    "count": 1,
+    "prefix": "USB"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "dante": {
+   "tx": 64,
+   "rx": 64
+  }
+ },
+ {
+  "id": "ferrofish-verto-32",
+  "manufacturer": "Ferrofish",
+  "partNumber": "Verto 32",
+  "name": "Verto 32 Dante / ADAT converter",
+  "family": "Verto",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Ferrofish product page",
+  "productUrl": "https://www.ferrofish.com/",
+  "notes": "32 channels each way between Dante and ADAT. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "AES/EBU",
+    "connector": "TOSLINK",
+    "count": 4,
+    "prefix": "ADAT In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "AES/EBU",
+    "connector": "TOSLINK",
+    "count": 4,
+    "prefix": "ADAT Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-B",
+    "count": 1,
+    "prefix": "USB"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "dante": {
+   "tx": 32,
+   "rx": 32
+  }
+ },
+ {
+  "id": "ferrofish-verto-mx",
+  "manufacturer": "Ferrofish",
+  "partNumber": "Verto MX",
+  "name": "Verto MX Dante / MADI converter",
+  "family": "Verto",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Ferrofish product page",
+  "productUrl": "https://www.ferrofish.com/",
+  "notes": "64 channels each way between Dante and MADI. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "MADI audio",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "MADI In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "MADI audio",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "MADI Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "MADI audio",
+    "connector": "SFP",
+    "count": 1,
+    "prefix": "MADI Optical (SFP)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-B",
+    "count": 1,
+    "prefix": "USB"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "dante": {
+   "tx": 64,
+   "rx": 64
+  }
+ }
+]

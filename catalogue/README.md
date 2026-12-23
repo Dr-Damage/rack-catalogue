@@ -116,3 +116,13 @@ Holes with no insert have no ports. Wall and floor boxes use category `wallbox`;
 `rack-hardware.json` holds blank, vented and brush panels, horizontal cable managers, lacing bars, shelves, keyboard shelves and drawers (Middle Atlantic, Penn Elcom and generic templates). They use category `blank` or `shelf`. Drawing flags: `vent: true` (vent slots) and `brush: true` (brush strip). `cableMgr` says what a cable manager looks like (`dring`, `clip`, `cover`, `finger`, `lacing`); `mountDefault: "rear"` marks parts that normally go on the rear rails (lacing bars). `depthMm` is set so side views and depth checks are right.
 
 `signal-distribution.json` holds L-band splitters (ETL Systems), time code DAs (ESE, Brainstorm, Alice), an analogue video / black burst DA (ESE), GPIO breakout panels (TSL BP-32, Evertz TR-4800E-BHP) and generic RF splitter, SDI DA, GPIO and RS-422 breakout templates. Generator: `tools/accessories.py`. CommScope Propel splice and field-term cassettes are in `commscope.json` (`tools/fibre2.py`).
+
+## Pro audio units
+
+Amplifiers, processors, stage racks, wireless and Dante gear come from `tools/pro_audio_amps.py`, `tools/pro_audio_mix.py` and `tools/pro_audio_dante.py` (shared helpers in `tools/pro_audio_lib.py`).
+
+- `dante: {"tx": 32, "rx": 16}` is how many Dante channels the unit sends and receives. The app's Dante & MADI page reads it, and works the numbers out from the notes and audio ports when it is missing.
+- Speaker outputs are type `Analog audio` with a `speakON NL4`, `speakON NL8`, `Euroblock`, `Phoenix` or `Binding post` connector, so an amplifier channel can be cabled to a loudspeaker end point.
+- Milan and AVB ports are type `Ethernet`, with the use in the port name.
+- `depthMm` is filled in wherever the maker publishes it, for side views.
+- `verified: false` with a note starting `Check:` means the entry was written without the maker's sheet in front of us. Correct it from the real unit or its manual.

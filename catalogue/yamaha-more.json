@@ -1,0 +1,4370 @@
+[
+ {
+  "id": "yam-rio3224-d3",
+  "manufacturer": "Yamaha",
+  "partNumber": "Rio3224-D3",
+  "name": "Rio3224-D3 Dante stage rack, 32 in / 16 out",
+  "family": "R series",
+  "category": "audio",
+  "ru": 5,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/interfaces/",
+  "notes": "Dante stage rack with redundant power: 32 mic/line inputs, 16 line outputs, eight AES output channels on four XLRs.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 32,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 16,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "AES/EBU",
+    "connector": "XLR3M",
+    "count": 4,
+    "prefix": "AES Out"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 1,
+    "prefix": "Headphone"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "etherCON",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "etherCON",
+    "count": 1,
+    "prefix": "Control Network"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC (V-lock)",
+    "count": 2,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 100,
+  "weightKg": 13.2,
+  "depthMm": 370,
+  "dante": {
+   "tx": 32,
+   "rx": 26
+  }
+ },
+ {
+  "id": "yam-rio1608-d3",
+  "manufacturer": "Yamaha",
+  "partNumber": "Rio1608-D3",
+  "name": "Rio1608-D3 Dante stage rack, 16 in / 8 out",
+  "family": "R series",
+  "category": "audio",
+  "ru": 3,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/interfaces/",
+  "notes": "Dante stage rack with redundant power: 16 mic/line inputs and 8 line outputs.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 16,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 8,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 1,
+    "prefix": "Headphone"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "etherCON",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "etherCON",
+    "count": 1,
+    "prefix": "Control Network"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC (V-lock)",
+    "count": 2,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 60,
+  "weightKg": 9.4,
+  "depthMm": 370,
+  "dante": {
+   "tx": 16,
+   "rx": 10
+  }
+ },
+ {
+  "id": "yam-ri8-d",
+  "manufacturer": "Yamaha",
+  "partNumber": "Ri8-D",
+  "name": "Ri8-D Dante stage rack, 8 inputs",
+  "family": "R series",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Yamaha product page",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/interfaces/",
+  "notes": "First-generation Yamaha Dante rack, discontinued but common on tour. Check: depth and weight.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 8,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "etherCON",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "dante": {
+   "tx": 8,
+   "rx": 0
+  }
+ },
+ {
+  "id": "yam-ro8-d",
+  "manufacturer": "Yamaha",
+  "partNumber": "Ro8-D",
+  "name": "Ro8-D Dante stage rack, 8 outputs",
+  "family": "R series",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Yamaha product page",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/interfaces/",
+  "notes": "First-generation Yamaha Dante rack, discontinued but common on tour. Check: depth and weight.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 8,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "etherCON",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "dante": {
+   "tx": 0,
+   "rx": 8
+  }
+ },
+ {
+  "id": "yam-rio3224-d",
+  "manufacturer": "Yamaha",
+  "partNumber": "Rio3224-D",
+  "name": "Rio3224-D Dante stage rack, 32 in / 16 out",
+  "family": "R series",
+  "category": "audio",
+  "ru": 5,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Yamaha product page",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/interfaces/",
+  "notes": "First-generation Yamaha Dante rack, discontinued but common on tour. Check: depth and weight.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 32,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 16,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "AES/EBU",
+    "connector": "XLR3M",
+    "count": 4,
+    "prefix": "AES Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "etherCON",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "dante": {
+   "tx": 32,
+   "rx": 24
+  }
+ },
+ {
+  "id": "yam-rio1608-d",
+  "manufacturer": "Yamaha",
+  "partNumber": "Rio1608-D",
+  "name": "Rio1608-D Dante stage rack, 16 in / 8 out",
+  "family": "R series",
+  "category": "audio",
+  "ru": 3,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Yamaha product page",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/interfaces/",
+  "notes": "First-generation Yamaha Dante rack, discontinued but common on tour. Check: depth and weight.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 16,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 8,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "etherCON",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "dante": {
+   "tx": 16,
+   "rx": 8
+  }
+ },
+ {
+  "id": "yam-rsio64-d",
+  "manufacturer": "Yamaha",
+  "partNumber": "RSio64-D",
+  "name": "RSio64-D Dante / Mini-YGDAI audio interface",
+  "family": "R series",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/interfaces/rsio64-d/",
+  "notes": "Converts between Dante (64 x 64) and up to four Mini-YGDAI cards of 16 channels each.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 4,
+    "prefix": "Mini-YGDAI Card Slot"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "etherCON",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "XLR4M",
+    "count": 1,
+    "prefix": "24 V DC In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC (V-lock)",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 60,
+  "weightKg": 6.1,
+  "depthMm": 365,
+  "dante": {
+   "tx": 64,
+   "rx": 64
+  }
+ },
+ {
+  "id": "yam-rmio64-d",
+  "manufacturer": "Yamaha",
+  "partNumber": "RMio64-D",
+  "name": "RMio64-D Dante / MADI converter",
+  "family": "R series",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Yamaha product page",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/interfaces/rmio64-d/",
+  "notes": "Converts 64 channels between Dante and MADI, both ways. Check: optical connector, size and weight.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "etherCON",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "MADI audio",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "MADI In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "MADI audio",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "MADI Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "MADI audio",
+    "connector": "SC",
+    "count": 1,
+    "prefix": "MADI Optical In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "MADI audio",
+    "connector": "SC",
+    "count": 1,
+    "prefix": "MADI Optical Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "XLR4M",
+    "count": 1,
+    "prefix": "24 V DC In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC (V-lock)",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "dante": {
+   "tx": 64,
+   "rx": 64
+  }
+ },
+ {
+  "id": "yam-ruio0804-d",
+  "manufacturer": "Yamaha",
+  "partNumber": "RUio0804-D",
+  "name": "RUio0804-D Dante audio interface, 8 in / 4 out",
+  "family": "RUio",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/interfaces/",
+  "notes": "1U Dante interface with eight mic/line inputs and four outputs. Check: XLR face.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 8,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 4,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control Network"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 30,
+  "weightKg": 3.7,
+  "depthMm": 369,
+  "dante": {
+   "tx": 8,
+   "rx": 4
+  }
+ },
+ {
+  "id": "yam-ruio16flx-d",
+  "manufacturer": "Yamaha",
+  "partNumber": "RUio16FLX-D",
+  "name": "RUio16FLX-D Dante audio interface, 16 configurable channels",
+  "family": "RUio",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/interfaces/",
+  "notes": "1U Dante interface; each of the 16 channels can be an input or an output.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 16,
+    "prefix": "Flex In/Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control Network"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 30,
+  "weightKg": 4,
+  "depthMm": 369,
+  "dante": {
+   "tx": 16,
+   "rx": 16
+  }
+ },
+ {
+  "id": "yam-ruio1608sb-d",
+  "manufacturer": "Yamaha",
+  "partNumber": "RUio1608SB-D",
+  "name": "RUio1608SB-D Dante stage box, 16 in / 8 out",
+  "family": "RUio",
+  "category": "audio",
+  "ru": 4,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/interfaces/",
+  "notes": "Floor stage box (374 mm wide) that rack mounts in 4U with the RK-RUio1608SB kit.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 16,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 8,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "etherCON",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 40,
+  "weightKg": 3.5,
+  "depthMm": 145,
+  "dante": {
+   "tx": 16,
+   "rx": 8
+  },
+  "boxMm": {
+   "w": 374,
+   "h": 170
+  }
+ },
+ {
+  "id": "yam-ruio16-d",
+  "manufacturer": "Yamaha",
+  "partNumber": "RUio16-D",
+  "name": "RUio16-D USB / Dante interface",
+  "family": "RUio",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 6,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Yamaha product page",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/interfaces/",
+  "notes": "16 x 16 USB to Dante interface for plug-in hosting and recording. Desktop box, half rack width. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-C",
+    "count": 1,
+    "prefix": "USB"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR/TRS combo",
+    "count": 2,
+    "prefix": "Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 2,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "DC jack",
+    "count": 1,
+    "prefix": "DC In"
+   }
+  ],
+  "dante": {
+   "tx": 16,
+   "rx": 16
+  }
+ },
+ {
+  "id": "yam-tio1608-d",
+  "manufacturer": "Yamaha",
+  "partNumber": "Tio1608-D",
+  "name": "Tio1608-D Dante stage rack, 16 in / 8 out",
+  "family": "T series",
+  "category": "audio",
+  "ru": 3,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Yamaha product page",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/interfaces/",
+  "notes": "First-generation Dante stage rack for TF consoles. Check: depth and weight.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR/TRS combo",
+    "count": 16,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 8,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "etherCON",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "dante": {
+   "tx": 16,
+   "rx": 8
+  }
+ },
+ {
+  "id": "yam-dme7",
+  "manufacturer": "Yamaha",
+  "partNumber": "DME7",
+  "name": "DME7 signal processor",
+  "family": "DME",
+  "category": "audio",
+  "ru": 3,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/processors/",
+  "notes": "Installed sound processor on Dante only: 64 x 64 as standard, up to 256 x 256. Redundant power.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "etherCON",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "DCP Wall Panels"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 16,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "GPO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Other",
+    "connector": "MIDI DIN",
+    "count": 1,
+    "prefix": "MIDI In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Other",
+    "connector": "MIDI DIN",
+    "count": 1,
+    "prefix": "MIDI Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-C",
+    "count": 1,
+    "prefix": "USB-C"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 1,
+    "prefix": "USB-A"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC (V-lock)",
+    "count": 2,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 100,
+  "weightKg": 9.5,
+  "depthMm": 363,
+  "dante": {
+   "tx": 64,
+   "rx": 64
+  }
+ },
+ {
+  "id": "yam-dme5",
+  "manufacturer": "Yamaha",
+  "partNumber": "DME5",
+  "name": "DME5 signal processor",
+  "family": "DME",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/processors/",
+  "notes": "Installed sound processor with 16 analogue channels and Dante 64 x 64.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Flex In/Out"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Isolated Ethernet"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 16,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "GPO"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-C",
+    "count": 1,
+    "prefix": "USB-C"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 60,
+  "weightKg": 4,
+  "depthMm": 359,
+  "dante": {
+   "tx": 64,
+   "rx": 64
+  }
+ },
+ {
+  "id": "yam-dme3",
+  "manufacturer": "Yamaha",
+  "partNumber": "DME3",
+  "name": "DME3 signal processor",
+  "family": "DME",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/processors/",
+  "notes": "Installed sound processor with 16 analogue channels and Dante 16 x 16.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Flex In/Out"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Isolated Ethernet"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "GPO"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-C",
+    "count": 1,
+    "prefix": "USB-C"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 60,
+  "weightKg": 4,
+  "depthMm": 359,
+  "dante": {
+   "tx": 16,
+   "rx": 16
+  }
+ },
+ {
+  "id": "yam-mtx5-d",
+  "manufacturer": "Yamaha",
+  "partNumber": "MTX5-D",
+  "name": "MTX5-D matrix processor",
+  "family": "MTX / MRX",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/processors/",
+  "notes": "Installed sound matrix processor with Dante 16 x 16.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "RCA",
+    "count": 4,
+    "prefix": "Stereo In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "YDIF In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "YDIF Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 16,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "GPO"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "RS-232",
+    "connector": "DB9",
+    "count": 1,
+    "prefix": "RS-232"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "DCP Wall Panels"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 1,
+    "prefix": "Mini-YGDAI Card Slot"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Other",
+    "connector": "SD card",
+    "count": 1,
+    "prefix": "SD Card"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 65,
+  "weightKg": 6.3,
+  "depthMm": 366,
+  "dante": {
+   "tx": 16,
+   "rx": 16
+  }
+ },
+ {
+  "id": "yam-mrx7-d",
+  "manufacturer": "Yamaha",
+  "partNumber": "MRX7-D",
+  "name": "MRX7-D matrix processor",
+  "family": "MTX / MRX",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/processors/",
+  "notes": "Installed sound matrix processor with Dante 64 x 64.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "RCA",
+    "count": 4,
+    "prefix": "Stereo In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "YDIF In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "YDIF Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 16,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "GPO"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "RS-232",
+    "connector": "DB9",
+    "count": 1,
+    "prefix": "RS-232"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "DCP Wall Panels"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 1,
+    "prefix": "Mini-YGDAI Card Slot"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Other",
+    "connector": "SD card",
+    "count": 1,
+    "prefix": "SD Card"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 65,
+  "weightKg": 6.5,
+  "depthMm": 366,
+  "dante": {
+   "tx": 64,
+   "rx": 64
+  }
+ },
+ {
+  "id": "yam-mtx3",
+  "manufacturer": "Yamaha",
+  "partNumber": "MTX3",
+  "name": "MTX3 matrix processor",
+  "family": "MTX / MRX",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/processors/",
+  "notes": "Installed sound matrix processor. Check: GPIO count.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "RCA",
+    "count": 4,
+    "prefix": "Stereo In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "YDIF In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "YDIF Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "GPO"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "RS-232",
+    "connector": "DB9",
+    "count": 1,
+    "prefix": "RS-232"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "DCP Wall Panels"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 50,
+  "weightKg": 4.8,
+  "depthMm": 362
+ },
+ {
+  "id": "yam-exi8",
+  "manufacturer": "Yamaha",
+  "partNumber": "EXi8",
+  "name": "EXi8 input expander",
+  "family": "MTX / MRX",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/processors/",
+  "notes": "Eight-input expander for MTX and MRX over YDIF.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "YDIF In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "YDIF Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 25,
+  "weightKg": 4.3,
+  "depthMm": 355
+ },
+ {
+  "id": "yam-exo8",
+  "manufacturer": "Yamaha",
+  "partNumber": "EXo8",
+  "name": "EXo8 output expander",
+  "family": "MTX / MRX",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/processors/",
+  "notes": "Eight-output expander for MTX and MRX over YDIF.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "YDIF In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "YDIF Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 25,
+  "weightKg": 4.3,
+  "depthMm": 355
+ },
+ {
+  "id": "yam-dsp-rx",
+  "manufacturer": "Yamaha",
+  "partNumber": "DSP-RX",
+  "name": "DSP-RX RIVAGE PM DSP engine",
+  "family": "RIVAGE PM",
+  "category": "audio",
+  "ru": 5,
+  "widthCols": 12,
+  "fullDepth": true,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/mixers/",
+  "notes": "DSP engine for RIVAGE PM consoles, 120 input channels. Audio joins on HY cards (TWINLANe or Dante). Redundant power.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 4,
+    "prefix": "HY Card Slot"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 2,
+    "prefix": "Mini-YGDAI Card Slot"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "DB25",
+    "count": 1,
+    "prefix": "GPI / GPO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Timecode",
+    "connector": "XLR3F",
+    "count": 1,
+    "prefix": "Timecode In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Other",
+    "connector": "MIDI DIN",
+    "count": 1,
+    "prefix": "MIDI In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Other",
+    "connector": "MIDI DIN",
+    "count": 1,
+    "prefix": "MIDI Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "RS-422",
+    "connector": "DB9",
+    "count": 1,
+    "prefix": "Remote RS-422"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 1,
+    "prefix": "Fault Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "etherCON",
+    "count": 2,
+    "prefix": "Console Network"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "etherCON",
+    "count": 2,
+    "prefix": "Network"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC (V-lock)",
+    "count": 2,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 190,
+  "weightKg": 19,
+  "depthMm": 491
+ },
+ {
+  "id": "yam-dsp-rx-ex",
+  "manufacturer": "Yamaha",
+  "partNumber": "DSP-RX-EX",
+  "name": "DSP-RX-EX RIVAGE PM DSP engine",
+  "family": "RIVAGE PM",
+  "category": "audio",
+  "ru": 5,
+  "widthCols": 12,
+  "fullDepth": true,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/mixers/",
+  "notes": "DSP engine for RIVAGE PM consoles, 288 input channels. Audio joins on HY cards (TWINLANe or Dante). Redundant power.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 4,
+    "prefix": "HY Card Slot"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 2,
+    "prefix": "Mini-YGDAI Card Slot"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "DB25",
+    "count": 1,
+    "prefix": "GPI / GPO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Timecode",
+    "connector": "XLR3F",
+    "count": 1,
+    "prefix": "Timecode In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Other",
+    "connector": "MIDI DIN",
+    "count": 1,
+    "prefix": "MIDI In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Other",
+    "connector": "MIDI DIN",
+    "count": 1,
+    "prefix": "MIDI Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "RS-422",
+    "connector": "DB9",
+    "count": 1,
+    "prefix": "Remote RS-422"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 1,
+    "prefix": "Fault Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "etherCON",
+    "count": 2,
+    "prefix": "Console Network"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "etherCON",
+    "count": 2,
+    "prefix": "Network"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC (V-lock)",
+    "count": 2,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 190,
+  "weightKg": 20,
+  "depthMm": 491
+ },
+ {
+  "id": "yam-dsp-r10",
+  "manufacturer": "Yamaha",
+  "partNumber": "DSP-R10",
+  "name": "DSP-R10 RIVAGE PM10 DSP engine",
+  "family": "RIVAGE PM",
+  "category": "audio",
+  "ru": 5,
+  "widthCols": 12,
+  "fullDepth": true,
+  "verified": false,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/mixers/",
+  "notes": "DSP engine for the RIVAGE PM10 console. Check: MIDI and timecode ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 4,
+    "prefix": "HY Card Slot"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 2,
+    "prefix": "Mini-YGDAI Card Slot"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "DB25",
+    "count": 1,
+    "prefix": "GPI / GPO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "etherCON",
+    "count": 2,
+    "prefix": "Console Network"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "etherCON",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC (V-lock)",
+    "count": 2,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 20,
+  "depthMm": 491
+ },
+ {
+  "id": "yam-rpio622",
+  "manufacturer": "Yamaha",
+  "partNumber": "RPio622",
+  "name": "RPio622 RIVAGE PM I/O rack",
+  "family": "RIVAGE PM",
+  "category": "audio",
+  "ru": 10,
+  "widthCols": 12,
+  "fullDepth": true,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/mixers/",
+  "notes": "I/O rack for RIVAGE PM consoles with 6 slots for 16-channel RY cards (mic in, line out, AES). Redundant power. Check: which face the RY cards are on.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 6,
+    "prefix": "RY Card Slot (16 ch)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 2,
+    "prefix": "HY Card Slot"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 2,
+    "prefix": "Mini-YGDAI Card Slot"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "etherCON",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 1,
+    "prefix": "Fault Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC (V-lock)",
+    "count": 2,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 300,
+  "weightKg": 29,
+  "depthMm": 490
+ },
+ {
+  "id": "yam-rpio222",
+  "manufacturer": "Yamaha",
+  "partNumber": "RPio222",
+  "name": "RPio222 RIVAGE PM I/O rack",
+  "family": "RIVAGE PM",
+  "category": "audio",
+  "ru": 5,
+  "widthCols": 12,
+  "fullDepth": true,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/mixers/",
+  "notes": "I/O rack for RIVAGE PM consoles with 2 slots for 16-channel RY cards (mic in, line out, AES). Redundant power. Check: which face the RY cards are on.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 2,
+    "prefix": "RY Card Slot (16 ch)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 2,
+    "prefix": "HY Card Slot"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 2,
+    "prefix": "Mini-YGDAI Card Slot"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "etherCON",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 1,
+    "prefix": "Fault Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC (V-lock)",
+    "count": 2,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 115,
+  "weightKg": 19,
+  "depthMm": 490
+ },
+ {
+  "id": "yam-tf-rack",
+  "manufacturer": "Yamaha",
+  "partNumber": "TF-RACK",
+  "name": "TF-RACK digital mixer",
+  "family": "TF",
+  "category": "audio",
+  "ru": 3,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/mixers/tf/",
+  "notes": "Rack mixer, 40 inputs. Dante (64 x 64) comes on the optional NY64-D card.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR/TRS combo",
+    "count": 16,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "RCA",
+    "count": 4,
+    "prefix": "Stereo In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 8,
+    "prefix": "Omni Out"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 8,
+    "prefix": "Omni Out (jack)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-B",
+    "count": 1,
+    "prefix": "USB to Host"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "1/4\" TRS",
+    "count": 1,
+    "prefix": "Footswitch"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 1,
+    "prefix": "Expansion Slot (NY64-D Dante)"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 1,
+    "prefix": "USB / iPad"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 1,
+    "prefix": "Headphone"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 85,
+  "weightKg": 9.2,
+  "depthMm": 409
+ },
+ {
+  "id": "yam-swp2-10mmf",
+  "manufacturer": "Yamaha",
+  "partNumber": "SWP2-10MMF",
+  "name": "SWP2-10MMF Dante-ready L2 switch, 10 GbE fibre",
+  "family": "Network switches",
+  "category": "network",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/accessories/",
+  "notes": "Live sound switch: ten etherCON and two multimode 10 Gb opticalCON ports. The -10SMF version is single mode. Check: which face each port is on.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "etherCON",
+    "count": 4,
+    "prefix": "LAN (front)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "etherCON",
+    "count": 6,
+    "prefix": "LAN (rear)"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Fibre",
+    "connector": "opticalCON DUO",
+    "count": 2,
+    "prefix": "Fibre 10G"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "XLR4M",
+    "count": 1,
+    "prefix": "12 V DC In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC (V-lock)",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 21,
+  "weightKg": 4.5,
+  "depthMm": 362
+ },
+ {
+  "id": "yam-swp2-10smf",
+  "manufacturer": "Yamaha",
+  "partNumber": "SWP2-10SMF",
+  "name": "SWP2-10SMF Dante-ready L2 switch, 10 GbE single-mode fibre",
+  "family": "Network switches",
+  "category": "network",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/accessories/",
+  "notes": "Live sound switch: ten etherCON and two single-mode 10 Gb opticalCON ports. Check: which face each port is on.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "etherCON",
+    "count": 4,
+    "prefix": "LAN (front)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "etherCON",
+    "count": 6,
+    "prefix": "LAN (rear)"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Fibre",
+    "connector": "opticalCON DUO",
+    "count": 2,
+    "prefix": "Fibre 10G"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "XLR4M",
+    "count": 1,
+    "prefix": "12 V DC In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC (V-lock)",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 21,
+  "weightKg": 4.5,
+  "depthMm": 362
+ },
+ {
+  "id": "yam-swp1-16mmf",
+  "manufacturer": "Yamaha",
+  "partNumber": "SWP1-16MMF",
+  "name": "SWP1-16MMF Dante-ready L2 switch",
+  "family": "Network switches",
+  "category": "network",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/accessories/",
+  "notes": "Live sound switch: 12 etherCON, four RJ45 and one multimode opticalCON port.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "etherCON",
+    "count": 4,
+    "prefix": "LAN (front)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "etherCON",
+    "count": 8,
+    "prefix": "LAN (rear)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 4,
+    "prefix": "LAN RJ45"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Fibre",
+    "connector": "opticalCON DUO",
+    "count": 1,
+    "prefix": "Fibre"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "XLR4M",
+    "count": 1,
+    "prefix": "12 V DC In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC (V-lock)",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 16,
+  "weightKg": 4.6,
+  "depthMm": 362
+ },
+ {
+  "id": "yam-swp1-8mmf",
+  "manufacturer": "Yamaha",
+  "partNumber": "SWP1-8MMF",
+  "name": "SWP1-8MMF Dante-ready L2 switch",
+  "family": "Network switches",
+  "category": "network",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/accessories/",
+  "notes": "Live sound switch: eight etherCON and one multimode opticalCON port.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "etherCON",
+    "count": 4,
+    "prefix": "LAN (front)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "etherCON",
+    "count": 4,
+    "prefix": "LAN (rear)"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Fibre",
+    "connector": "opticalCON DUO",
+    "count": 1,
+    "prefix": "Fibre"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "XLR4M",
+    "count": 1,
+    "prefix": "12 V DC In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC (V-lock)",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 11,
+  "weightKg": 4.2,
+  "depthMm": 362
+ },
+ {
+  "id": "yam-swp1-8",
+  "manufacturer": "Yamaha",
+  "partNumber": "SWP1-8",
+  "name": "SWP1-8 Dante-ready L2 switch",
+  "family": "Network switches",
+  "category": "network",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/accessories/",
+  "notes": "Live sound switch: eight etherCON ports.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "etherCON",
+    "count": 4,
+    "prefix": "LAN (front)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "etherCON",
+    "count": 4,
+    "prefix": "LAN (rear)"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "XLR4M",
+    "count": 1,
+    "prefix": "12 V DC In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC (V-lock)",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 11,
+  "weightKg": 4.2,
+  "depthMm": 362
+ },
+ {
+  "id": "yam-swr2311p-10g",
+  "manufacturer": "Yamaha",
+  "partNumber": "SWR2311P-10G",
+  "name": "SWR2311P-10G PoE+ L2 switch",
+  "family": "Network switches",
+  "category": "network",
+  "ru": 1,
+  "widthCols": 6,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/accessories/",
+  "notes": "Eight PoE+ ports and two combo uplinks, half rack width.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 8,
+    "prefix": "LAN PoE+"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "SFP",
+    "connector": "SFP / RJ45 combo",
+    "count": 2,
+    "prefix": "Uplink"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 280,
+  "weightKg": 2.3,
+  "depthMm": 294
+ },
+ {
+  "id": "yam-swr2310-28gt",
+  "manufacturer": "Yamaha",
+  "partNumber": "SWR2310-28GT",
+  "name": "SWR2310-28GT L2 switch",
+  "family": "Network switches",
+  "category": "network",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/accessories/",
+  "notes": "24 ports and four SFP+ uplinks.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 24,
+    "prefix": "LAN"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "SFP",
+    "connector": "SFP+",
+    "count": 4,
+    "prefix": "SFP+"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 3.9,
+  "depthMm": 300
+ },
+ {
+  "id": "yam-swr2310-18gt",
+  "manufacturer": "Yamaha",
+  "partNumber": "SWR2310-18GT",
+  "name": "SWR2310-18GT L2 switch",
+  "family": "Network switches",
+  "category": "network",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/accessories/",
+  "notes": "16 ports and two SFP+ uplinks; 330 mm wide, rack ears fitted.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 16,
+    "prefix": "LAN"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "SFP",
+    "connector": "SFP+",
+    "count": 2,
+    "prefix": "SFP+"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 2.1,
+  "depthMm": 200,
+  "boxMm": {
+   "w": 330,
+   "h": 43.5
+  }
+ },
+ {
+  "id": "yam-swr2310-10g",
+  "manufacturer": "Yamaha",
+  "partNumber": "SWR2310-10G",
+  "name": "SWR2310-10G L2 switch",
+  "family": "Network switches",
+  "category": "network",
+  "ru": 1,
+  "widthCols": 6,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/accessories/",
+  "notes": "Eight ports and two SFP uplinks, half rack width.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 8,
+    "prefix": "LAN"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "SFP",
+    "connector": "SFP",
+    "count": 2,
+    "prefix": "SFP"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 1.7,
+  "depthMm": 250
+ },
+ {
+  "id": "yam-swr2100p-10g",
+  "manufacturer": "Yamaha",
+  "partNumber": "SWR2100P-10G",
+  "name": "SWR2100P-10G PoE L2 switch",
+  "family": "Network switches",
+  "category": "network",
+  "ru": 1,
+  "widthCols": 6,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/accessories/",
+  "notes": "Eight PoE+ ports and two SFP uplinks, half rack width. Check: uplink type.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 8,
+    "prefix": "LAN PoE+"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "SFP",
+    "connector": "SFP",
+    "count": 2,
+    "prefix": "SFP"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 1.8,
+  "depthMm": 252
+ },
+ {
+  "id": "yam-px10",
+  "manufacturer": "Yamaha",
+  "partNumber": "PX10",
+  "name": "PX10 2-channel amplifier",
+  "family": "PX",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/power_amps/",
+  "notes": "Two-channel PA amplifier with processing.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Binding post",
+    "count": 2,
+    "prefix": "Speaker Out (binding post)"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "1/4\" TS",
+    "count": 2,
+    "prefix": "Speaker Out (jack)"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 2,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 2,
+    "prefix": "Jack In"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 1,
+    "prefix": "USB"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 7.4,
+  "depthMm": 388
+ },
+ {
+  "id": "yam-px8",
+  "manufacturer": "Yamaha",
+  "partNumber": "PX8",
+  "name": "PX8 2-channel amplifier",
+  "family": "PX",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/power_amps/",
+  "notes": "Two-channel PA amplifier with processing.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Binding post",
+    "count": 2,
+    "prefix": "Speaker Out (binding post)"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "1/4\" TS",
+    "count": 2,
+    "prefix": "Speaker Out (jack)"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 2,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 2,
+    "prefix": "Jack In"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 1,
+    "prefix": "USB"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 7.2,
+  "depthMm": 388
+ },
+ {
+  "id": "yam-px5",
+  "manufacturer": "Yamaha",
+  "partNumber": "PX5",
+  "name": "PX5 2-channel amplifier",
+  "family": "PX",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/power_amps/",
+  "notes": "Two-channel PA amplifier with processing.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Binding post",
+    "count": 2,
+    "prefix": "Speaker Out (binding post)"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "1/4\" TS",
+    "count": 2,
+    "prefix": "Speaker Out (jack)"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 2,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 2,
+    "prefix": "Jack In"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 1,
+    "prefix": "USB"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 6.9,
+  "depthMm": 388
+ },
+ {
+  "id": "yam-px3",
+  "manufacturer": "Yamaha",
+  "partNumber": "PX3",
+  "name": "PX3 2-channel amplifier",
+  "family": "PX",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/power_amps/",
+  "notes": "Two-channel PA amplifier with processing.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Binding post",
+    "count": 2,
+    "prefix": "Speaker Out (binding post)"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "1/4\" TS",
+    "count": 2,
+    "prefix": "Speaker Out (jack)"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 2,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "1/4\" TRS",
+    "count": 2,
+    "prefix": "Jack In"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 1,
+    "prefix": "USB"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 6.9,
+  "depthMm": 388
+ },
+ {
+  "id": "yam-pc412-d",
+  "manufacturer": "Yamaha",
+  "partNumber": "PC412-D",
+  "name": "PC412-D 4-channel Dante amplifier",
+  "family": "PC",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": true,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/power_amps/",
+  "notes": "Four-channel amplifier with processing and Dante. Check: mains inlet and Dante channel count.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "etherCON",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "etherCON",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "powerCON 32 A",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 16,
+  "depthMm": 528,
+  "dante": {
+   "tx": 4,
+   "rx": 16
+  }
+ },
+ {
+  "id": "yam-pc412-di",
+  "manufacturer": "Yamaha",
+  "partNumber": "PC412-DI",
+  "name": "PC412-DI 4-channel Dante amplifier (install version)",
+  "family": "PC",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": true,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/power_amps/",
+  "notes": "Four-channel amplifier with processing and Dante. Check: mains inlet and Dante channel count.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "powerCON 32 A",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 16,
+  "depthMm": 528,
+  "dante": {
+   "tx": 4,
+   "rx": 16
+  }
+ },
+ {
+  "id": "yam-pc406-d",
+  "manufacturer": "Yamaha",
+  "partNumber": "PC406-D",
+  "name": "PC406-D 4-channel Dante amplifier",
+  "family": "PC",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": true,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/power_amps/",
+  "notes": "Four-channel amplifier with processing and Dante. Check: mains inlet and Dante channel count.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "etherCON",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "etherCON",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "powerCON 32 A",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 15.6,
+  "depthMm": 528,
+  "dante": {
+   "tx": 4,
+   "rx": 16
+  }
+ },
+ {
+  "id": "yam-pc406-di",
+  "manufacturer": "Yamaha",
+  "partNumber": "PC406-DI",
+  "name": "PC406-DI 4-channel Dante amplifier (install version)",
+  "family": "PC",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": true,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/power_amps/",
+  "notes": "Four-channel amplifier with processing and Dante. Check: mains inlet and Dante channel count.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "powerCON 32 A",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 15.9,
+  "depthMm": 528,
+  "dante": {
+   "tx": 4,
+   "rx": 16
+  }
+ },
+ {
+  "id": "yam-xmv4140",
+  "manufacturer": "Yamaha",
+  "partNumber": "XMV4140",
+  "name": "XMV4140 4-channel amplifier",
+  "family": "XMV",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/power_amps/",
+  "notes": "4-channel installation amplifier, YDIF input. Check: mains inlet.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Barrier strip",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "YDIF In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "YDIF Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 8.1,
+  "depthMm": 422
+ },
+ {
+  "id": "yam-xmv4140-d",
+  "manufacturer": "Yamaha",
+  "partNumber": "XMV4140-D",
+  "name": "XMV4140-D 4-channel amplifier with Dante",
+  "family": "XMV",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/power_amps/",
+  "notes": "4-channel installation amplifier, Dante input. Check: mains inlet.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Barrier strip",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 8.1,
+  "depthMm": 422,
+  "dante": {
+   "tx": 0,
+   "rx": 4
+  }
+ },
+ {
+  "id": "yam-xmv4280",
+  "manufacturer": "Yamaha",
+  "partNumber": "XMV4280",
+  "name": "XMV4280 4-channel amplifier",
+  "family": "XMV",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/power_amps/",
+  "notes": "4-channel installation amplifier, YDIF input. Check: mains inlet.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Barrier strip",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "YDIF In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "YDIF Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 8.1,
+  "depthMm": 422
+ },
+ {
+  "id": "yam-xmv4280-d",
+  "manufacturer": "Yamaha",
+  "partNumber": "XMV4280-D",
+  "name": "XMV4280-D 4-channel amplifier with Dante",
+  "family": "XMV",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/power_amps/",
+  "notes": "4-channel installation amplifier, Dante input. Check: mains inlet.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Barrier strip",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 8.1,
+  "depthMm": 422,
+  "dante": {
+   "tx": 0,
+   "rx": 4
+  }
+ },
+ {
+  "id": "yam-xmv8140",
+  "manufacturer": "Yamaha",
+  "partNumber": "XMV8140",
+  "name": "XMV8140 8-channel amplifier",
+  "family": "XMV",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/power_amps/",
+  "notes": "8-channel installation amplifier, YDIF input. Check: mains inlet.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Barrier strip",
+    "count": 8,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "YDIF In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "YDIF Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 10.1,
+  "depthMm": 422
+ },
+ {
+  "id": "yam-xmv8140-d",
+  "manufacturer": "Yamaha",
+  "partNumber": "XMV8140-D",
+  "name": "XMV8140-D 8-channel amplifier with Dante",
+  "family": "XMV",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/power_amps/",
+  "notes": "8-channel installation amplifier, Dante input. Check: mains inlet.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Barrier strip",
+    "count": 8,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 10.1,
+  "depthMm": 422,
+  "dante": {
+   "tx": 0,
+   "rx": 8
+  }
+ },
+ {
+  "id": "yam-xmv8280",
+  "manufacturer": "Yamaha",
+  "partNumber": "XMV8280",
+  "name": "XMV8280 8-channel amplifier",
+  "family": "XMV",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/power_amps/",
+  "notes": "8-channel installation amplifier, YDIF input. Check: mains inlet.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Barrier strip",
+    "count": 8,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "YDIF In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "YDIF Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 10.1,
+  "depthMm": 422
+ },
+ {
+  "id": "yam-xmv8280-d",
+  "manufacturer": "Yamaha",
+  "partNumber": "XMV8280-D",
+  "name": "XMV8280-D 8-channel amplifier with Dante",
+  "family": "XMV",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/power_amps/",
+  "notes": "8-channel installation amplifier, Dante input. Check: mains inlet.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Barrier strip",
+    "count": 8,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 10.1,
+  "depthMm": 422,
+  "dante": {
+   "tx": 0,
+   "rx": 8
+  }
+ },
+ {
+  "id": "yam-xms06s4",
+  "manufacturer": "Yamaha",
+  "partNumber": "XMS06s4",
+  "name": "XMS06s4 4-channel amplifier",
+  "family": "XMS",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/power_amps/",
+  "notes": "4-channel installation amplifier with processing. Check: depth and mains inlet.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 6.8,
+  "depthMm": 444
+ },
+ {
+  "id": "yam-xms12s4",
+  "manufacturer": "Yamaha",
+  "partNumber": "XMS12s4",
+  "name": "XMS12s4 4-channel amplifier",
+  "family": "XMS",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/power_amps/",
+  "notes": "4-channel installation amplifier with processing. Check: depth and mains inlet.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 6.8,
+  "depthMm": 444
+ },
+ {
+  "id": "yam-xms12s8",
+  "manufacturer": "Yamaha",
+  "partNumber": "XMS12s8",
+  "name": "XMS12s8 8-channel amplifier",
+  "family": "XMS",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/power_amps/",
+  "notes": "8-channel installation amplifier with processing. Check: depth and mains inlet.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 10.4,
+  "depthMm": 444
+ },
+ {
+  "id": "yam-xms12s8-d",
+  "manufacturer": "Yamaha",
+  "partNumber": "XMS12s8-D",
+  "name": "XMS12s8-D 8-channel amplifier with Dante",
+  "family": "XMS",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/power_amps/",
+  "notes": "8-channel installation amplifier with processing. Check: depth and mains inlet.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 10.4,
+  "depthMm": 444,
+  "dante": {
+   "tx": 0,
+   "rx": 8
+  }
+ },
+ {
+  "id": "yam-xms24s8",
+  "manufacturer": "Yamaha",
+  "partNumber": "XMS24s8",
+  "name": "XMS24s8 8-channel amplifier",
+  "family": "XMS",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/power_amps/",
+  "notes": "8-channel installation amplifier with processing. Check: depth and mains inlet.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 10.4,
+  "depthMm": 444
+ },
+ {
+  "id": "yam-xms24s8-d",
+  "manufacturer": "Yamaha",
+  "partNumber": "XMS24s8-D",
+  "name": "XMS24s8-D 8-channel amplifier with Dante",
+  "family": "XMS",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/power_amps/",
+  "notes": "8-channel installation amplifier with processing. Check: depth and mains inlet.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 10.4,
+  "depthMm": 444,
+  "dante": {
+   "tx": 0,
+   "rx": 8
+  }
+ },
+ {
+  "id": "yam-ma2120",
+  "manufacturer": "Yamaha",
+  "partNumber": "MA2120",
+  "name": "MA2120 mixer amplifier, 2 x 120 W",
+  "family": "MA / PA",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/power_amps/",
+  "notes": "Small installation amplifier. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 2,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "RCA",
+    "count": 6,
+    "prefix": "Stereo Line In (L/R)"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 4.9,
+  "depthMm": 379
+ },
+ {
+  "id": "yam-pa2120",
+  "manufacturer": "Yamaha",
+  "partNumber": "PA2120",
+  "name": "PA2120 2-channel amplifier, 2 x 120 W",
+  "family": "MA / PA",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/power_amps/",
+  "notes": "Small installation amplifier. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 2,
+    "prefix": "Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "RCA",
+    "count": 2,
+    "prefix": "RCA In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 4.8,
+  "depthMm": 379
+ },
+ {
+  "id": "yam-ma2030a",
+  "manufacturer": "Yamaha",
+  "partNumber": "MA2030a",
+  "name": "MA2030a mixer amplifier, 2 x 30 W",
+  "family": "MA / PA",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 6,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/power_amps/",
+  "notes": "Small installation amplifier. Half rack width; rack mounting needs a kit. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 2,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "RCA",
+    "count": 6,
+    "prefix": "Stereo Line In (L/R)"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 1.8,
+  "depthMm": 288,
+  "boxMm": {
+   "w": 215,
+   "h": 54
+  }
+ },
+ {
+  "id": "yam-pa2030a",
+  "manufacturer": "Yamaha",
+  "partNumber": "PA2030a",
+  "name": "PA2030a 2-channel amplifier, 2 x 30 W",
+  "family": "MA / PA",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 6,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Yamaha product page and pro audio catalogue",
+  "productUrl": "https://usa.yamaha.com/products/proaudio/power_amps/",
+  "notes": "Small installation amplifier. Half rack width; rack mounting needs a kit. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 2,
+    "prefix": "Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "RCA",
+    "count": 2,
+    "prefix": "RCA In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 1.8,
+  "depthMm": 288,
+  "boxMm": {
+   "w": 215,
+   "h": 54
+  }
+ }
+]

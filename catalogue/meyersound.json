@@ -1,0 +1,346 @@
+[
+ {
+  "id": "meyer-galaxy-408",
+  "manufacturer": "Meyer Sound",
+  "partNumber": "GALAXY 408",
+  "name": "GALAXY 408 network platform",
+  "family": "GALAXY",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Meyer Sound GALAXY user guide",
+  "productUrl": "https://meyersound.com/product/galaxy/",
+  "notes": "Loudspeaker system processor, 4 in and 8 out, with AVB.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 2,
+    "prefix": "Analogue / AES In (A, C)"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 2,
+    "prefix": "Analogue In (B, D)"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 8,
+    "prefix": "Analogue Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "AVB / Milan Network"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "XLR3F",
+    "count": 1,
+    "prefix": "SIM Bus"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "powerCON",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "meyer-galaxy-816",
+  "manufacturer": "Meyer Sound",
+  "partNumber": "GALAXY 816",
+  "name": "GALAXY 816 network platform",
+  "family": "GALAXY",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Meyer Sound GALAXY user guide",
+  "productUrl": "https://meyersound.com/product/galaxy/",
+  "notes": "Loudspeaker system processor, 8 in and 16 out, with AVB.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 4,
+    "prefix": "Analogue / AES In (A, C, E, G)"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 4,
+    "prefix": "Analogue In (B, D, F, H)"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 16,
+    "prefix": "Analogue Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "AVB / Milan Network"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "XLR3F",
+    "count": 2,
+    "prefix": "SIM Bus"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "powerCON",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "meyer-galaxy-816-aes3",
+  "manufacturer": "Meyer Sound",
+  "partNumber": "GALAXY 816-AES3",
+  "name": "GALAXY 816-AES3 network platform",
+  "family": "GALAXY",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Meyer Sound GALAXY user guide",
+  "productUrl": "https://meyersound.com/product/galaxy/",
+  "notes": "GALAXY 816 with eight AES3 outputs (16 channels) and eight analogue outputs.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 4,
+    "prefix": "Analogue / AES In (A, C, E, G)"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 4,
+    "prefix": "Analogue In (B, D, F, H)"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "AES/EBU",
+    "connector": "XLR3M",
+    "count": 8,
+    "prefix": "AES Out"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 8,
+    "prefix": "Analogue Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "AVB / Milan Network"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "powerCON",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "meyer-mps-488x",
+  "manufacturer": "Meyer Sound",
+  "partNumber": "MPS-488X",
+  "name": "MPS-488X IntelligentDC power supply",
+  "family": "IntelligentDC",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Meyer Sound MPS-488X data sheet",
+  "productUrl": "https://docs.meyersound.com/products/en/datasheet---mps-488x.html",
+  "notes": "Sends 48 V DC and balanced audio down one 5-wire cable to eight self-powered loudspeakers.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 8,
+    "prefix": "Audio In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 8,
+    "prefix": "DC + Audio Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Monitoring"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "powerCON TRUE1 TOP",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 6.9,
+  "depthMm": 412
+ },
+ {
+  "id": "meyer-mps-488hp",
+  "manufacturer": "Meyer Sound",
+  "partNumber": "MPS-488HP",
+  "name": "MPS-488HP IntelligentDC power supply",
+  "family": "IntelligentDC",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Meyer Sound product page",
+  "productUrl": "https://meyersound.com/products/",
+  "notes": "Earlier eight-output IntelligentDC supply, 48 V DC and balanced audio on one cable per loudspeaker. Check: ports taken from the MPS-488X.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 8,
+    "prefix": "Audio In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 8,
+    "prefix": "DC + Audio Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Monitoring"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "powerCON",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "meyer-mdm-832",
+  "manufacturer": "Meyer Sound",
+  "partNumber": "MDM-832",
+  "name": "MDM-832 distribution module",
+  "family": "MDM",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Meyer Sound product page",
+  "productUrl": "https://meyersound.com/products/",
+  "notes": "Mains, audio and remote distribution for self-powered loudspeakers. Check: rack height and every connector.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 8,
+    "prefix": "Audio In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Multipin (Socapex type)",
+    "count": 8,
+    "prefix": "Audio + AC Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "powerCON",
+    "count": 2,
+    "prefix": "AC In"
+   }
+  ]
+ }
+]

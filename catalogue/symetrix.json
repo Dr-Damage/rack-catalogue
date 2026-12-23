@@ -1,0 +1,1062 @@
+[
+ {
+  "id": "symetrix-radius-nx-12x8",
+  "manufacturer": "Symetrix",
+  "partNumber": "Radius NX 12x8",
+  "name": "Radius NX 12x8 processor",
+  "family": "Radius NX",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Symetrix Radius NX product page",
+  "productUrl": "https://www.symetrix.co/radius-nx-ip-dsp",
+  "notes": "12 in, 8 out processor; Dante is an option.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 12,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "RS-232",
+    "connector": "Euroblock",
+    "count": 1,
+    "prefix": "RS-232"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "ARC"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-B",
+    "count": 1,
+    "prefix": "USB Audio"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 1,
+    "prefix": "Expansion Slot"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 60,
+  "depthMm": 241
+ },
+ {
+  "id": "symetrix-radius-nx-12x8-dante",
+  "manufacturer": "Symetrix",
+  "partNumber": "Radius NX 12x8 Dante",
+  "name": "Radius NX 12x8 processor with Dante",
+  "family": "Radius NX",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Symetrix Radius NX product page",
+  "productUrl": "https://www.symetrix.co/radius-nx-ip-dsp",
+  "notes": "12 in, 8 out processor, Dante 64 x 64.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 12,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "RS-232",
+    "connector": "Euroblock",
+    "count": 1,
+    "prefix": "RS-232"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "ARC"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-B",
+    "count": 1,
+    "prefix": "USB Audio"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 1,
+    "prefix": "Expansion Slot"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 60,
+  "depthMm": 241,
+  "dante": {
+   "tx": 64,
+   "rx": 64
+  }
+ },
+ {
+  "id": "symetrix-radius-nx-4x4",
+  "manufacturer": "Symetrix",
+  "partNumber": "Radius NX 4x4",
+  "name": "Radius NX 4x4 processor",
+  "family": "Radius NX",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Symetrix Radius NX product page",
+  "productUrl": "https://www.symetrix.co/radius-nx-ip-dsp",
+  "notes": "4 in, 4 out processor; Dante is an option.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "RS-232",
+    "connector": "Euroblock",
+    "count": 1,
+    "prefix": "RS-232"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "ARC"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-B",
+    "count": 1,
+    "prefix": "USB Audio"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 1,
+    "prefix": "Expansion Slot"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 60,
+  "depthMm": 241
+ },
+ {
+  "id": "symetrix-radius-nx-4x4-dante",
+  "manufacturer": "Symetrix",
+  "partNumber": "Radius NX 4x4 Dante",
+  "name": "Radius NX 4x4 processor with Dante",
+  "family": "Radius NX",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Symetrix Radius NX product page",
+  "productUrl": "https://www.symetrix.co/radius-nx-ip-dsp",
+  "notes": "4 in, 4 out processor, Dante 64 x 64.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "RS-232",
+    "connector": "Euroblock",
+    "count": 1,
+    "prefix": "RS-232"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "ARC"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-B",
+    "count": 1,
+    "prefix": "USB Audio"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 1,
+    "prefix": "Expansion Slot"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 60,
+  "depthMm": 241,
+  "dante": {
+   "tx": 64,
+   "rx": 64
+  }
+ },
+ {
+  "id": "symetrix-prism-0x0",
+  "manufacturer": "Symetrix",
+  "partNumber": "Prism 0x0",
+  "name": "Prism 0x0 processor with Dante",
+  "family": "Prism",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 6,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Symetrix Prism series specification sheet",
+  "productUrl": "https://www.symetrix.co/prism-ip-dsp",
+  "notes": "Dante-only processor, Dante 64 x 64. Half rack width, powered over PoE+.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Dante"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control / PoE+"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "ARC"
+   }
+  ],
+  "powerW": 25,
+  "depthMm": 238,
+  "dante": {
+   "tx": 64,
+   "rx": 64
+  }
+ },
+ {
+  "id": "symetrix-prism-4x4",
+  "manufacturer": "Symetrix",
+  "partNumber": "Prism 4x4",
+  "name": "Prism 4x4 processor with Dante",
+  "family": "Prism",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 6,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Symetrix Prism series specification sheet",
+  "productUrl": "https://www.symetrix.co/prism-ip-dsp",
+  "notes": "4 in, 4 out processor, Dante 64 x 64 (sold with and without Dante). Half rack width, powered over PoE+.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Control In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Logic Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Dante"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control / PoE+"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "ARC"
+   }
+  ],
+  "powerW": 25,
+  "depthMm": 238,
+  "dante": {
+   "tx": 64,
+   "rx": 64
+  }
+ },
+ {
+  "id": "symetrix-prism-8x8",
+  "manufacturer": "Symetrix",
+  "partNumber": "Prism 8x8",
+  "name": "Prism 8x8 processor with Dante",
+  "family": "Prism",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Symetrix Prism series specification sheet",
+  "productUrl": "https://www.symetrix.co/prism-ip-dsp",
+  "notes": "8 in, 8 out processor, Dante 64 x 64 (sold with and without Dante). Runs from an external 24 V supply.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Control In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Logic Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Dante"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "ARC"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "DC jack",
+    "count": 1,
+    "prefix": "24 V DC In"
+   }
+  ],
+  "powerW": 34,
+  "depthMm": 251,
+  "dante": {
+   "tx": 64,
+   "rx": 64
+  }
+ },
+ {
+  "id": "symetrix-prism-12x12",
+  "manufacturer": "Symetrix",
+  "partNumber": "Prism 12x12",
+  "name": "Prism 12x12 processor with Dante",
+  "family": "Prism",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Symetrix Prism series specification sheet",
+  "productUrl": "https://www.symetrix.co/prism-ip-dsp",
+  "notes": "12 in, 12 out processor, Dante 64 x 64 (sold with and without Dante). Runs from an external 24 V supply.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 12,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 12,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Control In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Logic Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Dante"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "ARC"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "DC jack",
+    "count": 1,
+    "prefix": "24 V DC In"
+   }
+  ],
+  "powerW": 45,
+  "depthMm": 251,
+  "dante": {
+   "tx": 64,
+   "rx": 64
+  }
+ },
+ {
+  "id": "symetrix-prism-16x16",
+  "manufacturer": "Symetrix",
+  "partNumber": "Prism 16x16",
+  "name": "Prism 16x16 processor with Dante",
+  "family": "Prism",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Symetrix Prism series specification sheet",
+  "productUrl": "https://www.symetrix.co/prism-ip-dsp",
+  "notes": "16 in, 16 out processor, Dante 64 x 64 (sold with and without Dante). Runs from an external 24 V supply.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 16,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 16,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Control In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Logic Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Dante"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "ARC"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "DC jack",
+    "count": 1,
+    "prefix": "24 V DC In"
+   }
+  ],
+  "powerW": 56,
+  "depthMm": 251,
+  "dante": {
+   "tx": 64,
+   "rx": 64
+  }
+ },
+ {
+  "id": "symetrix-edge",
+  "manufacturer": "Symetrix",
+  "partNumber": "Edge",
+  "name": "Edge open architecture processor with Dante",
+  "family": "Edge",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Symetrix product page",
+  "productUrl": "https://www.symetrix.co/",
+  "notes": "Four slots of four channels (mic, line, AES, phone or USB cards) with Dante 64 x 64. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 4,
+    "prefix": "I/O Card Slot (4 ch)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "RS-232",
+    "connector": "Euroblock",
+    "count": 1,
+    "prefix": "RS-232"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "ARC"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 1,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "dante": {
+   "tx": 64,
+   "rx": 64
+  }
+ },
+ {
+  "id": "symetrix-xin-12",
+  "manufacturer": "Symetrix",
+  "partNumber": "xIn 12",
+  "name": "xIn 12 Dante expander",
+  "family": "xIO",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Symetrix product page",
+  "productUrl": "https://www.symetrix.co/",
+  "notes": "Dante I/O expander. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 12,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "dante": {
+   "tx": 12,
+   "rx": 0
+  }
+ },
+ {
+  "id": "symetrix-xout-12",
+  "manufacturer": "Symetrix",
+  "partNumber": "xOut 12",
+  "name": "xOut 12 Dante expander",
+  "family": "xIO",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Symetrix product page",
+  "productUrl": "https://www.symetrix.co/",
+  "notes": "Dante I/O expander. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 12,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "dante": {
+   "tx": 0,
+   "rx": 12
+  }
+ },
+ {
+  "id": "symetrix-xio-4x4",
+  "manufacturer": "Symetrix",
+  "partNumber": "xIO 4x4",
+  "name": "xIO 4x4 Dante expander",
+  "family": "xIO",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 6,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Symetrix product page",
+  "productUrl": "https://www.symetrix.co/",
+  "notes": "Dante I/O expander. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "Euroblock",
+    "count": 1,
+    "prefix": "DC In"
+   }
+  ],
+  "dante": {
+   "tx": 4,
+   "rx": 4
+  }
+ },
+ {
+  "id": "symetrix-jupiter-8",
+  "manufacturer": "Symetrix",
+  "partNumber": "Jupiter 8",
+  "name": "Jupiter 8 processor, 8 in / 8 out",
+  "family": "Jupiter",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Symetrix product page",
+  "productUrl": "https://www.symetrix.co/",
+  "notes": "Installed sound processor. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Network"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "ARC"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ }
+]

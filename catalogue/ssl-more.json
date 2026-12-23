@@ -1,0 +1,907 @@
+[
+ {
+  "id": "ssl-a16-d16",
+  "manufacturer": "Solid State Logic",
+  "partNumber": "A16.D16",
+  "name": "A16.D16 Dante analogue and AES I/O",
+  "family": "Network I/O",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": true,
+  "verified": true,
+  "source": "SSL A16.D16, A32, D64 and GPIO 32 user guide",
+  "productUrl": "https://solidstatelogic.com/products/dante-live-sound",
+  "notes": "16 analogue and 16 AES channels each way (four of the inputs take mics). Redundant power and Dante at 48 or 96 kHz. Check: Dante socket type. Check: D-sub count and how the mic inputs are wired.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 4,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "DB25",
+    "count": 2,
+    "prefix": "Line In (8 ch each)"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "DB25",
+    "count": 2,
+    "prefix": "Line Out (8 ch each)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "AES/EBU",
+    "connector": "DB25",
+    "count": 1,
+    "prefix": "AES3 In/Out 1-16"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "DB25",
+    "count": 1,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "etherCON",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 2,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 100,
+  "weightKg": 9.5,
+  "depthMm": 460,
+  "dante": {
+   "tx": 32,
+   "rx": 32
+  }
+ },
+ {
+  "id": "ssl-a32",
+  "manufacturer": "Solid State Logic",
+  "partNumber": "A32",
+  "name": "A32 Dante analogue I/O",
+  "family": "Network I/O",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": true,
+  "verified": true,
+  "source": "SSL A16.D16, A32, D64 and GPIO 32 user guide",
+  "productUrl": "https://solidstatelogic.com/products/dante-live-sound",
+  "notes": "32 analogue line channels each way. Redundant power and Dante at 48 or 96 kHz. Check: Dante socket type.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "DB25",
+    "count": 4,
+    "prefix": "Line In (8 ch each)"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "DB25",
+    "count": 4,
+    "prefix": "Line Out (8 ch each)"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "etherCON",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 2,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 100,
+  "weightKg": 9.5,
+  "depthMm": 460,
+  "dante": {
+   "tx": 32,
+   "rx": 32
+  }
+ },
+ {
+  "id": "ssl-d64",
+  "manufacturer": "Solid State Logic",
+  "partNumber": "D64",
+  "name": "D64 Dante AES I/O",
+  "family": "Network I/O",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": true,
+  "verified": true,
+  "source": "SSL A16.D16, A32, D64 and GPIO 32 user guide",
+  "productUrl": "https://solidstatelogic.com/products/dante-live-sound",
+  "notes": "64 AES channels each way (32 AES3 pairs). Redundant power and Dante at 48 or 96 kHz. Check: Dante socket type.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "AES/EBU",
+    "connector": "DB25",
+    "count": 8,
+    "prefix": "AES3 In/Out (8 ch each)"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "etherCON",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 2,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 100,
+  "weightKg": 9.5,
+  "depthMm": 460,
+  "dante": {
+   "tx": 64,
+   "rx": 64
+  }
+ },
+ {
+  "id": "ssl-gpio-32",
+  "manufacturer": "Solid State Logic",
+  "partNumber": "GPIO 32",
+  "name": "GPIO 32 network GPIO",
+  "family": "Network I/O",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": true,
+  "verified": true,
+  "source": "SSL A16.D16, A32, D64 and GPIO 32 user guide",
+  "productUrl": "https://solidstatelogic.com/products/dante-live-sound",
+  "notes": "32 inputs and 32 relay outputs, controlled over the audio network. Redundant power and Dante at 48 or 96 kHz. Check: Dante socket type.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "DB25",
+    "count": 8,
+    "prefix": "GPIO (4 in / 4 out each)"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "etherCON",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 2,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 100,
+  "weightKg": 9.5,
+  "depthMm": 460
+ },
+ {
+  "id": "ssl-d-32-32",
+  "manufacturer": "Solid State Logic",
+  "partNumber": "D 32.32",
+  "name": "D 32.32 MADI AES stage box",
+  "family": "Live MADI I/O",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Solid State Logic product page",
+  "productUrl": "https://solidstatelogic.com/products/madi",
+  "notes": "32 AES channels each way for SSL Live consoles, with the Blacklight II fibre concentrator built in. Check: split of the XLRs, MIDI and GPIO connectors.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "AES/EBU",
+    "connector": "XLR3F",
+    "count": 16,
+    "prefix": "AES In"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "AES/EBU",
+    "connector": "XLR3M",
+    "count": 16,
+    "prefix": "AES Out"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Fibre",
+    "connector": "opticalCON DUO",
+    "count": 2,
+    "prefix": "Blacklight II"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "MADI audio",
+    "connector": "BNC",
+    "count": 8,
+    "prefix": "MADI In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "MADI audio",
+    "connector": "BNC",
+    "count": 8,
+    "prefix": "MADI Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Other",
+    "connector": "MIDI DIN",
+    "count": 1,
+    "prefix": "MIDI In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Other",
+    "connector": "MIDI DIN",
+    "count": 1,
+    "prefix": "MIDI Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "DB25",
+    "count": 1,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 2,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "ssl-ml-32-32",
+  "manufacturer": "Solid State Logic",
+  "partNumber": "ML 32.32",
+  "name": "ML 32.32 MADI stage box, 32 in / 32 out",
+  "family": "Live MADI I/O",
+  "category": "audio",
+  "ru": 5,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Solid State Logic product page",
+  "productUrl": "https://solidstatelogic.com/products/madi",
+  "notes": "Stage box for SSL Live consoles on MADI, redundant links and power. Check: GPIO connector and second-console MADI.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 32,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 32,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "MADI audio",
+    "connector": "BNC",
+    "count": 2,
+    "prefix": "MADI In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "MADI audio",
+    "connector": "BNC",
+    "count": 2,
+    "prefix": "MADI Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "DB25",
+    "count": 1,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 2,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "ssl-ml-32-32-split",
+  "manufacturer": "Solid State Logic",
+  "partNumber": "ML 32.32 Split",
+  "name": "ML 32.32 Split MADI stage box, 32 in / 32 out",
+  "family": "Live MADI I/O",
+  "category": "audio",
+  "ru": 5,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Solid State Logic product page",
+  "productUrl": "https://solidstatelogic.com/products/madi",
+  "notes": "Stage box for SSL Live consoles on MADI, redundant links and power. This version adds 32 split mic outputs on the rear. Check: GPIO connector and second-console MADI.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 32,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 32,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 32,
+    "prefix": "Mic Split Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "MADI audio",
+    "connector": "BNC",
+    "count": 2,
+    "prefix": "MADI In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "MADI audio",
+    "connector": "BNC",
+    "count": 2,
+    "prefix": "MADI Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "DB25",
+    "count": 1,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 2,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "ssl-ml-12-12",
+  "manufacturer": "Solid State Logic",
+  "partNumber": "ML 12.12",
+  "name": "ML 12.12 MADI stage box, 12 in / 12 out",
+  "family": "Live MADI I/O",
+  "category": "audio",
+  "ru": 3,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Solid State Logic product page",
+  "productUrl": "https://solidstatelogic.com/products/madi",
+  "notes": "Stage box for SSL Live consoles on MADI, redundant links and power. Check: rack height.",
+  "portGroups": [
+   {
+    "face": "front",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 12,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "front",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 12,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "MADI audio",
+    "connector": "BNC",
+    "count": 2,
+    "prefix": "MADI In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "MADI audio",
+    "connector": "BNC",
+    "count": 2,
+    "prefix": "MADI Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "DB25",
+    "count": 1,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 2,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "ssl-blacklight-ii",
+  "manufacturer": "Solid State Logic",
+  "partNumber": "Blacklight II Concentrator",
+  "name": "Blacklight II MADI concentrator",
+  "family": "Live MADI I/O",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Solid State Logic product page",
+  "productUrl": "https://solidstatelogic.com/products/madi",
+  "notes": "Carries up to 256 channels of MADI each way on one fibre cable. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "MADI audio",
+    "connector": "BNC",
+    "count": 8,
+    "prefix": "MADI In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "MADI audio",
+    "connector": "BNC",
+    "count": 8,
+    "prefix": "MADI Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Fibre",
+    "connector": "opticalCON DUO",
+    "count": 2,
+    "prefix": "Blacklight Fibre"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 2,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "ssl-madi-dante-bridge",
+  "manufacturer": "Solid State Logic",
+  "partNumber": "Network I/O MADI Bridge",
+  "name": "Network I/O MADI bridge (Dante)",
+  "family": "Network I/O",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Solid State Logic product page",
+  "productUrl": "https://solidstatelogic.com/products/dante-live-sound",
+  "notes": "Converts 64 channels between MADI and Dante, with redundancy. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "MADI audio",
+    "connector": "BNC",
+    "count": 2,
+    "prefix": "MADI In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "MADI audio",
+    "connector": "BNC",
+    "count": 2,
+    "prefix": "MADI Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "etherCON",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "SFP",
+    "connector": "SFP",
+    "count": 2,
+    "prefix": "Dante SFP Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 2,
+    "prefix": "AC In"
+   }
+  ],
+  "dante": {
+   "tx": 64,
+   "rx": 64
+  }
+ },
+ {
+  "id": "ssl-alpha-link-madi-ax",
+  "manufacturer": "Solid State Logic",
+  "partNumber": "Alpha-Link MADI AX",
+  "name": "Alpha-Link MADI AX 24-channel converter",
+  "family": "Alpha-Link",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Solid State Logic product page",
+  "productUrl": "https://solidstatelogic.com/",
+  "notes": "24 analogue channels each way to MADI and ADAT. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "DB25",
+    "count": 3,
+    "prefix": "Line In 1-8 / 9-16 / 17-24"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "DB25",
+    "count": 3,
+    "prefix": "Line Out 1-8 / 9-16 / 17-24"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "AES/EBU",
+    "connector": "TOSLINK",
+    "count": 3,
+    "prefix": "ADAT In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "AES/EBU",
+    "connector": "TOSLINK",
+    "count": 3,
+    "prefix": "ADAT Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "MADI audio",
+    "connector": "SC",
+    "count": 1,
+    "prefix": "MADI Optical In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "MADI audio",
+    "connector": "SC",
+    "count": 1,
+    "prefix": "MADI Optical Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Word clock",
+    "connector": "BNC",
+    "count": 1,
+    "prefix": "Word Clock Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "ssl-the-bus-plus",
+  "manufacturer": "Solid State Logic",
+  "partNumber": "THE BUS+",
+  "name": "THE BUS+ stereo bus compressor",
+  "family": "Outboard",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Solid State Logic product page",
+  "productUrl": "https://solidstatelogic.com/",
+  "notes": "Stereo bus compressor. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 2,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 2,
+    "prefix": "Analogue Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 2,
+    "prefix": "Sidechain In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "ssl-fusion",
+  "manufacturer": "Solid State Logic",
+  "partNumber": "Fusion",
+  "name": "Fusion stereo analogue processor",
+  "family": "Outboard",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Solid State Logic product page",
+  "productUrl": "https://solidstatelogic.com/",
+  "notes": "Stereo analogue colour processor. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 2,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 2,
+    "prefix": "Analogue Out"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 2,
+    "prefix": "Insert Send"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 2,
+    "prefix": "Insert Return"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ }
+]

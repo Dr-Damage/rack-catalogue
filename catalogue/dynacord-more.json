@@ -1,0 +1,677 @@
+[
+ {
+  "id": "dyna-tgx10",
+  "manufacturer": "Dynacord",
+  "partNumber": "TGX10",
+  "name": "TGX10 4-channel touring amplifier",
+  "family": "TGX",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": true,
+  "verified": false,
+  "source": "Dynacord TGX20 product page",
+  "productUrl": "https://products.dynacord.com/ap/en/tgx20/",
+  "notes": "Four-channel touring amplifier with processing, Dante and OMNEO. Two of the XLR inputs can be AES3. Check: ports, size and weight taken from the TGX20.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 4,
+    "prefix": "Analogue / AES In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 4,
+    "prefix": "Analogue / AES Link"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "etherCON",
+    "count": 2,
+    "prefix": "Dante / OMNEO (Pri/Sec)"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 1,
+    "prefix": "Service"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "powerCON 32 A",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 18.3,
+  "depthMm": 514,
+  "dante": {
+   "tx": 8,
+   "rx": 8
+  }
+ },
+ {
+  "id": "dyna-tgx20",
+  "manufacturer": "Dynacord",
+  "partNumber": "TGX20",
+  "name": "TGX20 4-channel touring amplifier",
+  "family": "TGX",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": true,
+  "verified": true,
+  "source": "Dynacord TGX20 product page",
+  "productUrl": "https://products.dynacord.com/ap/en/tgx20/",
+  "notes": "Four-channel touring amplifier with processing, Dante and OMNEO. Two of the XLR inputs can be AES3. Check: Dante channel count.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 4,
+    "prefix": "Analogue / AES In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 4,
+    "prefix": "Analogue / AES Link"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "etherCON",
+    "count": 2,
+    "prefix": "Dante / OMNEO (Pri/Sec)"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 1,
+    "prefix": "Service"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "powerCON 32 A",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 18.3,
+  "depthMm": 514,
+  "dante": {
+   "tx": 8,
+   "rx": 8
+  }
+ },
+ {
+  "id": "dyna-ipx5-4",
+  "manufacturer": "Dynacord",
+  "partNumber": "IPX5:4",
+  "name": "IPX5:4 4-channel installation amplifier",
+  "family": "IPX",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Dynacord product page",
+  "productUrl": "https://products.dynacord.com/",
+  "notes": "4-channel installation amplifier with processing and Dante (OMNEO). Check: network sockets, GPIO and mains inlet.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 4,
+    "prefix": "Dante / OMNEO"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 1,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "dante": {
+   "tx": 8,
+   "rx": 8
+  }
+ },
+ {
+  "id": "dyna-ipx10-4",
+  "manufacturer": "Dynacord",
+  "partNumber": "IPX10:4",
+  "name": "IPX10:4 4-channel installation amplifier",
+  "family": "IPX",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Dynacord product page",
+  "productUrl": "https://products.dynacord.com/",
+  "notes": "4-channel installation amplifier with processing and Dante (OMNEO). Check: network sockets, GPIO and mains inlet.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 4,
+    "prefix": "Dante / OMNEO"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 1,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "dante": {
+   "tx": 8,
+   "rx": 8
+  }
+ },
+ {
+  "id": "dyna-ipx10-8",
+  "manufacturer": "Dynacord",
+  "partNumber": "IPX10:8",
+  "name": "IPX10:8 8-channel installation amplifier",
+  "family": "IPX",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Dynacord product page",
+  "productUrl": "https://products.dynacord.com/",
+  "notes": "8-channel installation amplifier with processing and Dante (OMNEO). Check: network sockets, GPIO and mains inlet.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 4,
+    "prefix": "Dante / OMNEO"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 1,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "dante": {
+   "tx": 8,
+   "rx": 8
+  }
+ },
+ {
+  "id": "dyna-ipx20-4",
+  "manufacturer": "Dynacord",
+  "partNumber": "IPX20:4",
+  "name": "IPX20:4 4-channel installation amplifier",
+  "family": "IPX",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Dynacord product page",
+  "productUrl": "https://products.dynacord.com/",
+  "notes": "4-channel installation amplifier with processing and Dante (OMNEO). Check: network sockets, GPIO and mains inlet.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 4,
+    "prefix": "Dante / OMNEO"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 1,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "powerCON 32 A",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "dante": {
+   "tx": 8,
+   "rx": 8
+  }
+ },
+ {
+  "id": "dyna-l1300fd",
+  "manufacturer": "Dynacord",
+  "partNumber": "L1300FD",
+  "name": "L1300FD 2-channel amplifier with processing",
+  "family": "L series",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Dynacord product page",
+  "productUrl": "https://products.dynacord.com/",
+  "notes": "Two-channel PA amplifier with processing. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 2,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 2,
+    "prefix": "Analogue Link"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-B",
+    "count": 1,
+    "prefix": "USB"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "dyna-l1800fd",
+  "manufacturer": "Dynacord",
+  "partNumber": "L1800FD",
+  "name": "L1800FD 2-channel amplifier with processing",
+  "family": "L series",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Dynacord product page",
+  "productUrl": "https://products.dynacord.com/",
+  "notes": "Two-channel PA amplifier with processing. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 2,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 2,
+    "prefix": "Analogue Link"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-B",
+    "count": 1,
+    "prefix": "USB"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "dyna-l2800fd",
+  "manufacturer": "Dynacord",
+  "partNumber": "L2800FD",
+  "name": "L2800FD 2-channel amplifier with processing",
+  "family": "L series",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Dynacord product page",
+  "productUrl": "https://products.dynacord.com/",
+  "notes": "Two-channel PA amplifier with processing. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 2,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 2,
+    "prefix": "Analogue Link"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-B",
+    "count": 1,
+    "prefix": "USB"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "dyna-l3600fd",
+  "manufacturer": "Dynacord",
+  "partNumber": "L3600FD",
+  "name": "L3600FD 2-channel amplifier with processing",
+  "family": "L series",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Dynacord product page",
+  "productUrl": "https://products.dynacord.com/",
+  "notes": "Two-channel PA amplifier with processing. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 2,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 2,
+    "prefix": "Analogue Link"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-B",
+    "count": 1,
+    "prefix": "USB"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "dyna-mxe5",
+  "manufacturer": "Dynacord",
+  "partNumber": "MXE5",
+  "name": "MXE5 matrix mix engine",
+  "family": "MXE",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Dynacord product page",
+  "productUrl": "https://products.dynacord.com/",
+  "notes": "Installed sound processor, 12 in and 8 out, with Dante 24 x 24. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 12,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 4,
+    "prefix": "Dante / OMNEO"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 16,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "dante": {
+   "tx": 24,
+   "rx": 24
+  }
+ }
+]

@@ -1,0 +1,975 @@
+[
+ {
+  "id": "linea-44m20",
+  "manufacturer": "Linea Research",
+  "partNumber": "44M20",
+  "name": "44M20 4-channel amplifier with processing",
+  "family": "M series",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Linea Research 44M20 data sheet",
+  "productUrl": "https://www.linea-research.co.uk/",
+  "notes": "4 in, 4-channel touring amplifier with processing; Dante is an option. Check: GPIO and mains inlet.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "AES/EBU",
+    "connector": "XLR3F",
+    "count": 2,
+    "prefix": "AES In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "powerCON 32 A",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 12.5,
+  "depthMm": 357
+ },
+ {
+  "id": "linea-44m10",
+  "manufacturer": "Linea Research",
+  "partNumber": "44M10",
+  "name": "44M10 4-channel amplifier with processing",
+  "family": "M series",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Linea Research product page",
+  "productUrl": "https://www.linea-research.co.uk/",
+  "notes": "4 in, 4-channel touring amplifier with processing; Dante is an option. Check: ports and depth taken from the 44M20.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "AES/EBU",
+    "connector": "XLR3F",
+    "count": 2,
+    "prefix": "AES In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "powerCON 32 A",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "depthMm": 357
+ },
+ {
+  "id": "linea-44m06",
+  "manufacturer": "Linea Research",
+  "partNumber": "44M06",
+  "name": "44M06 4-channel amplifier with processing",
+  "family": "M series",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Linea Research product page",
+  "productUrl": "https://www.linea-research.co.uk/",
+  "notes": "4 in, 4-channel touring amplifier with processing; Dante is an option. Check: ports and depth taken from the 44M20.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "AES/EBU",
+    "connector": "XLR3F",
+    "count": 2,
+    "prefix": "AES In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "powerCON 32 A",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "depthMm": 357
+ },
+ {
+  "id": "linea-48m20",
+  "manufacturer": "Linea Research",
+  "partNumber": "48M20",
+  "name": "48M20 8-channel amplifier with processing",
+  "family": "M series",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Linea Research product page",
+  "productUrl": "https://www.linea-research.co.uk/",
+  "notes": "4 in, 8-channel touring amplifier with processing; Dante is an option. Check: ports and depth taken from the 44M20.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 4,
+    "prefix": "Speaker Out (2 ch each)"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "AES/EBU",
+    "connector": "XLR3F",
+    "count": 2,
+    "prefix": "AES In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "powerCON 32 A",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "depthMm": 357
+ },
+ {
+  "id": "linea-48m10",
+  "manufacturer": "Linea Research",
+  "partNumber": "48M10",
+  "name": "48M10 8-channel amplifier with processing",
+  "family": "M series",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Linea Research product page",
+  "productUrl": "https://www.linea-research.co.uk/",
+  "notes": "4 in, 8-channel touring amplifier with processing; Dante is an option. Check: ports and depth taken from the 44M20.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 4,
+    "prefix": "Speaker Out (2 ch each)"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "AES/EBU",
+    "connector": "XLR3F",
+    "count": 2,
+    "prefix": "AES In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "powerCON 32 A",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "depthMm": 357
+ },
+ {
+  "id": "linea-48m06",
+  "manufacturer": "Linea Research",
+  "partNumber": "48M06",
+  "name": "48M06 8-channel amplifier with processing",
+  "family": "M series",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Linea Research product page",
+  "productUrl": "https://www.linea-research.co.uk/",
+  "notes": "4 in, 8-channel touring amplifier with processing; Dante is an option. Check: ports and depth taken from the 44M20.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 4,
+    "prefix": "Speaker Out (2 ch each)"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "AES/EBU",
+    "connector": "XLR3F",
+    "count": 2,
+    "prefix": "AES In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "powerCON 32 A",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "depthMm": 357
+ },
+ {
+  "id": "linea-44c20",
+  "manufacturer": "Linea Research",
+  "partNumber": "44C20",
+  "name": "44C20 4-channel amplifier with processing",
+  "family": "C series",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Linea Research product page",
+  "productUrl": "https://www.linea-research.co.uk/",
+  "notes": "4 in, 4-channel installation amplifier with processing; Dante is an option. Check: ports and depth taken from the 44M20.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "AES/EBU",
+    "connector": "Euroblock",
+    "count": 2,
+    "prefix": "AES In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "powerCON 32 A",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "depthMm": 357
+ },
+ {
+  "id": "linea-44c10",
+  "manufacturer": "Linea Research",
+  "partNumber": "44C10",
+  "name": "44C10 4-channel amplifier with processing",
+  "family": "C series",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Linea Research product page",
+  "productUrl": "https://www.linea-research.co.uk/",
+  "notes": "4 in, 4-channel installation amplifier with processing; Dante is an option. Check: ports and depth taken from the 44M20.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "AES/EBU",
+    "connector": "Euroblock",
+    "count": 2,
+    "prefix": "AES In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "powerCON 32 A",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "depthMm": 357
+ },
+ {
+  "id": "linea-44c06",
+  "manufacturer": "Linea Research",
+  "partNumber": "44C06",
+  "name": "44C06 4-channel amplifier with processing",
+  "family": "C series",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Linea Research product page",
+  "productUrl": "https://www.linea-research.co.uk/",
+  "notes": "4 in, 4-channel installation amplifier with processing; Dante is an option. Check: ports and depth taken from the 44M20.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "AES/EBU",
+    "connector": "Euroblock",
+    "count": 2,
+    "prefix": "AES In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "powerCON 32 A",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "depthMm": 357
+ },
+ {
+  "id": "linea-88c20",
+  "manufacturer": "Linea Research",
+  "partNumber": "88C20",
+  "name": "88C20 8-channel amplifier with processing",
+  "family": "C series",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Linea Research product page",
+  "productUrl": "https://www.linea-research.co.uk/",
+  "notes": "8 in, 8-channel installation amplifier with processing; Dante is an option. Check: ports and depth taken from the 44M20.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "AES/EBU",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "AES In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "powerCON 32 A",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "depthMm": 357
+ },
+ {
+  "id": "linea-88c10",
+  "manufacturer": "Linea Research",
+  "partNumber": "88C10",
+  "name": "88C10 8-channel amplifier with processing",
+  "family": "C series",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Linea Research product page",
+  "productUrl": "https://www.linea-research.co.uk/",
+  "notes": "8 in, 8-channel installation amplifier with processing; Dante is an option. Check: ports and depth taken from the 44M20.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "AES/EBU",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "AES In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "powerCON 32 A",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "depthMm": 357
+ },
+ {
+  "id": "linea-88c06",
+  "manufacturer": "Linea Research",
+  "partNumber": "88C06",
+  "name": "88C06 8-channel amplifier with processing",
+  "family": "C series",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Linea Research product page",
+  "productUrl": "https://www.linea-research.co.uk/",
+  "notes": "8 in, 8-channel installation amplifier with processing; Dante is an option. Check: ports and depth taken from the 44M20.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "AES/EBU",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "AES In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "powerCON 32 A",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "depthMm": 357
+ },
+ {
+  "id": "linea-88c03",
+  "manufacturer": "Linea Research",
+  "partNumber": "88C03",
+  "name": "88C03 8-channel amplifier with processing",
+  "family": "C series",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Linea Research product page",
+  "productUrl": "https://www.linea-research.co.uk/",
+  "notes": "8 in, 8-channel installation amplifier with processing; Dante is an option. Check: ports and depth taken from the 44M20.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "AES/EBU",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "AES In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "powerCON 32 A",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "depthMm": 357
+ },
+ {
+  "id": "linea-asc48",
+  "manufacturer": "Linea Research",
+  "partNumber": "ASC48",
+  "name": "ASC48 system controller",
+  "family": "ASC",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Linea Research product page",
+  "productUrl": "https://www.linea-research.co.uk/",
+  "notes": "4 in, 8 out loudspeaker controller. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 4,
+    "prefix": "Analogue / AES In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 8,
+    "prefix": "Analogue Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-B",
+    "count": 1,
+    "prefix": "USB"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "linea-asc24",
+  "manufacturer": "Linea Research",
+  "partNumber": "ASC24",
+  "name": "ASC24 system controller",
+  "family": "ASC",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Linea Research product page",
+  "productUrl": "https://www.linea-research.co.uk/",
+  "notes": "2 in, 4 out loudspeaker controller. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 2,
+    "prefix": "Analogue / AES In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 4,
+    "prefix": "Analogue Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-B",
+    "count": 1,
+    "prefix": "USB"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ }
+]

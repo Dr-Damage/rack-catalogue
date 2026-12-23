@@ -1,0 +1,1159 @@
+[
+ {
+  "id": "bss-blu-100",
+  "manufacturer": "BSS Audio",
+  "partNumber": "BLU-100",
+  "name": "BLU-100 Soundweb London processor, 12 in / 8 out",
+  "family": "Soundweb London",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "BSS BLU-100 data sheet",
+  "productUrl": "https://bssaudio.com/",
+  "notes": "12 in, 8 out processor with BLU link.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 12,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "BLU link"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 12,
+    "prefix": "Control In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 6,
+    "prefix": "Logic Out"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 1,
+    "prefix": "Watchdog"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 55,
+  "weightKg": 2.9,
+  "depthMm": 229
+ },
+ {
+  "id": "bss-blu-50",
+  "manufacturer": "BSS Audio",
+  "partNumber": "BLU-50",
+  "name": "BLU-50 Soundweb London processor",
+  "family": "Soundweb London",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 6,
+  "fullDepth": false,
+  "verified": false,
+  "source": "BSS Audio product page",
+  "productUrl": "https://bssaudio.com/",
+  "notes": "4 in, 4 out processor, half rack width, PoE powered. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "BLU link"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 4,
+    "prefix": "GPIO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "Euroblock",
+    "count": 1,
+    "prefix": "24 V DC In"
+   }
+  ]
+ },
+ {
+  "id": "bss-blu-101",
+  "manufacturer": "BSS Audio",
+  "partNumber": "BLU-101",
+  "name": "BLU-101 Soundweb London processor",
+  "family": "Soundweb London",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "BSS Audio product page",
+  "productUrl": "https://bssaudio.com/",
+  "notes": "12 in, 8 out conference processor with echo cancelling. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 12,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "BLU link"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 12,
+    "prefix": "Control In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 6,
+    "prefix": "Logic Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 2.9,
+  "depthMm": 229
+ },
+ {
+  "id": "bss-blu-102",
+  "manufacturer": "BSS Audio",
+  "partNumber": "BLU-102",
+  "name": "BLU-102 Soundweb London processor",
+  "family": "Soundweb London",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "BSS Audio product page",
+  "productUrl": "https://bssaudio.com/",
+  "notes": "10 in, 8 out conference processor with a phone line. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 10,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ11",
+    "count": 1,
+    "prefix": "Phone Line"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "BLU link"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 12,
+    "prefix": "Control In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 6,
+    "prefix": "Logic Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 2.9,
+  "depthMm": 229
+ },
+ {
+  "id": "bss-blu-103",
+  "manufacturer": "BSS Audio",
+  "partNumber": "BLU-103",
+  "name": "BLU-103 Soundweb London processor",
+  "family": "Soundweb London",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "BSS Audio product page",
+  "productUrl": "https://bssaudio.com/",
+  "notes": "8 in, 8 out conference processor with VoIP. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "VoIP"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "BLU link"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 12,
+    "prefix": "Control In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 6,
+    "prefix": "Logic Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 2.9,
+  "depthMm": 229
+ },
+ {
+  "id": "bss-blu-160",
+  "manufacturer": "BSS Audio",
+  "partNumber": "BLU-160",
+  "name": "BLU-160 Soundweb London processor",
+  "family": "Soundweb London",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "BSS Audio product page",
+  "productUrl": "https://bssaudio.com/",
+  "notes": "Four slots of four channels (mic, line or AES cards), with BLU link. Check: serial port and size.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 4,
+    "prefix": "I/O Card Slot (4 ch)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "BLU link"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 12,
+    "prefix": "Control In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 6,
+    "prefix": "Logic Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "RS-232",
+    "connector": "DB9",
+    "count": 1,
+    "prefix": "RS-232"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "bss-blu-120",
+  "manufacturer": "BSS Audio",
+  "partNumber": "BLU-120",
+  "name": "BLU-120 Soundweb London I/O expander",
+  "family": "Soundweb London",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "BSS Audio product page",
+  "productUrl": "https://bssaudio.com/",
+  "notes": "Four slots of four channels (mic, line or AES cards), with BLU link. Check: serial port and size.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 4,
+    "prefix": "I/O Card Slot (4 ch)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "BLU link"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 12,
+    "prefix": "Control In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 6,
+    "prefix": "Logic Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "RS-232",
+    "connector": "DB9",
+    "count": 1,
+    "prefix": "RS-232"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "bss-blu-320",
+  "manufacturer": "BSS Audio",
+  "partNumber": "BLU-320",
+  "name": "BLU-320 Soundweb London I/O expander with CobraNet",
+  "family": "Soundweb London",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "BSS Audio product page",
+  "productUrl": "https://bssaudio.com/",
+  "notes": "Four slots of four channels (mic, line or AES cards), with BLU link. Check: serial port and size.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 4,
+    "prefix": "I/O Card Slot (4 ch)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "BLU link"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "CobraNet"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 12,
+    "prefix": "Control In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 6,
+    "prefix": "Logic Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "RS-232",
+    "connector": "DB9",
+    "count": 1,
+    "prefix": "RS-232"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "bss-blu-800",
+  "manufacturer": "BSS Audio",
+  "partNumber": "BLU-800",
+  "name": "BLU-800 Soundweb London processor with CobraNet",
+  "family": "Soundweb London",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "BSS Audio product page",
+  "productUrl": "https://bssaudio.com/",
+  "notes": "Four slots of four channels (mic, line or AES cards), with BLU link. Check: serial port and size.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 4,
+    "prefix": "I/O Card Slot (4 ch)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "BLU link"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "CobraNet"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 12,
+    "prefix": "Control In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 6,
+    "prefix": "Logic Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "RS-232",
+    "connector": "DB9",
+    "count": 1,
+    "prefix": "RS-232"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "bss-blu-806da",
+  "manufacturer": "BSS Audio",
+  "partNumber": "BLU-806DA",
+  "name": "BLU-806DA Soundweb London processor with Dante / AES67",
+  "family": "Soundweb London",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "BSS Audio product page",
+  "productUrl": "https://bssaudio.com/",
+  "notes": "Four slots of four channels (mic, line or AES cards), with BLU link. Check: serial port and size.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 4,
+    "prefix": "I/O Card Slot (4 ch)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "BLU link"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 12,
+    "prefix": "Control In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 6,
+    "prefix": "Logic Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "RS-232",
+    "connector": "DB9",
+    "count": 1,
+    "prefix": "RS-232"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "dante": {
+   "tx": 64,
+   "rx": 64
+  }
+ },
+ {
+  "id": "bss-blu-326da",
+  "manufacturer": "BSS Audio",
+  "partNumber": "BLU-326DA",
+  "name": "BLU-326DA Soundweb London I/O expander with Dante / AES67",
+  "family": "Soundweb London",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "BSS Audio product page",
+  "productUrl": "https://bssaudio.com/",
+  "notes": "Four slots of four channels (mic, line or AES cards), with BLU link. Check: serial port and size.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 4,
+    "prefix": "I/O Card Slot (4 ch)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "BLU link"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 12,
+    "prefix": "Control In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 6,
+    "prefix": "Logic Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "RS-232",
+    "connector": "DB9",
+    "count": 1,
+    "prefix": "RS-232"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "dante": {
+   "tx": 64,
+   "rx": 64
+  }
+ },
+ {
+  "id": "bss-blu-805",
+  "manufacturer": "BSS Audio",
+  "partNumber": "BLU-805",
+  "name": "BLU-805 Soundweb London processor with AVB",
+  "family": "Soundweb London",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "BSS Audio product page",
+  "productUrl": "https://bssaudio.com/",
+  "notes": "Four slots of four channels (mic, line or AES cards), with BLU link. Check: serial port and size.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 4,
+    "prefix": "I/O Card Slot (4 ch)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "BLU link"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "AVB"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 12,
+    "prefix": "Control In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 6,
+    "prefix": "Logic Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "RS-232",
+    "connector": "DB9",
+    "count": 1,
+    "prefix": "RS-232"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "bss-blu-325",
+  "manufacturer": "BSS Audio",
+  "partNumber": "BLU-325",
+  "name": "BLU-325 Soundweb London I/O expander with AVB",
+  "family": "Soundweb London",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "BSS Audio product page",
+  "productUrl": "https://bssaudio.com/",
+  "notes": "Four slots of four channels (mic, line or AES cards), with BLU link. Check: serial port and size.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "Card slot",
+    "count": 4,
+    "prefix": "I/O Card Slot (4 ch)"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "BLU link"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "AVB"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 12,
+    "prefix": "Control In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Euroblock",
+    "count": 6,
+    "prefix": "Logic Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "RS-232",
+    "connector": "DB9",
+    "count": 1,
+    "prefix": "RS-232"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "bss-blu-bib",
+  "manufacturer": "BSS Audio",
+  "partNumber": "BLU-BIB",
+  "name": "BLU-BIB BLU link break-in box",
+  "family": "Soundweb London",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "BSS Audio product page",
+  "productUrl": "https://bssaudio.com/",
+  "notes": "Eight analogue channels on BLU link. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Mic/Line In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "BLU link"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "bss-blu-bob2",
+  "manufacturer": "BSS Audio",
+  "partNumber": "BLU-BOB2",
+  "name": "BLU-BOB2 BLU link break-out box",
+  "family": "Soundweb London",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "BSS Audio product page",
+  "productUrl": "https://bssaudio.com/",
+  "notes": "Eight analogue channels on BLU link. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Euroblock",
+    "count": 8,
+    "prefix": "Line Out"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "BLU link"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "bss-blu-dan",
+  "manufacturer": "BSS Audio",
+  "partNumber": "BLU-DAN",
+  "name": "BLU-DAN Dante / BLU link bridge",
+  "family": "Soundweb London",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 6,
+  "fullDepth": false,
+  "verified": false,
+  "source": "BSS Audio product page",
+  "productUrl": "https://bssaudio.com/",
+  "notes": "64 x 64 bridge between Dante and BLU link, half rack width. Check: ports.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "BLU link"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "Euroblock",
+    "count": 1,
+    "prefix": "24 V DC In"
+   }
+  ],
+  "dante": {
+   "tx": 64,
+   "rx": 64
+  }
+ }
+]

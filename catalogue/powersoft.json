@@ -1,0 +1,3834 @@
+[
+ {
+  "id": "psoft-x8",
+  "manufacturer": "Powersoft",
+  "partNumber": "X8",
+  "name": "X8 8-channel touring amplifier",
+  "family": "X series",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": true,
+  "verified": true,
+  "source": "Powersoft X4 / X8 user manual",
+  "productUrl": "https://www.powersoft.com/en/products/touring-amps/x-series/x8",
+  "notes": "Eight-channel touring amplifier with processing and Dante, one or three-phase mains. Each speakON carries two channels. Its Dante receives 16 channels, primary and secondary.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 4,
+    "prefix": "Speaker Out (2 ch each)"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 8,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "AES/EBU",
+    "connector": "XLR3F",
+    "count": 4,
+    "prefix": "AES In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "etherCON",
+    "count": 2,
+    "prefix": "Control (ETH1/2)"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "Phoenix PC 5 (screw terminal)",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 5000,
+  "weightKg": 24,
+  "depthMm": 495,
+  "dante": {
+   "tx": 0,
+   "rx": 16
+  }
+ },
+ {
+  "id": "psoft-x4",
+  "manufacturer": "Powersoft",
+  "partNumber": "X4",
+  "name": "X4 4-channel touring amplifier",
+  "family": "X series",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": true,
+  "verified": true,
+  "source": "Powersoft X4 / X8 user manual",
+  "productUrl": "https://www.powersoft.com/en/products/touring-amps/x-series/x4",
+  "notes": "Four-channel version of the X8. Check: Powersoft calls it one rack unit in one place, but its published height is 88 mm (2U).",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 2,
+    "prefix": "Speaker Out (2 ch each)"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "AES/EBU",
+    "connector": "XLR3F",
+    "count": 2,
+    "prefix": "AES In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "etherCON",
+    "count": 2,
+    "prefix": "Control (ETH1/2)"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "Phoenix PC 5 (screw terminal)",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 15,
+  "depthMm": 495,
+  "dante": {
+   "tx": 0,
+   "rx": 16
+  }
+ },
+ {
+  "id": "psoft-x4l",
+  "manufacturer": "Powersoft",
+  "partNumber": "X4L",
+  "name": "X4L 4-channel high-power touring amplifier",
+  "family": "X series",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": true,
+  "verified": false,
+  "source": "Powersoft product page",
+  "productUrl": "https://www.powersoft.com/en/products/touring-amps/x-series/x4l",
+  "notes": "High-power four-channel amplifier, 4 x 8200 W at 2 ohm. Check: Dante is an option; speaker connectors assumed to match the X4.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 2,
+    "prefix": "Speaker Out (2 ch each)"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "AES/EBU",
+    "connector": "XLR3F",
+    "count": 2,
+    "prefix": "AES In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "etherCON",
+    "count": 2,
+    "prefix": "Control (ETH1/2)"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "Phoenix PC 5 (screw terminal)",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "depthMm": 495,
+  "dante": {
+   "tx": 0,
+   "rx": 16
+  }
+ },
+ {
+  "id": "psoft-t302",
+  "manufacturer": "Powersoft",
+  "partNumber": "T302",
+  "name": "T302 2-channel touring amplifier",
+  "family": "T series",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Powersoft T series data sheet",
+  "productUrl": "https://www.powersoft.com/en/products/touring-amps/t-series",
+  "notes": "Compact 2-channel touring amplifier with processing. Check: control network socket.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 2,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 2,
+    "prefix": "Analogue Link"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   }
+  ],
+  "weightKg": 6.7,
+  "depthMm": 405
+ },
+ {
+  "id": "psoft-t602",
+  "manufacturer": "Powersoft",
+  "partNumber": "T602",
+  "name": "T602 2-channel touring amplifier",
+  "family": "T series",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Powersoft T series data sheet",
+  "productUrl": "https://www.powersoft.com/en/products/touring-amps/t-series",
+  "notes": "Compact 2-channel touring amplifier with processing. Check: control network socket.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 2,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 2,
+    "prefix": "Analogue Link"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   }
+  ],
+  "weightKg": 7.5,
+  "depthMm": 405
+ },
+ {
+  "id": "psoft-t304",
+  "manufacturer": "Powersoft",
+  "partNumber": "T304",
+  "name": "T304 4-channel touring amplifier",
+  "family": "T series",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Powersoft T series data sheet",
+  "productUrl": "https://www.powersoft.com/en/products/touring-amps/t-series",
+  "notes": "Compact 4-channel touring amplifier with processing. Check: control network socket.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 2,
+    "prefix": "Speaker Out (2 ch each)"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "AES/EBU",
+    "connector": "XLR3F",
+    "count": 1,
+    "prefix": "AES In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "AES/EBU",
+    "connector": "XLR3M",
+    "count": 1,
+    "prefix": "AES Link"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   }
+  ],
+  "weightKg": 7.1,
+  "depthMm": 405
+ },
+ {
+  "id": "psoft-t304-dante",
+  "manufacturer": "Powersoft",
+  "partNumber": "T304 Dante",
+  "name": "T304 Dante 4-channel touring amplifier",
+  "family": "T series",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Powersoft T series data sheet",
+  "productUrl": "https://www.powersoft.com/en/products/touring-amps/t-series",
+  "notes": "Four-channel T series amplifier with Dante. Check: Dante socket count.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 2,
+    "prefix": "Speaker Out (2 ch each)"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "AES/EBU",
+    "connector": "XLR3F",
+    "count": 1,
+    "prefix": "AES In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "AES/EBU",
+    "connector": "XLR3M",
+    "count": 1,
+    "prefix": "AES Link"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   }
+  ],
+  "weightKg": 7.1,
+  "depthMm": 405,
+  "dante": {
+   "tx": 0,
+   "rx": 4
+  }
+ },
+ {
+  "id": "psoft-t604",
+  "manufacturer": "Powersoft",
+  "partNumber": "T604",
+  "name": "T604 4-channel touring amplifier",
+  "family": "T series",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Powersoft T series data sheet",
+  "productUrl": "https://www.powersoft.com/en/products/touring-amps/t-series",
+  "notes": "Compact 4-channel touring amplifier with processing. Check: control network socket.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 2,
+    "prefix": "Speaker Out (2 ch each)"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "AES/EBU",
+    "connector": "XLR3F",
+    "count": 1,
+    "prefix": "AES In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "AES/EBU",
+    "connector": "XLR3M",
+    "count": 1,
+    "prefix": "AES Link"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   }
+  ],
+  "weightKg": 7.5,
+  "depthMm": 405
+ },
+ {
+  "id": "psoft-t604-dante",
+  "manufacturer": "Powersoft",
+  "partNumber": "T604 Dante",
+  "name": "T604 Dante 4-channel touring amplifier",
+  "family": "T series",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Powersoft T series data sheet",
+  "productUrl": "https://www.powersoft.com/en/products/touring-amps/t-series",
+  "notes": "Four-channel T series amplifier with Dante. Check: Dante socket count.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 2,
+    "prefix": "Speaker Out (2 ch each)"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "AES/EBU",
+    "connector": "XLR3F",
+    "count": 1,
+    "prefix": "AES In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "AES/EBU",
+    "connector": "XLR3M",
+    "count": 1,
+    "prefix": "AES Link"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   }
+  ],
+  "weightKg": 7.5,
+  "depthMm": 405,
+  "dante": {
+   "tx": 0,
+   "rx": 4
+  }
+ },
+ {
+  "id": "psoft-unica-1k8",
+  "manufacturer": "Powersoft",
+  "partNumber": "Unica 1K8",
+  "name": "Unica 1K8 8-channel installation amplifier",
+  "family": "Unica",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Powersoft Unica specification sheet",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/unica",
+  "notes": "8-channel installation amplifier with processing, Dante and AES67 (8 x 8) and a built-in three-port switch. Check: USB faces.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 8,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 8,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 3,
+    "prefix": "Dante / AES67 / Control"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPO"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 1,
+    "prefix": "USB-A"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-C",
+    "count": 1,
+    "prefix": "USB-C"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 7.9,
+  "depthMm": 400,
+  "dante": {
+   "tx": 8,
+   "rx": 8
+  }
+ },
+ {
+  "id": "psoft-unica-2k8",
+  "manufacturer": "Powersoft",
+  "partNumber": "Unica 2K8",
+  "name": "Unica 2K8 8-channel installation amplifier",
+  "family": "Unica",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Powersoft Unica specification sheet",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/unica",
+  "notes": "8-channel installation amplifier with processing, Dante and AES67 (8 x 8) and a built-in three-port switch. Check: USB faces.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 8,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 8,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 3,
+    "prefix": "Dante / AES67 / Control"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPO"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 1,
+    "prefix": "USB-A"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-C",
+    "count": 1,
+    "prefix": "USB-C"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 7.9,
+  "depthMm": 400,
+  "dante": {
+   "tx": 8,
+   "rx": 8
+  }
+ },
+ {
+  "id": "psoft-unica-4k8",
+  "manufacturer": "Powersoft",
+  "partNumber": "Unica 4K8",
+  "name": "Unica 4K8 8-channel installation amplifier",
+  "family": "Unica",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Powersoft Unica specification sheet",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/unica",
+  "notes": "8-channel installation amplifier with processing, Dante and AES67 (8 x 8) and a built-in three-port switch. Check: USB faces.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 8,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 8,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 3,
+    "prefix": "Dante / AES67 / Control"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPO"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 1,
+    "prefix": "USB-A"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-C",
+    "count": 1,
+    "prefix": "USB-C"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 7.9,
+  "depthMm": 400,
+  "dante": {
+   "tx": 8,
+   "rx": 8
+  }
+ },
+ {
+  "id": "psoft-unica-8k8",
+  "manufacturer": "Powersoft",
+  "partNumber": "Unica 8K8",
+  "name": "Unica 8K8 8-channel installation amplifier",
+  "family": "Unica",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Powersoft Unica specification sheet",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/unica",
+  "notes": "8-channel installation amplifier with processing, Dante and AES67 (8 x 8) and a built-in three-port switch. Check: USB faces.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 8,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 8,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 3,
+    "prefix": "Dante / AES67 / Control"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPO"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 1,
+    "prefix": "USB-A"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-C",
+    "count": 1,
+    "prefix": "USB-C"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 7.9,
+  "depthMm": 400,
+  "dante": {
+   "tx": 8,
+   "rx": 8
+  }
+ },
+ {
+  "id": "psoft-unica-5k4",
+  "manufacturer": "Powersoft",
+  "partNumber": "Unica 5K4",
+  "name": "Unica 5K4 4-channel installation amplifier",
+  "family": "Unica",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Powersoft Unica specification sheet",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/unica",
+  "notes": "4-channel installation amplifier with processing, Dante and AES67 (8 x 8) and a built-in three-port switch. Check: USB faces.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 3,
+    "prefix": "Dante / AES67 / Control"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPO"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 1,
+    "prefix": "USB-A"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-C",
+    "count": 1,
+    "prefix": "USB-C"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 7.9,
+  "depthMm": 400,
+  "dante": {
+   "tx": 8,
+   "rx": 8
+  }
+ },
+ {
+  "id": "psoft-unica-9k4",
+  "manufacturer": "Powersoft",
+  "partNumber": "Unica 9K4",
+  "name": "Unica 9K4 4-channel installation amplifier",
+  "family": "Unica",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Powersoft Unica specification sheet",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/unica",
+  "notes": "4-channel installation amplifier with processing, Dante and AES67 (8 x 8) and a built-in three-port switch. Draws 1450 W at 1/8 power into 4 ohm. Check: USB faces.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 3,
+    "prefix": "Dante / AES67 / Control"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPO"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 1,
+    "prefix": "USB-A"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-C",
+    "count": 1,
+    "prefix": "USB-C"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 1450,
+  "weightKg": 7.9,
+  "depthMm": 400,
+  "dante": {
+   "tx": 8,
+   "rx": 8
+  }
+ },
+ {
+  "id": "psoft-unica-12k4",
+  "manufacturer": "Powersoft",
+  "partNumber": "Unica 12K4",
+  "name": "Unica 12K4 4-channel installation amplifier",
+  "family": "Unica",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Powersoft Unica specification sheet",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/unica",
+  "notes": "4-channel installation amplifier with processing, Dante and AES67 (8 x 8) and a built-in three-port switch. Draws 1940 W at 1/8 power into 4 ohm. Check: USB faces.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 3,
+    "prefix": "Dante / AES67 / Control"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPO"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 1,
+    "prefix": "USB-A"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-C",
+    "count": 1,
+    "prefix": "USB-C"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 1940,
+  "weightKg": 7.9,
+  "depthMm": 400,
+  "dante": {
+   "tx": 8,
+   "rx": 8
+  }
+ },
+ {
+  "id": "psoft-unica-16k4",
+  "manufacturer": "Powersoft",
+  "partNumber": "Unica 16K4",
+  "name": "Unica 16K4 4-channel installation amplifier",
+  "family": "Unica",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Powersoft Unica specification sheet",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/unica",
+  "notes": "4-channel installation amplifier with processing, Dante and AES67 (8 x 8) and a built-in three-port switch. Draws 2550 W at 1/8 power into 4 ohm. Check: USB faces.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 3,
+    "prefix": "Dante / AES67 / Control"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPO"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 1,
+    "prefix": "USB-A"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-C",
+    "count": 1,
+    "prefix": "USB-C"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 2550,
+  "weightKg": 7.9,
+  "depthMm": 400,
+  "dante": {
+   "tx": 8,
+   "rx": 8
+  }
+ },
+ {
+  "id": "psoft-quattrocanali-1204",
+  "manufacturer": "Powersoft",
+  "partNumber": "Quattrocanali 1204",
+  "name": "Quattrocanali 1204 4-channel installation amplifier",
+  "family": "Quattrocanali",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Powersoft Quattrocanali data sheet",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/quattrocanali-series",
+  "notes": "Four-channel installation amplifier. 251 W mains draw at 1/8 power. Check: GPIO count.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Alarm / GPO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 251,
+  "weightKg": 7,
+  "depthMm": 358
+ },
+ {
+  "id": "psoft-quattrocanali-1204-dspd",
+  "manufacturer": "Powersoft",
+  "partNumber": "Quattrocanali 1204 DSP+D",
+  "name": "Quattrocanali 1204 DSP+D 4-channel amplifier with Dante",
+  "family": "Quattrocanali",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Powersoft Quattrocanali data sheet",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/quattrocanali-series",
+  "notes": "Quattrocanali 1204 with processing and Dante (four channels). 251 W mains draw at 1/8 power. Check: GPIO count.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Alarm / GPO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Dante / Control"
+   }
+  ],
+  "powerW": 251,
+  "weightKg": 7,
+  "depthMm": 358,
+  "dante": {
+   "tx": 0,
+   "rx": 4
+  }
+ },
+ {
+  "id": "psoft-quattrocanali-2404",
+  "manufacturer": "Powersoft",
+  "partNumber": "Quattrocanali 2404",
+  "name": "Quattrocanali 2404 4-channel installation amplifier",
+  "family": "Quattrocanali",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Powersoft Quattrocanali data sheet",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/quattrocanali-series",
+  "notes": "Four-channel installation amplifier. 405 W mains draw at 1/8 power. Check: GPIO count.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Alarm / GPO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 405,
+  "weightKg": 7,
+  "depthMm": 358
+ },
+ {
+  "id": "psoft-quattrocanali-2404-dspd",
+  "manufacturer": "Powersoft",
+  "partNumber": "Quattrocanali 2404 DSP+D",
+  "name": "Quattrocanali 2404 DSP+D 4-channel amplifier with Dante",
+  "family": "Quattrocanali",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Powersoft Quattrocanali data sheet",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/quattrocanali-series",
+  "notes": "Quattrocanali 2404 with processing and Dante (four channels). 405 W mains draw at 1/8 power. Check: GPIO count.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Alarm / GPO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Dante / Control"
+   }
+  ],
+  "powerW": 405,
+  "weightKg": 7,
+  "depthMm": 358,
+  "dante": {
+   "tx": 0,
+   "rx": 4
+  }
+ },
+ {
+  "id": "psoft-quattrocanali-4804",
+  "manufacturer": "Powersoft",
+  "partNumber": "Quattrocanali 4804",
+  "name": "Quattrocanali 4804 4-channel installation amplifier",
+  "family": "Quattrocanali",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Powersoft Quattrocanali data sheet",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/quattrocanali-series",
+  "notes": "Four-channel installation amplifier. 840 W mains draw at 1/8 power. Check: GPIO count.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Alarm / GPO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 840,
+  "weightKg": 7,
+  "depthMm": 358
+ },
+ {
+  "id": "psoft-quattrocanali-4804-dspd",
+  "manufacturer": "Powersoft",
+  "partNumber": "Quattrocanali 4804 DSP+D",
+  "name": "Quattrocanali 4804 DSP+D 4-channel amplifier with Dante",
+  "family": "Quattrocanali",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Powersoft Quattrocanali data sheet",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/quattrocanali-series",
+  "notes": "Quattrocanali 4804 with processing and Dante (four channels). 840 W mains draw at 1/8 power. Check: GPIO count.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Alarm / GPO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Dante / Control"
+   }
+  ],
+  "powerW": 840,
+  "weightKg": 7,
+  "depthMm": 358,
+  "dante": {
+   "tx": 0,
+   "rx": 4
+  }
+ },
+ {
+  "id": "psoft-quattrocanali-8804",
+  "manufacturer": "Powersoft",
+  "partNumber": "Quattrocanali 8804",
+  "name": "Quattrocanali 8804 4-channel installation amplifier",
+  "family": "Quattrocanali",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Powersoft Quattrocanali data sheet",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/quattrocanali-series",
+  "notes": "Four-channel installation amplifier. 1676 W mains draw at 1/8 power. Check: GPIO count.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Alarm / GPO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 1676,
+  "weightKg": 7,
+  "depthMm": 358
+ },
+ {
+  "id": "psoft-quattrocanali-8804-dspd",
+  "manufacturer": "Powersoft",
+  "partNumber": "Quattrocanali 8804 DSP+D",
+  "name": "Quattrocanali 8804 DSP+D 4-channel amplifier with Dante",
+  "family": "Quattrocanali",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": true,
+  "source": "Powersoft Quattrocanali data sheet",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/quattrocanali-series",
+  "notes": "Quattrocanali 8804 with processing and Dante (four channels). 1676 W mains draw at 1/8 power. Check: GPIO count.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Alarm / GPO"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Dante / Control"
+   }
+  ],
+  "powerW": 1676,
+  "weightKg": 7,
+  "depthMm": 358,
+  "dante": {
+   "tx": 0,
+   "rx": 4
+  }
+ },
+ {
+  "id": "psoft-duecanali-804",
+  "manufacturer": "Powersoft",
+  "partNumber": "Duecanali 804",
+  "name": "Duecanali 804 2-channel installation amplifier",
+  "family": "Duecanali",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Powersoft Duecanali product page",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/duecanali-series",
+  "notes": "Two-channel installation amplifier with a main and a backup input per channel. Check: GPIO count and depth.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Main In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Aux In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Alarm"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 7,
+  "depthMm": 358
+ },
+ {
+  "id": "psoft-duecanali-804-dspd",
+  "manufacturer": "Powersoft",
+  "partNumber": "Duecanali 804 DSP+D",
+  "name": "Duecanali 804 DSP+D 2-channel amplifier with Dante",
+  "family": "Duecanali",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Powersoft Duecanali product page",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/duecanali-series",
+  "notes": "Two-channel installation amplifier with processing and Dante. Check: GPIO count and Dante channels.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Main In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Aux In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Alarm"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Dante / Control"
+   }
+  ],
+  "weightKg": 7,
+  "depthMm": 358,
+  "dante": {
+   "tx": 0,
+   "rx": 2
+  }
+ },
+ {
+  "id": "psoft-duecanali-1604",
+  "manufacturer": "Powersoft",
+  "partNumber": "Duecanali 1604",
+  "name": "Duecanali 1604 2-channel installation amplifier",
+  "family": "Duecanali",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Powersoft Duecanali product page",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/duecanali-series",
+  "notes": "Two-channel installation amplifier with a main and a backup input per channel. Check: GPIO count and depth.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Main In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Aux In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Alarm"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 7,
+  "depthMm": 358
+ },
+ {
+  "id": "psoft-duecanali-1604-dspd",
+  "manufacturer": "Powersoft",
+  "partNumber": "Duecanali 1604 DSP+D",
+  "name": "Duecanali 1604 DSP+D 2-channel amplifier with Dante",
+  "family": "Duecanali",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Powersoft Duecanali product page",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/duecanali-series",
+  "notes": "Two-channel installation amplifier with processing and Dante. Check: GPIO count and Dante channels.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Main In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Aux In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Alarm"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Dante / Control"
+   }
+  ],
+  "weightKg": 7,
+  "depthMm": 358,
+  "dante": {
+   "tx": 0,
+   "rx": 2
+  }
+ },
+ {
+  "id": "psoft-duecanali-4804",
+  "manufacturer": "Powersoft",
+  "partNumber": "Duecanali 4804",
+  "name": "Duecanali 4804 2-channel installation amplifier",
+  "family": "Duecanali",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Powersoft Duecanali product page",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/duecanali-series",
+  "notes": "Two-channel installation amplifier with a main and a backup input per channel. 753 W mains draw at 1/8 power into 4 ohm. Check: GPIO count and depth.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Main In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Aux In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Alarm"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "powerW": 753,
+  "weightKg": 7,
+  "depthMm": 358
+ },
+ {
+  "id": "psoft-duecanali-4804-dspd",
+  "manufacturer": "Powersoft",
+  "partNumber": "Duecanali 4804 DSP+D",
+  "name": "Duecanali 4804 DSP+D 2-channel amplifier with Dante",
+  "family": "Duecanali",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Powersoft Duecanali product page",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/duecanali-series",
+  "notes": "Two-channel installation amplifier with processing and Dante. Check: GPIO count and Dante channels.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Main In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Aux In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Alarm"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Dante / Control"
+   }
+  ],
+  "powerW": 753,
+  "weightKg": 7,
+  "depthMm": 358,
+  "dante": {
+   "tx": 0,
+   "rx": 2
+  }
+ },
+ {
+  "id": "psoft-duecanali-6404",
+  "manufacturer": "Powersoft",
+  "partNumber": "Duecanali 6404",
+  "name": "Duecanali 6404 2-channel installation amplifier",
+  "family": "Duecanali",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Powersoft Duecanali product page",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/duecanali-series",
+  "notes": "Two-channel installation amplifier with a main and a backup input per channel. Check: GPIO count and depth.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Main In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Aux In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Alarm"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 7,
+  "depthMm": 358
+ },
+ {
+  "id": "psoft-duecanali-6404-dspd",
+  "manufacturer": "Powersoft",
+  "partNumber": "Duecanali 6404 DSP+D",
+  "name": "Duecanali 6404 DSP+D 2-channel amplifier with Dante",
+  "family": "Duecanali",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Powersoft Duecanali product page",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/duecanali-series",
+  "notes": "Two-channel installation amplifier with processing and Dante. Check: GPIO count and Dante channels.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Main In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Aux In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Alarm"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Dante / Control"
+   }
+  ],
+  "weightKg": 7,
+  "depthMm": 358,
+  "dante": {
+   "tx": 0,
+   "rx": 2
+  }
+ },
+ {
+  "id": "psoft-ottocanali-4k4",
+  "manufacturer": "Powersoft",
+  "partNumber": "Ottocanali 4K4",
+  "name": "Ottocanali 4K4 8-channel installation amplifier",
+  "family": "Ottocanali",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Powersoft Ottocanali data sheet",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/ottocanali-series",
+  "notes": "Eight-channel installation amplifier, now end of life. Check: alarm contacts.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 8,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 8,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 8,
+    "prefix": "Alarm"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Power",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "24 V Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 14,
+  "depthMm": 358
+ },
+ {
+  "id": "psoft-ottocanali-4k4-dspd",
+  "manufacturer": "Powersoft",
+  "partNumber": "Ottocanali 4K4 DSP+D",
+  "name": "Ottocanali 4K4 DSP+D 8-channel amplifier with Dante",
+  "family": "Ottocanali",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Powersoft Ottocanali data sheet",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/ottocanali-series",
+  "notes": "Eight-channel installation amplifier with processing and Dante, now end of life. Check: alarm contacts and Dante socket count.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 8,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 8,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 8,
+    "prefix": "Alarm"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Power",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "24 V Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   }
+  ],
+  "weightKg": 14,
+  "depthMm": 358,
+  "dante": {
+   "tx": 0,
+   "rx": 8
+  }
+ },
+ {
+  "id": "psoft-ottocanali-8k4",
+  "manufacturer": "Powersoft",
+  "partNumber": "Ottocanali 8K4",
+  "name": "Ottocanali 8K4 8-channel installation amplifier",
+  "family": "Ottocanali",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Powersoft Ottocanali data sheet",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/ottocanali-series",
+  "notes": "Eight-channel installation amplifier, now end of life. Check: alarm contacts.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 8,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 8,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 8,
+    "prefix": "Alarm"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Power",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "24 V Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 14,
+  "depthMm": 358
+ },
+ {
+  "id": "psoft-ottocanali-8k4-dspd",
+  "manufacturer": "Powersoft",
+  "partNumber": "Ottocanali 8K4 DSP+D",
+  "name": "Ottocanali 8K4 DSP+D 8-channel amplifier with Dante",
+  "family": "Ottocanali",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Powersoft Ottocanali data sheet",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/ottocanali-series",
+  "notes": "Eight-channel installation amplifier with processing and Dante, now end of life. Check: alarm contacts and Dante socket count.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 8,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 8,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 8,
+    "prefix": "Alarm"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Power",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "24 V Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   }
+  ],
+  "weightKg": 14,
+  "depthMm": 358,
+  "dante": {
+   "tx": 0,
+   "rx": 8
+  }
+ },
+ {
+  "id": "psoft-ottocanali-12k4",
+  "manufacturer": "Powersoft",
+  "partNumber": "Ottocanali 12K4",
+  "name": "Ottocanali 12K4 8-channel installation amplifier",
+  "family": "Ottocanali",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Powersoft Ottocanali data sheet",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/ottocanali-series",
+  "notes": "Eight-channel installation amplifier, now end of life. Check: alarm contacts.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 8,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 8,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 8,
+    "prefix": "Alarm"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Power",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "24 V Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 14,
+  "depthMm": 358
+ },
+ {
+  "id": "psoft-ottocanali-12k4-dspd",
+  "manufacturer": "Powersoft",
+  "partNumber": "Ottocanali 12K4 DSP+D",
+  "name": "Ottocanali 12K4 DSP+D 8-channel amplifier with Dante",
+  "family": "Ottocanali",
+  "category": "audio",
+  "ru": 2,
+  "widthCols": 12,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Powersoft Ottocanali data sheet",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/ottocanali-series",
+  "notes": "Eight-channel installation amplifier with processing and Dante, now end of life. Check: alarm contacts and Dante socket count.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 8,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 8,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 8,
+    "prefix": "Alarm"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Power",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "24 V Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante Pri/Sec"
+   }
+  ],
+  "weightKg": 14,
+  "depthMm": 358,
+  "dante": {
+   "tx": 0,
+   "rx": 8
+  }
+ },
+ {
+  "id": "psoft-mezzo-322-a",
+  "manufacturer": "Powersoft",
+  "partNumber": "Mezzo 322 A",
+  "name": "Mezzo 322 A 2-channel amplifier",
+  "family": "Mezzo",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 6,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Powersoft Mezzo product page",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/mezzo",
+  "notes": "Half rack width 2-channel installation amplifier. Two fit side by side in 1U. Check: input connector and GPI count.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "psoft-mezzo-322-aplus",
+  "manufacturer": "Powersoft",
+  "partNumber": "Mezzo 322 A+",
+  "name": "Mezzo 322 A+ 2-channel amplifier with processing",
+  "family": "Mezzo",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 6,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Powersoft Mezzo product page",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/mezzo",
+  "notes": "Half rack width 2-channel installation amplifier with processing. Two fit side by side in 1U. Check: input connector and GPI count.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "psoft-mezzo-322-ad",
+  "manufacturer": "Powersoft",
+  "partNumber": "Mezzo 322 AD",
+  "name": "Mezzo 322 AD 2-channel amplifier with processing and Dante",
+  "family": "Mezzo",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 6,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Powersoft Mezzo product page",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/mezzo",
+  "notes": "Half rack width 2-channel installation amplifier with processing and Dante. Two fit side by side in 1U. Check: input connector and GPI count.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante / AES67"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "dante": {
+   "tx": 4,
+   "rx": 4
+  }
+ },
+ {
+  "id": "psoft-mezzo-324-a",
+  "manufacturer": "Powersoft",
+  "partNumber": "Mezzo 324 A",
+  "name": "Mezzo 324 A 4-channel amplifier",
+  "family": "Mezzo",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 6,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Powersoft Mezzo product page",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/mezzo",
+  "notes": "Half rack width 4-channel installation amplifier. Two fit side by side in 1U. Check: input connector and GPI count.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "psoft-mezzo-324-aplus",
+  "manufacturer": "Powersoft",
+  "partNumber": "Mezzo 324 A+",
+  "name": "Mezzo 324 A+ 4-channel amplifier with processing",
+  "family": "Mezzo",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 6,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Powersoft Mezzo product page",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/mezzo",
+  "notes": "Half rack width 4-channel installation amplifier with processing. Two fit side by side in 1U. Check: input connector and GPI count.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "psoft-mezzo-324-ad",
+  "manufacturer": "Powersoft",
+  "partNumber": "Mezzo 324 AD",
+  "name": "Mezzo 324 AD 4-channel amplifier with processing and Dante",
+  "family": "Mezzo",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 6,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Powersoft Mezzo product page",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/mezzo",
+  "notes": "Half rack width 4-channel installation amplifier with processing and Dante. Two fit side by side in 1U. Check: input connector and GPI count.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante / AES67"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "dante": {
+   "tx": 4,
+   "rx": 4
+  }
+ },
+ {
+  "id": "psoft-mezzo-602-a",
+  "manufacturer": "Powersoft",
+  "partNumber": "Mezzo 602 A",
+  "name": "Mezzo 602 A 2-channel amplifier",
+  "family": "Mezzo",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 6,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Powersoft Mezzo product page",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/mezzo",
+  "notes": "Half rack width 2-channel installation amplifier. Two fit side by side in 1U. Check: input connector and GPI count.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "psoft-mezzo-602-aplus",
+  "manufacturer": "Powersoft",
+  "partNumber": "Mezzo 602 A+",
+  "name": "Mezzo 602 A+ 2-channel amplifier with processing",
+  "family": "Mezzo",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 6,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Powersoft Mezzo product page",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/mezzo",
+  "notes": "Half rack width 2-channel installation amplifier with processing. Two fit side by side in 1U. Check: input connector and GPI count.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "psoft-mezzo-602-ad",
+  "manufacturer": "Powersoft",
+  "partNumber": "Mezzo 602 AD",
+  "name": "Mezzo 602 AD 2-channel amplifier with processing and Dante",
+  "family": "Mezzo",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 6,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Powersoft Mezzo product page",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/mezzo",
+  "notes": "Half rack width 2-channel installation amplifier with processing and Dante. Two fit side by side in 1U. Check: input connector and GPI count.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 2,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante / AES67"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "dante": {
+   "tx": 4,
+   "rx": 4
+  }
+ },
+ {
+  "id": "psoft-mezzo-604-a",
+  "manufacturer": "Powersoft",
+  "partNumber": "Mezzo 604 A",
+  "name": "Mezzo 604 A 4-channel amplifier",
+  "family": "Mezzo",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 6,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Powersoft Mezzo product page",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/mezzo",
+  "notes": "Half rack width 4-channel installation amplifier. Two fit side by side in 1U. Check: input connector and GPI count.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "psoft-mezzo-604-aplus",
+  "manufacturer": "Powersoft",
+  "partNumber": "Mezzo 604 A+",
+  "name": "Mezzo 604 A+ 4-channel amplifier with processing",
+  "family": "Mezzo",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 6,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Powersoft Mezzo product page",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/mezzo",
+  "notes": "Half rack width 4-channel installation amplifier with processing. Two fit side by side in 1U. Check: input connector and GPI count.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Control"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ]
+ },
+ {
+  "id": "psoft-mezzo-604-ad",
+  "manufacturer": "Powersoft",
+  "partNumber": "Mezzo 604 AD",
+  "name": "Mezzo 604 AD 4-channel amplifier with processing and Dante",
+  "family": "Mezzo",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 6,
+  "fullDepth": false,
+  "verified": false,
+  "source": "Powersoft Mezzo product page",
+  "productUrl": "https://www.powersoft.com/en/products/install-amps/mezzo",
+  "notes": "Half rack width 4-channel installation amplifier with processing and Dante. Two fit side by side in 1U. Check: input connector and GPI count.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Phoenix",
+    "count": 4,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "GPIO",
+    "connector": "Phoenix",
+    "count": 1,
+    "prefix": "GPI"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "Dante / AES67"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C14",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "dante": {
+   "tx": 4,
+   "rx": 4
+  }
+ },
+ {
+  "id": "psoft-k2-dspaesop",
+  "manufacturer": "Powersoft",
+  "partNumber": "K2 DSP+AESOP",
+  "name": "K2 DSP+AESOP 2-channel touring amplifier",
+  "family": "K series",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": true,
+  "verified": false,
+  "source": "Powersoft product page",
+  "productUrl": "https://www.powersoft.com/en/products/touring-amps/k-series",
+  "notes": "Older two-channel touring amplifier, still common in hire racks; the DSP+AESOP version adds processing and two network ports. Check: ports, weight and mains inlet.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 2,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 2,
+    "prefix": "Analogue Link"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "AESOP / Control"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 8,
+  "depthMm": 475
+ },
+ {
+  "id": "psoft-k3-dspaesop",
+  "manufacturer": "Powersoft",
+  "partNumber": "K3 DSP+AESOP",
+  "name": "K3 DSP+AESOP 2-channel touring amplifier",
+  "family": "K series",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": true,
+  "verified": false,
+  "source": "Powersoft product page",
+  "productUrl": "https://www.powersoft.com/en/products/touring-amps/k-series",
+  "notes": "Older two-channel touring amplifier, still common in hire racks; the DSP+AESOP version adds processing and two network ports. Check: ports, weight and mains inlet.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 2,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 2,
+    "prefix": "Analogue Link"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "AESOP / Control"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "IEC C20",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 8,
+  "depthMm": 475
+ },
+ {
+  "id": "psoft-k6-dspaesop",
+  "manufacturer": "Powersoft",
+  "partNumber": "K6 DSP+AESOP",
+  "name": "K6 DSP+AESOP 2-channel touring amplifier",
+  "family": "K series",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": true,
+  "verified": false,
+  "source": "Powersoft product page",
+  "productUrl": "https://www.powersoft.com/en/products/touring-amps/k-series",
+  "notes": "Older two-channel touring amplifier, still common in hire racks; the DSP+AESOP version adds processing and two network ports. Check: ports, weight and mains inlet.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 2,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 2,
+    "prefix": "Analogue Link"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "AESOP / Control"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "AMP CPC 45 A",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 8.5,
+  "depthMm": 475
+ },
+ {
+  "id": "psoft-k8-dspaesop",
+  "manufacturer": "Powersoft",
+  "partNumber": "K8 DSP+AESOP",
+  "name": "K8 DSP+AESOP 2-channel touring amplifier",
+  "family": "K series",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": true,
+  "verified": false,
+  "source": "Powersoft product page",
+  "productUrl": "https://www.powersoft.com/en/products/touring-amps/k-series",
+  "notes": "Older two-channel touring amplifier, still common in hire racks; the DSP+AESOP version adds processing and two network ports. Check: ports, weight and mains inlet.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 2,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 2,
+    "prefix": "Analogue Link"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "AESOP / Control"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "AMP CPC 45 A",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 12,
+  "depthMm": 475
+ },
+ {
+  "id": "psoft-k10-dspaesop",
+  "manufacturer": "Powersoft",
+  "partNumber": "K10 DSP+AESOP",
+  "name": "K10 DSP+AESOP 2-channel touring amplifier",
+  "family": "K series",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": true,
+  "verified": false,
+  "source": "Powersoft product page",
+  "productUrl": "https://www.powersoft.com/en/products/touring-amps/k-series",
+  "notes": "Older two-channel touring amplifier, still common in hire racks; the DSP+AESOP version adds processing and two network ports. Check: ports, weight and mains inlet.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 2,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 2,
+    "prefix": "Analogue Link"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "AESOP / Control"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "AMP CPC 45 A",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 12,
+  "depthMm": 475
+ },
+ {
+  "id": "psoft-k20-dspaesop",
+  "manufacturer": "Powersoft",
+  "partNumber": "K20 DSP+AESOP",
+  "name": "K20 DSP+AESOP 2-channel touring amplifier",
+  "family": "K series",
+  "category": "audio",
+  "ru": 1,
+  "widthCols": 12,
+  "fullDepth": true,
+  "verified": false,
+  "source": "Powersoft product page",
+  "productUrl": "https://www.powersoft.com/en/products/touring-amps/k-series",
+  "notes": "Older two-channel touring amplifier, still common in hire racks; the DSP+AESOP version adds processing and two network ports. Check: ports, weight and mains inlet.",
+  "portGroups": [
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "speakON NL4",
+    "count": 2,
+    "prefix": "Speaker Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
+    "count": 2,
+    "prefix": "Analogue In"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 2,
+    "prefix": "Analogue Link"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 2,
+    "prefix": "AESOP / Control"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Power",
+    "connector": "AMP CPC 45 A",
+    "count": 1,
+    "prefix": "AC In"
+   }
+  ],
+  "weightKg": 12,
+  "depthMm": 475
+ }
+]
