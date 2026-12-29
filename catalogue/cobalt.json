@@ -12,7 +12,7 @@
   "verified": true,
   "source": "openGear.tv / Cobalt 9905-MPx page",
   "productUrl": "https://opengear.tv/card/9905-mpx/",
-  "notes": "Four independent up/down/cross, frame sync and audio embed/de-embed paths with AES and MADI routing. INDIGO 2110-DC-01 daughtercard adds dual 25G ST 2110. Rear modules C, H and J also exist.",
+  "notes": "Four independent up/down/cross, frame sync and audio embed/de-embed paths with AES and MADI routing. INDIGO 2110-DC-01 daughtercard adds dual 25G ST 2110. Rear modules C, H and J also exist. Rear modules from Cobalt's product page, connectors named as printed on each module.",
   "portGroups": [],
   "card": {
    "fits": [
@@ -22,123 +22,17 @@
   },
   "rearModules": [
    {
-    "partNumber": "RM20-9905-D-HDBNC",
-    "name": "Standard width",
-    "width": 2,
-    "cardsPerModule": 1,
-    "cardOffset": 0,
-    "default": true,
-    "portGroups": [
-     {
-      "face": "rear",
-      "dir": "in",
-      "type": "3G-SDI",
-      "connector": "HD-BNC",
-      "count": 5,
-      "prefix": "SDI In"
-     },
-     {
-      "face": "rear",
-      "dir": "out",
-      "type": "3G-SDI",
-      "connector": "HD-BNC",
-      "count": 6,
-      "prefix": "SDI Out"
-     },
-     {
-      "face": "rear",
-      "dir": "io",
-      "type": "AES/EBU",
-      "connector": "HD-BNC",
-      "count": 4,
-      "prefix": "AES I/O"
-     },
-     {
-      "face": "rear",
-      "dir": "in",
-      "type": "MADI audio",
-      "connector": "HD-BNC",
-      "count": 1,
-      "prefix": "MADI In"
-     },
-     {
-      "face": "rear",
-      "dir": "io",
-      "type": "GPIO",
-      "connector": "RJ45",
-      "count": 1,
-      "prefix": "GPIO/COMM"
-     },
-     {
-      "face": "rear",
-      "dir": "io",
-      "type": "Ethernet",
-      "connector": "RJ45",
-      "count": 1,
-      "prefix": "Ethernet"
-     }
-    ],
-    "included": false,
-    "notes": "Occupies the adjacent odd slot; not in slots 19/20."
-   },
-   {
-    "partNumber": "RM20-9905-G-HDBNC",
-    "name": "Standard width with SFP",
-    "width": 2,
-    "cardsPerModule": 1,
-    "cardOffset": 0,
-    "default": false,
-    "portGroups": [
-     {
-      "face": "rear",
-      "dir": "in",
-      "type": "3G-SDI",
-      "connector": "HD-BNC",
-      "count": 4,
-      "prefix": "SDI In"
-     },
-     {
-      "face": "rear",
-      "dir": "out",
-      "type": "3G-SDI",
-      "connector": "HD-BNC",
-      "count": 4,
-      "prefix": "SDI Out"
-     },
-     {
-      "face": "rear",
-      "dir": "io",
-      "type": "AES/EBU",
-      "connector": "HD-BNC",
-      "count": 3,
-      "prefix": "AES I/O"
-     },
-     {
-      "face": "rear",
-      "dir": "io",
-      "type": "SFP",
-      "connector": "SFP",
-      "count": 2,
-      "prefix": "SFP"
-     },
-     {
-      "face": "rear",
-      "dir": "io",
-      "type": "GPIO",
-      "connector": "RJ45",
-      "count": 1,
-      "prefix": "GPIO/COMM"
-     }
-    ],
-    "included": false
-   },
-   {
-    "partNumber": "RM20-9905-B-HDBNC",
-    "name": "Double width",
+    "partNumber": "RM20-9905-A-HDBNC",
+    "name": "Double width (HD-BNC)",
     "width": 4,
     "cardsPerModule": 1,
-    "cardOffset": 1,
+    "cardOffset": 2,
     "default": false,
+    "included": false,
+    "layout": {
+     "cols": 4
+    },
+    "notes": "Cobalt: the card goes in an odd-numbered frame slot (the third of the four slots the module covers).",
     "portGroups": [
      {
       "face": "rear",
@@ -150,11 +44,11 @@
      },
      {
       "face": "rear",
-      "dir": "out",
-      "type": "3G-SDI",
+      "dir": "in",
+      "type": "MADI audio",
       "connector": "HD-BNC",
-      "count": 8,
-      "prefix": "SDI Out"
+      "count": 1,
+      "prefix": "MADI In"
      },
      {
       "face": "rear",
@@ -166,11 +60,83 @@
      },
      {
       "face": "rear",
-      "dir": "in",
-      "type": "MADI audio",
+      "dir": "out",
+      "type": "3G-SDI",
       "connector": "HD-BNC",
       "count": 1,
-      "prefix": "MADI In"
+      "prefix": "SDI Out 1A"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 1B"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 2A"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 2B"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 3A"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 3B"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 4A"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 4B"
+     },
+     {
+      "face": "rear",
+      "dir": "io",
+      "type": "RS-485",
+      "connector": "Terminal block",
+      "count": 1,
+      "prefix": "COMM"
+     },
+     {
+      "face": "rear",
+      "dir": "io",
+      "type": "GPIO",
+      "connector": "Terminal block",
+      "count": 1,
+      "prefix": "GPIO"
      },
      {
       "face": "rear",
@@ -183,29 +149,25 @@
      {
       "face": "rear",
       "dir": "io",
-      "type": "GPIO",
-      "connector": "RJ45",
-      "count": 1,
-      "prefix": "GPIO/COMM"
-     },
-     {
-      "face": "rear",
-      "dir": "io",
       "type": "Ethernet",
       "connector": "RJ45",
       "count": 1,
       "prefix": "Ethernet"
      }
-    ],
-    "included": false
+    ]
    },
    {
-    "partNumber": "RM20-9905-F-HDBNC",
-    "name": "Double width, full I/O",
+    "partNumber": "RM20-9905-C-HDBNC",
+    "name": "Double width (HD-BNC)",
     "width": 4,
     "cardsPerModule": 1,
     "cardOffset": 1,
     "default": false,
+    "included": false,
+    "layout": {
+     "cols": 4
+    },
+    "notes": "Cobalt: the card goes in an even-numbered frame slot.",
     "portGroups": [
      {
       "face": "rear",
@@ -217,12 +179,162 @@
      },
      {
       "face": "rear",
+      "dir": "in",
+      "type": "MADI audio",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "MADI In"
+     },
+     {
+      "face": "rear",
+      "dir": "io",
+      "type": "SFP",
+      "connector": "SFP",
+      "count": 2,
+      "prefix": "SFP"
+     },
+     {
+      "face": "rear",
       "dir": "out",
       "type": "3G-SDI",
       "connector": "HD-BNC",
-      "count": 8,
+      "count": 4,
       "prefix": "SDI Out"
      },
+     {
+      "face": "rear",
+      "dir": "io",
+      "type": "Ethernet",
+      "connector": "RJ45",
+      "count": 1,
+      "prefix": "Ethernet"
+     },
+     {
+      "face": "rear",
+      "dir": "io",
+      "type": "GPIO",
+      "connector": "Terminal block",
+      "count": 1,
+      "prefix": "COMM/GPIO"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "HDMI",
+      "connector": "HDMI",
+      "count": 1,
+      "prefix": "HDMI Out"
+     }
+    ]
+   },
+   {
+    "partNumber": "RM20-9905-D-HDBNC",
+    "name": "Standard width (HD-BNC)",
+    "width": 2,
+    "cardsPerModule": 1,
+    "cardOffset": 1,
+    "default": true,
+    "included": false,
+    "layout": {
+     "cols": 2
+    },
+    "notes": "Cobalt: the card goes in an even-numbered frame slot.",
+    "portGroups": [
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 6,
+      "prefix": "SDI In"
+     },
+     {
+      "face": "rear",
+      "dir": "io",
+      "type": "AES/EBU",
+      "connector": "HD-BNC",
+      "count": 4,
+      "prefix": "AES I/O"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 1A"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 1B"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 2A"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 2B"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 3A"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 4A"
+     },
+     {
+      "face": "rear",
+      "dir": "io",
+      "type": "GPIO",
+      "connector": "DB25",
+      "count": 1,
+      "prefix": "COMM/GPIO"
+     },
+     {
+      "face": "rear",
+      "dir": "io",
+      "type": "Ethernet",
+      "connector": "RJ45",
+      "count": 1,
+      "prefix": "Ethernet"
+     }
+    ]
+   },
+   {
+    "partNumber": "RM20-9905-F-HDBNC",
+    "name": "Double width (HD-BNC)",
+    "width": 4,
+    "cardsPerModule": 1,
+    "cardOffset": 2,
+    "default": false,
+    "included": false,
+    "layout": {
+     "cols": 4
+    },
+    "notes": "Cobalt: the card goes in an odd-numbered frame slot (the third of the four slots the module covers).",
+    "portGroups": [
      {
       "face": "rear",
       "dir": "io",
@@ -230,6 +342,14 @@
       "connector": "HD-BNC",
       "count": 8,
       "prefix": "AES I/O"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 5,
+      "prefix": "SDI In"
      },
      {
       "face": "rear",
@@ -250,10 +370,66 @@
      {
       "face": "rear",
       "dir": "out",
-      "type": "HDMI",
-      "connector": "HDMI",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
       "count": 1,
-      "prefix": "HDMI Out"
+      "prefix": "SDI Out 1A"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 1B"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 2A"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 2B"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 3A"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 3B"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 4A"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 4B"
      },
      {
       "face": "rear",
@@ -267,9 +443,17 @@
       "face": "rear",
       "dir": "io",
       "type": "GPIO",
-      "connector": "RJ45",
+      "connector": "Terminal block",
       "count": 1,
-      "prefix": "GPIO/COMM"
+      "prefix": "COMM/GPI"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "HDMI",
+      "connector": "HDMI",
+      "count": 1,
+      "prefix": "HDMI Out"
      },
      {
       "face": "rear",
@@ -279,8 +463,758 @@
       "count": 1,
       "prefix": "Ethernet"
      }
-    ],
-    "included": false
+    ]
+   },
+   {
+    "partNumber": "RM20-9905-G-HDBNC",
+    "name": "Standard width (HD-BNC)",
+    "width": 2,
+    "cardsPerModule": 1,
+    "cardOffset": 0,
+    "default": false,
+    "included": false,
+    "layout": {
+     "cols": 2
+    },
+    "notes": "Cobalt: the card goes in an odd-numbered frame slot.",
+    "portGroups": [
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI In 1"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI In 3"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI In 5"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "MADI audio",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "MADI In"
+     },
+     {
+      "face": "rear",
+      "dir": "io",
+      "type": "SFP",
+      "connector": "SFP",
+      "count": 2,
+      "prefix": "SFP"
+     },
+     {
+      "face": "rear",
+      "dir": "io",
+      "type": "AES/EBU",
+      "connector": "HD-BNC",
+      "count": 3,
+      "prefix": "AES I/O"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 1B"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 3B"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 4A"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 2A"
+     },
+     {
+      "face": "rear",
+      "dir": "io",
+      "type": "GPIO",
+      "connector": "Terminal block",
+      "count": 1,
+      "prefix": "COMM/GPIO"
+     }
+    ]
+   },
+   {
+    "partNumber": "RM20-9905-H-HDBNC",
+    "name": "Standard width (HD-BNC)",
+    "width": 2,
+    "cardsPerModule": 1,
+    "cardOffset": 0,
+    "default": false,
+    "included": false,
+    "layout": {
+     "cols": 2
+    },
+    "notes": "Cobalt: the card goes in an odd-numbered frame slot.",
+    "portGroups": [
+     {
+      "face": "rear",
+      "dir": "io",
+      "type": "AES/EBU",
+      "connector": "HD-BNC",
+      "count": 4,
+      "prefix": "AES I/O"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI In 1"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI In 2"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI In 3"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI In 5"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI In 6"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 1A"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 1B"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 2A"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 3A"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 3B"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 4A"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 5A"
+     },
+     {
+      "face": "rear",
+      "dir": "io",
+      "type": "GPIO",
+      "connector": "Terminal block",
+      "count": 1,
+      "prefix": "COMM/GPIO"
+     }
+    ]
+   },
+   {
+    "partNumber": "RM20-9905-J-HDBNC",
+    "name": "Standard width (HD-BNC)",
+    "width": 2,
+    "cardsPerModule": 1,
+    "cardOffset": 0,
+    "default": false,
+    "included": false,
+    "layout": {
+     "cols": 2
+    },
+    "notes": "Cobalt: the card goes in an odd-numbered frame slot.",
+    "portGroups": [
+     {
+      "face": "rear",
+      "dir": "io",
+      "type": "AES/EBU",
+      "connector": "HD-BNC",
+      "count": 4,
+      "prefix": "AES I/O"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI In 1"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI In 2"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI In 3"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI In 5"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "MADI audio",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "MADI In"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 1A"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 1B"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 2A"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 3A"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 3B"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 4A"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "MADI audio",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "MADI Out"
+     },
+     {
+      "face": "rear",
+      "dir": "io",
+      "type": "GPIO",
+      "connector": "Terminal block",
+      "count": 1,
+      "prefix": "GPIO"
+     }
+    ]
+   },
+   {
+    "partNumber": "RM20-9905-L-HDBNC",
+    "name": "Double width (HD-BNC)",
+    "width": 4,
+    "cardsPerModule": 1,
+    "cardOffset": 2,
+    "default": false,
+    "included": false,
+    "layout": {
+     "cols": 4
+    },
+    "notes": "Cobalt: the card goes in an odd-numbered frame slot (the third of the four slots the module covers).",
+    "portGroups": [
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI In 1"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI In 2"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI In 5"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI In 6"
+     },
+     {
+      "face": "rear",
+      "dir": "io",
+      "type": "AES/EBU",
+      "connector": "HD-BNC",
+      "count": 8,
+      "prefix": "AES"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 1A"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 2A"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 3A"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 4A"
+     },
+     {
+      "face": "rear",
+      "dir": "io",
+      "type": "SFP",
+      "connector": "SFP28",
+      "count": 2,
+      "prefix": "SFP28"
+     }
+    ]
+   },
+   {
+    "partNumber": "RM20-9905-M-HDBNC",
+    "name": "Double width (HD-BNC)",
+    "width": 4,
+    "cardsPerModule": 1,
+    "cardOffset": 2,
+    "default": false,
+    "included": false,
+    "layout": {
+     "cols": 4
+    },
+    "notes": "Cobalt: the card goes in an odd-numbered frame slot (the third of the four slots the module covers).",
+    "portGroups": [
+     {
+      "face": "rear",
+      "dir": "io",
+      "type": "GPIO",
+      "connector": "Terminal block",
+      "count": 1,
+      "prefix": "GPIO/COMM"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI In 1"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI In 2"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI In 5"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI In 6"
+     },
+     {
+      "face": "rear",
+      "dir": "io",
+      "type": "SFP",
+      "connector": "SFP28",
+      "count": 2,
+      "prefix": "SFP28"
+     },
+     {
+      "face": "rear",
+      "dir": "io",
+      "type": "AES/EBU",
+      "connector": "HD-BNC",
+      "count": 8,
+      "prefix": "AES"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 4,
+      "prefix": "SDI Out"
+     },
+     {
+      "face": "rear",
+      "dir": "io",
+      "type": "Ethernet",
+      "connector": "RJ45",
+      "count": 1,
+      "prefix": "Ethernet"
+     }
+    ]
+   },
+   {
+    "partNumber": "RM20-9905-P-HDBNC",
+    "name": "Standard width (HD-BNC)",
+    "width": 2,
+    "cardsPerModule": 1,
+    "cardOffset": 0,
+    "default": false,
+    "included": false,
+    "layout": {
+     "cols": 2
+    },
+    "notes": "Cobalt: the card goes in an odd-numbered frame slot.",
+    "portGroups": [
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI In 1"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI In 3"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI In 5"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI In 6"
+     },
+     {
+      "face": "rear",
+      "dir": "io",
+      "type": "SFP",
+      "connector": "SFP",
+      "count": 2,
+      "prefix": "SFP"
+     },
+     {
+      "face": "rear",
+      "dir": "io",
+      "type": "AES/EBU",
+      "connector": "HD-BNC",
+      "count": 8,
+      "prefix": "AES I/O"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 4,
+      "prefix": "SDI Out"
+     }
+    ]
+   },
+   {
+    "partNumber": "RM20-9905-Q-HDBNC",
+    "name": "Standard width (HD-BNC)",
+    "width": 2,
+    "cardsPerModule": 1,
+    "cardOffset": 0,
+    "default": false,
+    "included": false,
+    "layout": {
+     "cols": 2
+    },
+    "notes": "Cobalt: the card goes in an odd-numbered frame slot.",
+    "portGroups": [
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI In 1"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI In 2"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI In 5"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI In 6"
+     },
+     {
+      "face": "rear",
+      "dir": "io",
+      "type": "SFP",
+      "connector": "SFP28",
+      "count": 2,
+      "prefix": "SFP28"
+     }
+    ]
+   },
+   {
+    "partNumber": "RM20-9905-R-HDBNC",
+    "name": "Standard width (HD-BNC)",
+    "width": 2,
+    "cardsPerModule": 1,
+    "cardOffset": 0,
+    "default": false,
+    "included": false,
+    "layout": {
+     "cols": 2
+    },
+    "notes": "Cobalt: the card goes in an odd-numbered frame slot.",
+    "portGroups": [
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 4,
+      "prefix": "SDI Out"
+     },
+     {
+      "face": "rear",
+      "dir": "io",
+      "type": "SFP",
+      "connector": "SFP28",
+      "count": 2,
+      "prefix": "SFP28"
+     }
+    ]
+   },
+   {
+    "partNumber": "RM20-9905-S-HDBNC",
+    "name": "Standard width (HD-BNC)",
+    "width": 2,
+    "cardsPerModule": 1,
+    "cardOffset": 0,
+    "default": false,
+    "included": false,
+    "layout": {
+     "cols": 2
+    },
+    "notes": "Cobalt: the card goes in an odd-numbered frame slot.",
+    "portGroups": [
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI In 1"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI In 5"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 2"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 4"
+     },
+     {
+      "face": "rear",
+      "dir": "io",
+      "type": "SFP",
+      "connector": "SFP28",
+      "count": 2,
+      "prefix": "SFP28"
+     }
+    ]
    }
   ]
  },
@@ -504,10 +1438,10 @@
   "ru": 0,
   "widthCols": 0,
   "fullDepth": false,
-  "verified": false,
+  "verified": true,
   "source": "Cobalt Digital 2024 product brief",
   "productUrl": "https://www.cobaltdigital.com/",
-  "notes": "Four inputs to 16 outputs through a x4 output crosspoint. Optional fibre I/O. 2x16 and 1x16 versions also made. Check: rear module part number and connector counts (from the product brief).",
+  "notes": "Four inputs to 16 outputs through a x4 output crosspoint. Optional fibre I/O. 2x16 and 1x16 versions also made. Check: rear module part number and connector counts (from the product brief). Rear modules from Cobalt's product page, connectors named as printed on each module.",
   "portGroups": [],
   "card": {
    "fits": [
@@ -517,39 +1451,362 @@
   },
   "rearModules": [
    {
-    "partNumber": "RM20-9915DA-A",
-    "name": "Standard width",
+    "partNumber": "RM20-9915-A-HDBNC",
+    "name": "Standard width (HD-BNC)",
     "width": 2,
     "cardsPerModule": 1,
-    "cardOffset": 0,
+    "cardOffset": 1,
     "default": true,
+    "included": false,
+    "layout": {
+     "cols": 2
+    },
+    "notes": "Cobalt: the card goes in an even-numbered frame slot.",
     "portGroups": [
      {
       "face": "rear",
       "dir": "in",
       "type": "12G-SDI",
       "connector": "HD-BNC",
-      "count": 4,
-      "prefix": "SDI In"
+      "count": 1,
+      "prefix": "SDI In A"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "12G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI In B"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "12G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI In C"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "12G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI In D"
      },
      {
       "face": "rear",
       "dir": "out",
       "type": "12G-SDI",
       "connector": "HD-BNC",
-      "count": 16,
-      "prefix": "SDI Out"
+      "count": 1,
+      "prefix": "SDI Out 1-1"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "12G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 1-2"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "12G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 1-3"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "12G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 1-4"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "12G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 2-1"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "12G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 2-2"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "12G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 2-3"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "12G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 2-4"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "12G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 3-1"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "12G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 3-2"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "12G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 3-3"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "12G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 3-4"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "12G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 4-1"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "12G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 4-2"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "12G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 4-3"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "12G-SDI",
+      "connector": "HD-BNC",
+      "count": 1,
+      "prefix": "SDI Out 4-4"
      },
      {
       "face": "rear",
       "dir": "io",
-      "type": "Ethernet",
-      "connector": "RJ45",
-      "count": 1,
-      "prefix": "Ethernet"
+      "type": "SFP",
+      "connector": "SFP",
+      "count": 2,
+      "prefix": "SFP"
      }
-    ],
-    "included": false
+    ]
+   },
+   {
+    "partNumber": "RM20-9915-B",
+    "name": "Double width",
+    "width": 4,
+    "cardsPerModule": 1,
+    "cardOffset": 2,
+    "default": false,
+    "included": false,
+    "layout": {
+     "cols": 4
+    },
+    "notes": "Cobalt: the card goes in an odd-numbered frame slot (the third of the four slots the module covers).",
+    "portGroups": [
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "12G-SDI",
+      "connector": "BNC",
+      "count": 1,
+      "prefix": "SDI In A"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "12G-SDI",
+      "connector": "BNC",
+      "count": 1,
+      "prefix": "SDI In B"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "12G-SDI",
+      "connector": "BNC",
+      "count": 1,
+      "prefix": "SDI In C"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "12G-SDI",
+      "connector": "BNC",
+      "count": 1,
+      "prefix": "SDI In D"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "12G-SDI",
+      "connector": "BNC",
+      "count": 1,
+      "prefix": "SDI Out 1-1"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "12G-SDI",
+      "connector": "BNC",
+      "count": 1,
+      "prefix": "SDI Out 1-2"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "12G-SDI",
+      "connector": "BNC",
+      "count": 1,
+      "prefix": "SDI Out 1-3"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "12G-SDI",
+      "connector": "BNC",
+      "count": 1,
+      "prefix": "SDI Out 1-4"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "12G-SDI",
+      "connector": "BNC",
+      "count": 1,
+      "prefix": "SDI Out 2-1"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "12G-SDI",
+      "connector": "BNC",
+      "count": 1,
+      "prefix": "SDI Out 2-2"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "12G-SDI",
+      "connector": "BNC",
+      "count": 1,
+      "prefix": "SDI Out 2-3"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "12G-SDI",
+      "connector": "BNC",
+      "count": 1,
+      "prefix": "SDI Out 2-4"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "12G-SDI",
+      "connector": "BNC",
+      "count": 1,
+      "prefix": "SDI Out 3-1"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "12G-SDI",
+      "connector": "BNC",
+      "count": 1,
+      "prefix": "SDI Out 3-2"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "12G-SDI",
+      "connector": "BNC",
+      "count": 1,
+      "prefix": "SDI Out 3-3"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "12G-SDI",
+      "connector": "BNC",
+      "count": 1,
+      "prefix": "SDI Out 3-4"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "12G-SDI",
+      "connector": "BNC",
+      "count": 1,
+      "prefix": "SDI Out 4-1"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "12G-SDI",
+      "connector": "BNC",
+      "count": 1,
+      "prefix": "SDI Out 4-2"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "12G-SDI",
+      "connector": "BNC",
+      "count": 1,
+      "prefix": "SDI Out 4-3"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "12G-SDI",
+      "connector": "BNC",
+      "count": 1,
+      "prefix": "SDI Out 4-4"
+     }
+    ]
    }
   ]
  },
@@ -756,10 +2013,10 @@
   "ru": 0,
   "widthCols": 0,
   "fullDepth": false,
-  "verified": false,
+  "verified": true,
   "source": "Cobalt Digital 2024 product brief",
   "productUrl": "https://www.cobaltdigital.com/",
-  "notes": "Four channels with frame sync. 9926-2HtoS is the dual 12G version. Check: rear module part number and connector counts (from the product brief).",
+  "notes": "Four channels with frame sync. 9926-2HtoS is the dual 12G version. Check: rear module part number and connector counts (from the product brief). Rear modules from Cobalt's product page, connectors named as printed on each module.",
   "portGroups": [],
   "card": {
    "fits": [
@@ -769,12 +2026,56 @@
   },
   "rearModules": [
    {
-    "partNumber": "RM20-9926-B",
-    "name": "Double width",
-    "width": 4,
+    "partNumber": "RM20-9926-4HtoS-B-HDBNC",
+    "name": "Standard width (HD-BNC)",
+    "width": 2,
     "cardsPerModule": 1,
-    "cardOffset": 1,
+    "cardOffset": 0,
     "default": true,
+    "included": false,
+    "layout": {
+     "cols": 2
+    },
+    "notes": "Cobalt: the card goes in an odd-numbered frame slot. Discontinued by Cobalt.",
+    "portGroups": [
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "HDMI",
+      "connector": "HDMI",
+      "count": 1,
+      "prefix": "HDMI In A"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "HDMI",
+      "connector": "HDMI",
+      "count": 1,
+      "prefix": "HDMI In B"
+     },
+     {
+      "face": "rear",
+      "dir": "out",
+      "type": "3G-SDI",
+      "connector": "HD-BNC",
+      "count": 4,
+      "prefix": "SDI Out"
+     }
+    ]
+   },
+   {
+    "partNumber": "RM20-9926-4HtoS-C-HDBNC",
+    "name": "Standard width (HD-BNC)",
+    "width": 2,
+    "cardsPerModule": 1,
+    "cardOffset": 0,
+    "default": false,
+    "included": false,
+    "layout": {
+     "cols": 2
+    },
+    "notes": "Cobalt: the card goes in an odd-numbered frame slot.",
     "portGroups": [
      {
       "face": "rear",
@@ -791,17 +2092,8 @@
       "connector": "HD-BNC",
       "count": 4,
       "prefix": "SDI Out"
-     },
-     {
-      "face": "rear",
-      "dir": "io",
-      "type": "Ethernet",
-      "connector": "RJ45",
-      "count": 1,
-      "prefix": "Ethernet"
      }
-    ],
-    "included": false
+    ]
    }
   ]
  },
