@@ -248,7 +248,7 @@
   "verified": false,
   "source": "EVS Synapse catalogue (January 2026)",
   "productUrl": "https://evs.com/sites/default/files/2026-03/Synapse%20Catalog%20-%20January%202026.pdf",
-  "notes": "1 in, 8 reclocked outs, ASI/DVB compatible. SDR108 is the SD-only version with the same panels. Synapse cards are all one slot wide, with a separate back panel. Check: back panel connector types (BNC assumed; high-density panels may differ).",
+  "notes": "1 in, 8 reclocked outs, ASI/DVB compatible. SDR108 is the SD-only version with the same panels. Synapse cards are all one slot wide, with a separate back panel. Back panel connectors checked against the drawings in EVS's Synapse catalogue (January 2026).",
   "portGroups": [],
   "card": {
    "fits": [
@@ -362,7 +362,7 @@
   "verified": false,
   "source": "EVS Synapse catalogue (January 2026)",
   "productUrl": "https://evs.com/sites/default/files/2026-03/Synapse%20Catalog%20-%20January%202026.pdf",
-  "notes": "2 in, 16 outs (as 2 x 1x8 or 1x16 with failover). BPH42/BHX42 BNC panels and BPH38T/BPH39R SFP panels have fewer outputs: add them in the catalogue editor if you use them. Check: DIN connectors assumed for 18 connectors in one slot; GPI connector. Synapse cards are all one slot wide, with a separate back panel. Check: back panel connector types (BNC assumed; high-density panels may differ).",
+  "notes": "2 in, 16 outs (as 2 x 1x8 or 1x16 with failover). BPH42/BHX42 BNC panels and BPH38T/BPH39R SFP panels have fewer outputs: add them in the catalogue editor if you use them. Out 1A-8A = SDI Out 1-8, Out 1B-8B = SDI Out 9-16. Synapse cards are all one slot wide, with a separate back panel. Back panel connectors checked against the drawings in EVS's Synapse catalogue (January 2026).",
   "portGroups": [],
   "card": {
    "fits": [
@@ -462,7 +462,7 @@
   "verified": false,
   "source": "EVS Synapse catalogue (January 2026)",
   "productUrl": "https://evs.com/sites/default/files/2026-03/Synapse%20Catalog%20-%20January%202026.pdf",
-  "notes": "Four 1x4 DAs, or quad-link 4K. BPH48T/BPH48R add SFPs. Check: DIN connectors assumed. Synapse cards are all one slot wide, with a separate back panel. Check: back panel connector types (BNC assumed; high-density panels may differ).",
+  "notes": "Four 1x4 DAs, or quad-link 4K. BPH48T/BPH48R add SFPs. Inputs A-D = SDI In 1-4; outputs A1-A4 = SDI Out 1-4, B = 5-8, C = 9-12, D = 13-16. Synapse cards are all one slot wide, with a separate back panel. Back panel connectors checked against the drawings in EVS's Synapse catalogue (January 2026).",
   "portGroups": [],
   "card": {
    "fits": [
@@ -562,7 +562,7 @@
   "verified": false,
   "source": "EVS Synapse catalogue (January 2026)",
   "productUrl": "https://evs.com/sites/default/files/2026-03/Synapse%20Catalog%20-%20January%202026.pdf",
-  "notes": "UHD/FHD/HD/SD single-wire 12G DA with 8 reclocked outs. Check: input count and back panel part number. Synapse cards are all one slot wide, with a separate back panel. Check: back panel connector types (BNC assumed; high-density panels may differ).",
+  "notes": "UHD/FHD/HD/SD single-wire 12G DA with 8 reclocked outs. Back panel BPU03. Synapse cards are all one slot wide, with a separate back panel. Back panel connectors checked against the drawings in EVS's Synapse catalogue (January 2026).",
   "portGroups": [],
   "card": {
    "fits": [
@@ -572,7 +572,7 @@
   },
   "rearModules": [
    {
-    "partNumber": "UDR108 back panel",
+    "partNumber": "BPU03",
     "name": "Back panel",
     "width": 1,
     "cardsPerModule": 1,
@@ -616,7 +616,7 @@
   "verified": false,
   "source": "EVS Synapse catalogue (January 2026)",
   "productUrl": "https://evs.com/sites/default/files/2026-03/Synapse%20Catalog%20-%20January%202026.pdf",
-  "notes": "Black burst / tri-level reference DA with 9 outputs. Check: input on the panel. Synapse cards are all one slot wide, with a separate back panel. Check: back panel connector types (BNC assumed; high-density panels may differ).",
+  "notes": "Black burst / tri-level reference DA with 9 outputs. Check: EVS's drawing of BPL01 shows only the 9 outputs (the card takes its reference from the frame), so Ref In may not be a real connector. Synapse cards are all one slot wide, with a separate back panel. Back panel connectors checked against the drawings in EVS's Synapse catalogue (January 2026).",
   "portGroups": [],
   "card": {
    "fits": [
@@ -670,7 +670,7 @@
   "verified": false,
   "source": "EVS Synapse catalogue (January 2026)",
   "productUrl": "https://evs.com/sites/default/files/2026-03/Synapse%20Catalog%20-%20January%202026.pdf",
-  "notes": "AES/EBU DA, 1 in, 8 outs. BPX01 adds relay bypass. Check: BPL05D connector type. Synapse cards are all one slot wide, with a separate back panel. Check: back panel connector types (BNC assumed; high-density panels may differ).",
+  "notes": "AES/EBU DA, 1 in, 8 outs. BPX01 adds relay bypass. BPL05D: the input on the upper D-sub, the 8 outputs on the lower D-sub (assumed from the drawing). Synapse cards are all one slot wide, with a separate back panel. Back panel connectors checked against the drawings in EVS's Synapse catalogue (January 2026).",
   "portGroups": [],
   "card": {
    "fits": [
@@ -754,7 +754,7 @@
   "verified": false,
   "source": "EVS Synapse catalogue (January 2026)",
   "productUrl": "https://evs.com/sites/default/files/2026-03/Synapse%20Catalog%20-%20January%202026.pdf",
-  "notes": "Word clock DA, 1 in, 8 outs. DWC18 also generates video-locked word clock. Synapse cards are all one slot wide, with a separate back panel. Check: back panel connector types (BNC assumed; high-density panels may differ).",
+  "notes": "Word clock DA, 1 in, 8 outs. DWC18 also generates video-locked word clock. Synapse cards are all one slot wide, with a separate back panel. Back panel connectors checked against the drawings in EVS's Synapse catalogue (January 2026).",
   "portGroups": [],
   "card": {
    "fits": [
@@ -808,7 +808,7 @@
   "verified": false,
   "source": "EVS Synapse catalogue (January 2026)",
   "productUrl": "https://evs.com/sites/default/files/2026-03/Synapse%20Catalog%20-%20January%202026.pdf",
-  "notes": "Two channels of 1x8 analog audio distribution. Check: connector type (BPL06M is a variant). Synapse cards are all one slot wide, with a separate back panel. Check: back panel connector types (BNC assumed; high-density panels may differ).",
+  "notes": "Two channels of 1x8 analog audio distribution. BPL06 has three D-subs: inputs and passive loops on the top one, outputs A1-4 and B1-4 on the middle one, A5-8 and B5-8 on the bottom one (Audio Out 1-8 = A, 9-16 = B). BPL06M is a variant. Synapse cards are all one slot wide, with a separate back panel. Back panel connectors checked against the drawings in EVS's Synapse catalogue (January 2026).",
   "portGroups": [],
   "card": {
    "fits": [
@@ -829,7 +829,7 @@
       "face": "rear",
       "dir": "in",
       "type": "Analog audio",
-      "connector": "Terminal block",
+      "connector": "D-sub",
       "count": 2,
       "prefix": "Audio In"
      },
@@ -837,7 +837,7 @@
       "face": "rear",
       "dir": "out",
       "type": "Analog audio",
-      "connector": "Terminal block",
+      "connector": "D-sub",
       "count": 16,
       "prefix": "Audio Out"
      }
@@ -862,7 +862,7 @@
   "verified": false,
   "source": "EVS Synapse catalogue (January 2026)",
   "productUrl": "https://evs.com/sites/default/files/2026-03/Synapse%20Catalog%20-%20January%202026.pdf",
-  "notes": "Audio embedder: 1 SDI in, 2 SDI out. Audio counts are read as channels, so AES ports = channel pairs. Other models in the range: 400/440 (analog), 800/840/880 (AES), 500-990 enhanced with 2 SDI in. Check: audio port counts and GPI connector. Synapse cards are all one slot wide, with a separate back panel. Check: back panel connector types (BNC assumed; high-density panels may differ).",
+  "notes": "Audio embedder: 1 SDI in, 2 SDI out. Audio counts are read as channels, so AES ports = channel pairs. Other models in the range: 400/440 (analog), 800/840/880 (AES), 500-990 enhanced with 2 SDI in. GPI is the RJ45 on the back panel. Check: audio port counts. Synapse cards are all one slot wide, with a separate back panel. Back panel connectors checked against the drawings in EVS's Synapse catalogue (January 2026).",
   "portGroups": [],
   "card": {
    "fits": [
@@ -907,7 +907,7 @@
       "face": "rear",
       "dir": "io",
       "type": "GPI",
-      "connector": "D-sub",
+      "connector": "RJ45",
       "count": 1,
       "prefix": "GPI"
      }
@@ -953,7 +953,7 @@
       "face": "rear",
       "dir": "io",
       "type": "GPI",
-      "connector": "D-sub",
+      "connector": "RJ45",
       "count": 1,
       "prefix": "GPI"
      }
@@ -999,7 +999,7 @@
       "face": "rear",
       "dir": "io",
       "type": "GPI",
-      "connector": "D-sub",
+      "connector": "RJ45",
       "count": 1,
       "prefix": "GPI"
      }
@@ -1024,7 +1024,7 @@
   "verified": false,
   "source": "EVS Synapse catalogue (January 2026)",
   "productUrl": "https://evs.com/sites/default/files/2026-03/Synapse%20Catalog%20-%20January%202026.pdf",
-  "notes": "Audio embedder: 1 SDI in, 2 SDI out. Audio counts are read as channels, so AES ports = channel pairs. Other models in the range: 400/440 (analog), 800/840/880 (AES), 500-990 enhanced with 2 SDI in. Check: audio port counts and GPI connector. Synapse cards are all one slot wide, with a separate back panel. Check: back panel connector types (BNC assumed; high-density panels may differ).",
+  "notes": "Audio embedder: 1 SDI in, 2 SDI out. Audio counts are read as channels, so AES ports = channel pairs. Other models in the range: 400/440 (analog), 800/840/880 (AES), 500-990 enhanced with 2 SDI in. GPI is the RJ45 on the back panel. Check: audio port counts. Synapse cards are all one slot wide, with a separate back panel. Back panel connectors checked against the drawings in EVS's Synapse catalogue (January 2026).",
   "portGroups": [],
   "card": {
    "fits": [
@@ -1069,7 +1069,7 @@
       "face": "rear",
       "dir": "io",
       "type": "GPI",
-      "connector": "D-sub",
+      "connector": "RJ45",
       "count": 1,
       "prefix": "GPI"
      }
@@ -1115,7 +1115,7 @@
       "face": "rear",
       "dir": "io",
       "type": "GPI",
-      "connector": "D-sub",
+      "connector": "RJ45",
       "count": 1,
       "prefix": "GPI"
      }
@@ -1161,7 +1161,7 @@
       "face": "rear",
       "dir": "io",
       "type": "GPI",
-      "connector": "D-sub",
+      "connector": "RJ45",
       "count": 1,
       "prefix": "GPI"
      }
@@ -1186,7 +1186,7 @@
   "verified": false,
   "source": "EVS Synapse catalogue (January 2026)",
   "productUrl": "https://evs.com/sites/default/files/2026-03/Synapse%20Catalog%20-%20January%202026.pdf",
-  "notes": "Audio embedder: 1 SDI in, 2 SDI out. Audio counts are read as channels, so AES ports = channel pairs. Other models in the range: 400/440 (analog), 800/840/880 (AES), 500-990 enhanced with 2 SDI in. Check: audio port counts and GPI connector. Synapse cards are all one slot wide, with a separate back panel. Check: back panel connector types (BNC assumed; high-density panels may differ).",
+  "notes": "Audio embedder: 1 SDI in, 2 SDI out. Audio counts are read as channels, so AES ports = channel pairs. Other models in the range: 400/440 (analog), 800/840/880 (AES), 500-990 enhanced with 2 SDI in. GPI is the RJ45 on the back panel. Check: audio port counts. Synapse cards are all one slot wide, with a separate back panel. Back panel connectors checked against the drawings in EVS's Synapse catalogue (January 2026).",
   "portGroups": [],
   "card": {
    "fits": [
@@ -1223,7 +1223,7 @@
       "face": "rear",
       "dir": "in",
       "type": "Analog audio",
-      "connector": "D-sub",
+      "connector": "BNC",
       "count": 8,
       "prefix": "Audio In"
      },
@@ -1231,7 +1231,7 @@
       "face": "rear",
       "dir": "io",
       "type": "GPI",
-      "connector": "D-sub",
+      "connector": "RJ45",
       "count": 1,
       "prefix": "GPI"
      }
@@ -1277,7 +1277,7 @@
       "face": "rear",
       "dir": "io",
       "type": "GPI",
-      "connector": "D-sub",
+      "connector": "RJ45",
       "count": 1,
       "prefix": "GPI"
      }
@@ -1323,7 +1323,7 @@
       "face": "rear",
       "dir": "io",
       "type": "GPI",
-      "connector": "D-sub",
+      "connector": "RJ45",
       "count": 1,
       "prefix": "GPI"
      }
@@ -1348,7 +1348,7 @@
   "verified": false,
   "source": "EVS Synapse catalogue (January 2026)",
   "productUrl": "https://evs.com/sites/default/files/2026-03/Synapse%20Catalog%20-%20January%202026.pdf",
-  "notes": "Audio embedder: 2 SDI in, 2 SDI out. Audio counts are read as channels, so AES ports = channel pairs. Other models in the range: 400/440 (analog), 800/840/880 (AES), 500-990 enhanced with 2 SDI in. Check: audio port counts and GPI connector. Synapse cards are all one slot wide, with a separate back panel. Check: back panel connector types (BNC assumed; high-density panels may differ).",
+  "notes": "Audio embedder: 2 SDI in, 2 SDI out. Audio counts are read as channels, so AES ports = channel pairs. Other models in the range: 400/440 (analog), 800/840/880 (AES), 500-990 enhanced with 2 SDI in. GPI is the RJ45 on the back panel. Check: audio port counts. Synapse cards are all one slot wide, with a separate back panel. Back panel connectors checked against the drawings in EVS's Synapse catalogue (January 2026).",
   "portGroups": [],
   "card": {
    "fits": [
@@ -1393,7 +1393,7 @@
       "face": "rear",
       "dir": "io",
       "type": "GPI",
-      "connector": "D-sub",
+      "connector": "RJ45",
       "count": 1,
       "prefix": "GPI"
      }
@@ -1439,7 +1439,7 @@
       "face": "rear",
       "dir": "io",
       "type": "GPI",
-      "connector": "D-sub",
+      "connector": "RJ45",
       "count": 1,
       "prefix": "GPI"
      }
@@ -1485,7 +1485,7 @@
       "face": "rear",
       "dir": "io",
       "type": "GPI",
-      "connector": "D-sub",
+      "connector": "RJ45",
       "count": 1,
       "prefix": "GPI"
      }
@@ -1510,7 +1510,7 @@
   "verified": false,
   "source": "EVS Synapse catalogue (January 2026)",
   "productUrl": "https://evs.com/sites/default/files/2026-03/Synapse%20Catalog%20-%20January%202026.pdf",
-  "notes": "Audio de-embedder: 1 SDI in, 2 SDI out. Audio counts are read as channels, so AES ports = channel pairs. Other models in the range: 400/440 (analog), 800/840/880 (AES), 500-990 enhanced with 2 SDI in. Check: audio port counts and GPI connector. Synapse cards are all one slot wide, with a separate back panel. Check: back panel connector types (BNC assumed; high-density panels may differ).",
+  "notes": "Audio de-embedder: 1 SDI in, 2 SDI out. Audio counts are read as channels, so AES ports = channel pairs. Other models in the range: 400/440 (analog), 800/840/880 (AES), 500-990 enhanced with 2 SDI in. GPI is the RJ45 on the back panel. Check: audio port counts. Synapse cards are all one slot wide, with a separate back panel. Back panel connectors checked against the drawings in EVS's Synapse catalogue (January 2026).",
   "portGroups": [],
   "card": {
    "fits": [
@@ -1555,7 +1555,7 @@
       "face": "rear",
       "dir": "io",
       "type": "GPI",
-      "connector": "D-sub",
+      "connector": "RJ45",
       "count": 1,
       "prefix": "GPI"
      }
@@ -1601,7 +1601,7 @@
       "face": "rear",
       "dir": "io",
       "type": "GPI",
-      "connector": "D-sub",
+      "connector": "RJ45",
       "count": 1,
       "prefix": "GPI"
      }
@@ -1647,7 +1647,7 @@
       "face": "rear",
       "dir": "io",
       "type": "GPI",
-      "connector": "D-sub",
+      "connector": "RJ45",
       "count": 1,
       "prefix": "GPI"
      }
@@ -1672,7 +1672,7 @@
   "verified": false,
   "source": "EVS Synapse catalogue (January 2026)",
   "productUrl": "https://evs.com/sites/default/files/2026-03/Synapse%20Catalog%20-%20January%202026.pdf",
-  "notes": "Audio de-embedder: 1 SDI in, 2 SDI out. Audio counts are read as channels, so AES ports = channel pairs. Other models in the range: 400/440 (analog), 800/840/880 (AES), 500-990 enhanced with 2 SDI in. Check: audio port counts and GPI connector. Synapse cards are all one slot wide, with a separate back panel. Check: back panel connector types (BNC assumed; high-density panels may differ).",
+  "notes": "Audio de-embedder: 1 SDI in, 2 SDI out. Audio counts are read as channels, so AES ports = channel pairs. Other models in the range: 400/440 (analog), 800/840/880 (AES), 500-990 enhanced with 2 SDI in. GPI is the RJ45 on the back panel. Check: audio port counts. Synapse cards are all one slot wide, with a separate back panel. Back panel connectors checked against the drawings in EVS's Synapse catalogue (January 2026).",
   "portGroups": [],
   "card": {
    "fits": [
@@ -1717,7 +1717,7 @@
       "face": "rear",
       "dir": "io",
       "type": "GPI",
-      "connector": "D-sub",
+      "connector": "RJ45",
       "count": 1,
       "prefix": "GPI"
      }
@@ -1763,7 +1763,7 @@
       "face": "rear",
       "dir": "io",
       "type": "GPI",
-      "connector": "D-sub",
+      "connector": "RJ45",
       "count": 1,
       "prefix": "GPI"
      }
@@ -1809,7 +1809,7 @@
       "face": "rear",
       "dir": "io",
       "type": "GPI",
-      "connector": "D-sub",
+      "connector": "RJ45",
       "count": 1,
       "prefix": "GPI"
      }
@@ -1834,7 +1834,7 @@
   "verified": false,
   "source": "EVS Synapse catalogue (January 2026)",
   "productUrl": "https://evs.com/sites/default/files/2026-03/Synapse%20Catalog%20-%20January%202026.pdf",
-  "notes": "Audio de-embedder: 1 SDI in, 2 SDI out. Audio counts are read as channels, so AES ports = channel pairs. Other models in the range: 400/440 (analog), 800/840/880 (AES), 500-990 enhanced with 2 SDI in. Check: audio port counts and GPI connector. Synapse cards are all one slot wide, with a separate back panel. Check: back panel connector types (BNC assumed; high-density panels may differ).",
+  "notes": "Audio de-embedder: 1 SDI in, 2 SDI out. Audio counts are read as channels, so AES ports = channel pairs. Other models in the range: 400/440 (analog), 800/840/880 (AES), 500-990 enhanced with 2 SDI in. GPI is the RJ45 on the back panel. Check: audio port counts. Synapse cards are all one slot wide, with a separate back panel. Back panel connectors checked against the drawings in EVS's Synapse catalogue (January 2026).",
   "portGroups": [],
   "card": {
    "fits": [
@@ -1871,7 +1871,7 @@
       "face": "rear",
       "dir": "out",
       "type": "Analog audio",
-      "connector": "D-sub",
+      "connector": "BNC",
       "count": 8,
       "prefix": "Audio Out"
      },
@@ -1879,7 +1879,7 @@
       "face": "rear",
       "dir": "io",
       "type": "GPI",
-      "connector": "D-sub",
+      "connector": "RJ45",
       "count": 1,
       "prefix": "GPI"
      }
@@ -1925,7 +1925,7 @@
       "face": "rear",
       "dir": "io",
       "type": "GPI",
-      "connector": "D-sub",
+      "connector": "RJ45",
       "count": 1,
       "prefix": "GPI"
      }
@@ -1971,7 +1971,7 @@
       "face": "rear",
       "dir": "io",
       "type": "GPI",
-      "connector": "D-sub",
+      "connector": "RJ45",
       "count": 1,
       "prefix": "GPI"
      }
@@ -1996,7 +1996,7 @@
   "verified": false,
   "source": "EVS Synapse catalogue (January 2026)",
   "productUrl": "https://evs.com/sites/default/files/2026-03/Synapse%20Catalog%20-%20January%202026.pdf",
-  "notes": "Audio de-embedder: 2 SDI in, 2 SDI out. Audio counts are read as channels, so AES ports = channel pairs. Other models in the range: 400/440 (analog), 800/840/880 (AES), 500-990 enhanced with 2 SDI in. Check: audio port counts and GPI connector. Synapse cards are all one slot wide, with a separate back panel. Check: back panel connector types (BNC assumed; high-density panels may differ).",
+  "notes": "Audio de-embedder: 2 SDI in, 2 SDI out. Audio counts are read as channels, so AES ports = channel pairs. Other models in the range: 400/440 (analog), 800/840/880 (AES), 500-990 enhanced with 2 SDI in. GPI is the RJ45 on the back panel. Check: audio port counts. Synapse cards are all one slot wide, with a separate back panel. Back panel connectors checked against the drawings in EVS's Synapse catalogue (January 2026).",
   "portGroups": [],
   "card": {
    "fits": [
@@ -2041,7 +2041,7 @@
       "face": "rear",
       "dir": "io",
       "type": "GPI",
-      "connector": "D-sub",
+      "connector": "RJ45",
       "count": 1,
       "prefix": "GPI"
      }
@@ -2087,7 +2087,7 @@
       "face": "rear",
       "dir": "io",
       "type": "GPI",
-      "connector": "D-sub",
+      "connector": "RJ45",
       "count": 1,
       "prefix": "GPI"
      }
@@ -2133,7 +2133,7 @@
       "face": "rear",
       "dir": "io",
       "type": "GPI",
-      "connector": "D-sub",
+      "connector": "RJ45",
       "count": 1,
       "prefix": "GPI"
      }
@@ -2158,7 +2158,7 @@
   "verified": false,
   "source": "EVS Synapse catalogue (January 2026)",
   "productUrl": "https://evs.com/sites/default/files/2026-03/Synapse%20Catalog%20-%20January%202026.pdf",
-  "notes": "Frame synchroniser with audio de-embed/re-embed: 2 SDI in/out, 4 AES in and 4 AES out. GRF050-GRF950 are the analog/mixed versions. Synapse cards are all one slot wide, with a separate back panel. Check: back panel connector types (BNC assumed; high-density panels may differ).",
+  "notes": "Frame synchroniser with audio de-embed/re-embed: 2 SDI in/out, 4 AES in and 4 AES out. GRF050-GRF950 are the analog/mixed versions. GPI is the GPI and metadata (S2020) input RJ45. Synapse cards are all one slot wide, with a separate back panel. Back panel connectors checked against the drawings in EVS's Synapse catalogue (January 2026).",
   "portGroups": [],
   "card": {
    "fits": [
@@ -2206,6 +2206,14 @@
       "connector": "D-sub",
       "count": 4,
       "prefix": "AES Out"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "GPI",
+      "connector": "RJ45",
+      "count": 1,
+      "prefix": "GPI"
      }
     ],
     "layout": {
@@ -2252,6 +2260,14 @@
       "connector": "D-sub",
       "count": 4,
       "prefix": "AES Out"
+     },
+     {
+      "face": "rear",
+      "dir": "in",
+      "type": "GPI",
+      "connector": "RJ45",
+      "count": 1,
+      "prefix": "GPI"
      }
     ],
     "layout": {
