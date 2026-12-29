@@ -558,7 +558,7 @@ for id, pn, ru, slots, refs, ctl, psu, watts, orient in [
         + ('Check: card orientation and slot numbering (cards assumed flat, two columns, slot 1 bottom-left). ' if orient == 'h' else 'Check: slot numbering direction. ') +
         'Check: rear connector positions (drawing fractions are estimates).',
         'EVS SFR04/08/18 product data sheet; ERC/ERS108/118 data sheet', SYF, verified=False))
-SY_NOTE = 'Synapse cards are all one slot wide, with a separate back panel. Check: back panel connector types (BNC assumed; high-density panels may differ).'
+SY_NOTE = "Synapse cards are all one slot wide, with a separate back panel. Back panel connectors checked against the drawings in EVS's Synapse catalogue (January 2026)."
 def syn(id, pn, name, fam, rms, notes):
     SY.append(card('evs', 'syn-' + id, 'EVS', pn, name, fam, ['Synapse'], rms, notes + ' ' + SY_NOTE, 'EVS Synapse catalogue (January 2026)', SYC, verified=False))
 syn('gdr108', 'GDR108', 'GDR108 3G/HD/SD reclocking DA 1x8', 'Synapse distribution',
@@ -570,28 +570,29 @@ syn('gdr216', 'GDR216', 'GDR216 dual-input 3G reclocking DA, 16 outs', 'Synapse 
     [rm('BPH37', 'Back panel', 1, [R('in', '3G-SDI', 'DIN 1.0/2.3', 2, 'SDI In'), R('out', '3G-SDI', 'DIN 1.0/2.3', 16, 'SDI Out'), R('io', 'GPI', 'RJ45', 1, 'GPI')], default=True, cols=2),
      rm('BHX37', 'Back panel with relay bypass', 1, [R('in', '3G-SDI', 'DIN 1.0/2.3', 2, 'SDI In'), R('out', '3G-SDI', 'DIN 1.0/2.3', 16, 'SDI Out'), R('io', 'GPI', 'RJ45', 1, 'GPI')], cols=2)],
     '2 in, 16 outs (as 2 x 1x8 or 1x16 with failover). BPH42/BHX42 BNC panels and BPH38T/BPH39R SFP panels have fewer outputs: add them in the catalogue editor if you use them. '
-    'Check: DIN connectors assumed for 18 connectors in one slot; GPI connector.')
+    'Out 1A-8A = SDI Out 1-8, Out 1B-8B = SDI Out 9-16.')
 syn('gdr416', 'GDR416', 'GDR416 4K/3G quad reclocking DA', 'Synapse distribution',
     [rm('BPH43', 'Back panel', 1, [R('in', '3G-SDI', 'DIN 1.0/2.3', 4, 'SDI In'), R('out', '3G-SDI', 'DIN 1.0/2.3', 16, 'SDI Out'), R('io', 'GPI', 'RJ45', 1, 'GPI')], default=True, cols=2),
      rm('BHX43', 'Back panel with relay bypass', 1, [R('in', '3G-SDI', 'DIN 1.0/2.3', 4, 'SDI In'), R('out', '3G-SDI', 'DIN 1.0/2.3', 16, 'SDI Out'), R('io', 'GPI', 'RJ45', 1, 'GPI')], cols=2)],
-    'Four 1x4 DAs, or quad-link 4K. BPH48T/BPH48R add SFPs. Check: DIN connectors assumed.')
+    'Four 1x4 DAs, or quad-link 4K. BPH48T/BPH48R add SFPs. Inputs A-D = SDI In 1-4; outputs A1-A4 = SDI Out 1-4, B = 5-8, C = 9-12, D = 13-16.')
 syn('udr108', 'UDR108', 'UDR108 12G UHD reclocking DA 1x8', 'Synapse distribution',
-    [rm('UDR108 back panel', 'Back panel', 1, [R('in', '12G-SDI', 'BNC', 1, 'SDI In'), R('out', '12G-SDI', 'BNC', 8, 'SDI Out')], default=True, cols=1)],
-    'UHD/FHD/HD/SD single-wire 12G DA with 8 reclocked outs. Check: input count and back panel part number.')
+    [rm('BPU03', 'Back panel', 1, [R('in', '12G-SDI', 'BNC', 1, 'SDI In'), R('out', '12G-SDI', 'BNC', 8, 'SDI Out')], default=True, cols=1)],
+    'UHD/FHD/HD/SD single-wire 12G DA with 8 reclocked outs. Back panel BPU03.')
 syn('cdv29', 'CDV29', 'CDV29 reference DA (black burst / tri-level)', 'Synapse distribution',
     [rm('BPL01', 'Back panel', 1, [R('in', 'Reference', 'BNC', 1, 'Ref In'), R('out', 'Reference', 'BNC', 9, 'Ref Out')], default=True, cols=1)],
-    'Black burst / tri-level reference DA with 9 outputs. Check: input on the panel.')
+    "Black burst / tri-level reference DA with 9 outputs. Check: EVS's drawing of BPL01 shows only the 9 outputs (the card takes its reference from the frame), so Ref In may not be a real connector.")
 syn('dad08', 'DAD08', 'DAD08 AES/EBU DA 1x8', 'Synapse audio',
     [rm('BPL01', 'Back panel, 75 ohm', 1, [R('in', 'AES/EBU', 'BNC', 1, 'AES In'), R('out', 'AES/EBU', 'BNC', 8, 'AES Out')], default=True, cols=1),
      rm('BPL05D', 'Back panel, 110 ohm balanced', 1, [R('in', 'AES/EBU', 'D-sub', 1, 'AES In'), R('out', 'AES/EBU', 'D-sub', 8, 'AES Out')], cols=1)],
-    'AES/EBU DA, 1 in, 8 outs. BPX01 adds relay bypass. Check: BPL05D connector type.')
+    'AES/EBU DA, 1 in, 8 outs. BPX01 adds relay bypass. BPL05D: the input on the upper D-sub, the 8 outputs on the lower D-sub (assumed from the drawing).')
 syn('dwc08', 'DWC08', 'DWC08 word clock DA 1x8', 'Synapse distribution',
     [rm('BPL01', 'Back panel', 1, [R('in', 'Word clock', 'BNC', 1, 'WC In'), R('out', 'Word clock', 'BNC', 8, 'WC Out')], default=True, cols=1)],
     'Word clock DA, 1 in, 8 outs. DWC18 also generates video-locked word clock.')
 syn('aad08', 'AAD08', 'AAD08 dual 1x8 analog audio DA', 'Synapse audio',
-    [rm('BPL06', 'Back panel', 1, [R('in', 'Analog audio', 'Terminal block', 2, 'Audio In'), R('out', 'Analog audio', 'Terminal block', 16, 'Audio Out')], default=True, cols=2)],
-    'Two channels of 1x8 analog audio distribution. Check: connector type (BPL06M is a variant).')
-EMB = lambda sdi_in, aud: [R('in', '3G-SDI', 'BNC', sdi_in, 'SDI In'), R('out', '3G-SDI', 'BNC', 2, 'SDI Out')] + aud + [R('io', 'GPI', 'D-sub', 1, 'GPI')]
+    [rm('BPL06', 'Back panel', 1, [R('in', 'Analog audio', 'D-sub', 2, 'Audio In'), R('out', 'Analog audio', 'D-sub', 16, 'Audio Out')], default=True, cols=2)],
+    'Two channels of 1x8 analog audio distribution. BPL06 has three D-subs: inputs and passive loops on the top one, outputs A1-4 and B1-4 on the middle one, '
+    'A5-8 and B5-8 on the bottom one (Audio Out 1-8 = A, 9-16 = B). BPL06M is a variant.')
+EMB = lambda sdi_in, aud: [R('in', '3G-SDI', 'BNC', sdi_in, 'SDI In'), R('out', '3G-SDI', 'BNC', 2, 'SDI Out')] + aud + [R('io', 'GPI', 'RJ45', 1, 'GPI')]
 for pn, kind, sdi_in, desc, typ, n in [
         ('GEB800', 'embedder', 1, '8 ch AES', 'AES/EBU', 4), ('GEB880', 'embedder', 1, '16 ch AES', 'AES/EBU', 8), ('GEB440', 'embedder', 1, '8 ch analog', 'Analog audio', 8),
         ('GEB990', 'embedder', 2, '16 ch AES, enhanced (TWINS)', 'AES/EBU', 8),
@@ -599,17 +600,17 @@ for pn, kind, sdi_in, desc, typ, n in [
         ('GDB990', 'de-embedder', 2, '16 ch AES, enhanced (TWINS)', 'AES/EBU', 8)]:
     d = 'in' if kind == 'embedder' else 'out'; lab = ('AES ' if typ == 'AES/EBU' else 'Audio ') + ('In' if d == 'in' else 'Out')
     syn(pn.lower(), pn, f'{pn} 3G/HD/SD {desc} {kind}', 'Synapse audio',
-        [rm('BPH18', 'Back panel, unbalanced', 1, EMB(sdi_in, [R(d, typ, 'BNC' if typ == 'AES/EBU' else 'D-sub', n, lab)]), default=True, cols=2),
+        [rm('BPH18', 'Back panel, unbalanced', 1, EMB(sdi_in, [R(d, typ, 'BNC', n, lab)]), default=True, cols=2),
          rm('BPH18D', 'Back panel, balanced (D-sub)', 1, EMB(sdi_in, [R(d, typ, 'D-sub', n, lab)]), cols=2),
          rm('BHX18D', 'Back panel, balanced, relay bypass', 1, EMB(sdi_in, [R(d, typ, 'D-sub', n, lab)]), cols=2)],
         f'Audio {kind}: {sdi_in} SDI in, 2 SDI out. Audio counts are read as channels, so AES ports = channel pairs. '
-        'Other models in the range: 400/440 (analog), 800/840/880 (AES), 500-990 enhanced with 2 SDI in. Check: audio port counts and GPI connector.')
+        'Other models in the range: 400/440 (analog), 800/840/880 (AES), 500-990 enhanced with 2 SDI in. GPI is the RJ45 on the back panel. Check: audio port counts.')
 syn('grf990', 'GRF990', 'GRF990 frame sync with AES re-embedder', 'Synapse audio',
     [rm('BPH18D', 'Back panel, balanced (D-sub)', 1, [R('in', '3G-SDI', 'BNC', 2, 'SDI In'), R('out', '3G-SDI', 'BNC', 2, 'SDI Out'),
-        R('in', 'AES/EBU', 'D-sub', 4, 'AES In'), R('out', 'AES/EBU', 'D-sub', 4, 'AES Out')], default=True, cols=2),
+        R('in', 'AES/EBU', 'D-sub', 4, 'AES In'), R('out', 'AES/EBU', 'D-sub', 4, 'AES Out'), R('in', 'GPI', 'RJ45', 1, 'GPI')], default=True, cols=2),
      rm('BHX18D', 'Back panel, relay bypass', 1, [R('in', '3G-SDI', 'BNC', 2, 'SDI In'), R('out', '3G-SDI', 'BNC', 2, 'SDI Out'),
-        R('in', 'AES/EBU', 'D-sub', 4, 'AES In'), R('out', 'AES/EBU', 'D-sub', 4, 'AES Out')], cols=2)],
-    'Frame synchroniser with audio de-embed/re-embed: 2 SDI in/out, 4 AES in and 4 AES out. GRF050-GRF950 are the analog/mixed versions.')
+        R('in', 'AES/EBU', 'D-sub', 4, 'AES In'), R('out', 'AES/EBU', 'D-sub', 4, 'AES Out'), R('in', 'GPI', 'RJ45', 1, 'GPI')], cols=2)],
+    'Frame synchroniser with audio de-embed/re-embed: 2 SDI in/out, 4 AES in and 4 AES out. GRF050-GRF950 are the analog/mixed versions. GPI is the GPI and metadata (S2020) input RJ45.')
 SY.append(card('tpl', 'syn-card', 'Generic', 'Synapse card', 'Synapse card with back panel (template)', 'Templates', ['Synapse'],
     [rm('Back panel', 'Back panel', 1, [R('in', '3G-SDI', 'BNC', 1, 'SDI In'), R('out', '3G-SDI', 'BNC', 4, 'SDI Out')], default=True)],
     'Template for any Synapse card: edit the part number and back panel ports to match your card.', 'Template', '', verified=False))
