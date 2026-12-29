@@ -21,7 +21,7 @@ DCIN = lambda: [R('in', 'Power', 'DC locking', 1, 'PWR 1 (main)'), R('in', 'Powe
 for fr, ru, slots, mx, wt in [('FR1', 1, 1, '36x36', '4.06 kg'), ('FR2', 2, 3, '72x72', '5.44 kg')]:
     add(f'ultrix-{fr.lower()}', f'ULTRIX-NS-{fr}', f'Ultrix {fr} ({ru}RU)', 'Ultrix', 'router', ru,
         [R('in', '12G-SDI', 'HD-BNC', 16, 'SDI In'), R('out', '12G-SDI', 'HD-BNC', 16, 'SDI Out'),
-         R('io', 'SFP', 'SFP', 2, 'AUX'), R('in', 'Reference', 'HD-BNC', 1, 'Ref A'), R('out', 'Reference', 'HD-BNC', 1, 'Ref Loop'),
+         R('io', 'SFP', 'SFP', 2, 'AUX'), R('in', 'Reference', 'HD-BNC', 1, 'Ref A'), R('in', 'Reference', 'HD-BNC', 1, 'Ref B'),
          R('io', 'Ethernet', 'RJ45', 2, 'ENET'), R('io', 'USB', 'USB-A', 1, 'USB (serial)'), R('in', 'Power', '4-pin DC', 4, 'PSU 15V')],
         f'{ru}RU hyperconverged router frame. Built-in 16 x 16 HD-BNC (bottom row: OUT 1-16 then IN 1-16) plus 2 AUX SFP ports '
         f'(SDI, HDMI or 64 ch MADI), {slots} I/O/processing card slot{"s" if slots > 1 else ""} above it, max matrix {mx}. '
@@ -29,8 +29,9 @@ for fr, ru, slots, mx, wt in [('FR1', 1, 1, '36x36', '4.06 kg'), ('FR2', 2, 3, '
         f'fed by external supplies (brick or Ultripower); ships with {"one supply" if fr == "FR1" else "two supplies"}. Frame weight {wt}. '
         'Card I/O (HDX-IO, MODX-IO, IP cards) is not included: add it to the device as extra ports. '
         + ('Also the host frame for Ultrix Carbonite (up to 2 SDPE switcher blades). ' if fr == 'FR2' else '') +
+        'Two reference inputs, REF A and REF B, with a termination switch between them (the rear photo; was listed as a ref loop until 2026-12-29). '
         'Check: any GPI ports on your hardware revision.',
-        ULXQS, ULX)
+        ULXQS, ULX, renamedPorts={'Ref Loop': 'Ref B'})
 for fr, ru, slots, mx, ups, wt in [('FR5', 5, 9, '160x160', 2, '6.35 kg'), ('FR12', 12, 16, '288x288', 3, '34.47 kg')]:
     add(f'ultrix-{fr.lower()}', f'ULTRIX-{fr}', f'Ultrix {fr} ({ru}RU)', 'Ultrix', 'router', ru,
         [R('in', 'Reference', 'HD-BNC', 2, 'Ref In'), R('out', 'Reference', 'HD-BNC', 2, 'Ref Loop'),
@@ -86,19 +87,23 @@ add('nrg-fr3', 'NRG-FR3', 'NRG 64x68 router (3RU)', 'NRG', 'router', 3,
 
 # ---------------- NK ----------------
 NKU = 'https://www.rossvideo.com/products/routing-systems/nk-3g-series/'
-def nk(code, ru, i, o, w, url=NKU, vid='3G-SDI', conn='BNC', fam='NK', note=''):
+def nk(code, ru, i, o, w, url=NKU, vid='3G-SDI', conn='BNC', fam='NK', note='', alarm=False):
     add(code.lower(), code, f'{code} {i}x{o} router', fam, 'router', ru,
         [R('in', vid, conn, i, 'In'), R('out', vid, conn, o, 'Out'), R('io', 'Other', 'RJ45', 2, 'T-Bus'),
-         R('in', 'Power', 'DC locking', 1, '+15V DC'), R('in', 'Power', 'DC locking', 1, 'Redundant DC')],
+         R('io', 'Reference', 'BNC', 2, 'Vid Ref (loop)'),
+         R('in', 'Power', 'DC locking', 1, '+15V DC'), R('in', 'Power', 'DC locking', 1, 'Redundant DC')]
+        + ([R('out', 'Other', 'Terminal block', 1, 'Alarm GPI')] if alarm else []),
         f'{ru}RU {i}x{o} {vid} utility router, 75 ohm BNC, cable-equalised inputs, reclocking outputs. +15V DC from the included universal '
         f'supply, {w} W; optional redundant NK-RP1/P (1RU) or a second NK-P1. Set up by web browser or DashBoard via NK-IPS. {note}'
-        'Check: T-Bus and reference connectors on the rear (not listed on the Ross page).',
+        'Video reference in on a looping BNC pair (Vid Ref, NK Series User Guide); '
+        + ('alarm GPI on a 3-pin terminal block; ' if alarm else '') +
+        'the redundant supply joins through the NK-RP1 cable, so Redundant DC has no socket of its own on the panel.',
         'Ross NK series product pages', url, verified=False, full=False)
 nk('NK-3G164', 1, 16, 4, 16)
 nk('NK-3G16', 1, 16, 16, 16)
 nk('NK-3G34', 2, 34, 34, 30)
-nk('NK-3G64', 3, 64, 64, 60, 'https://www.rossvideo.com/products/routing-systems/nk-3g64/', note='Expandable in groups of 8 in and 8 out. Check: rack height. ')
-nk('NK-3G72', 3, 72, 72, 60, 'https://www.rossvideo.com/products/routing-systems/nk-3g72/', note='Expandable in groups of 8 in and 8 out, 12 cm deep. ')
+nk('NK-3G64', 3, 64, 64, 60, 'https://www.rossvideo.com/products/routing-systems/nk-3g64/', note='Expandable in groups of 8 in and 8 out. Check: rack height. ', alarm=True)
+nk('NK-3G72', 3, 72, 72, 60, 'https://www.rossvideo.com/products/routing-systems/nk-3g72/', note='Expandable in groups of 8 in and 8 out, 12 cm deep. ', alarm=True)
 add('nk-rp1', 'NK-RP1/P', 'NK-RP1 redundant power supply', 'NK', 'power', 1,
     [R('in', 'Power', 'IEC', 1, 'Mains In'), R('out', 'Power', 'DC locking', 2, '+15V DC Out')],
     '1RU 100 W +15V redundant supply for NK routers, connects with NK-S12/P or NK-D12/PN cables. Check: number of DC outputs.',
@@ -135,15 +140,17 @@ for n, ru, w in [(16, 1, 9), (32, 2, 15)]:
 # ---------------- Switchers ----------------
 CU = 'https://www.rossvideo.com/live-production/production-switchers/carbonite-ultra/specifications/'
 add('carbonite-ultra', 'Carbonite Ultra', 'Carbonite Ultra 1RU switcher frame', 'Carbonite', 'switcher', 1,
-    [R('in', '12G-SDI', 'HD-BNC', 24, 'SDI In'), R('out', '12G-SDI', 'HD-BNC', 10, 'SDI Out'), R('out', '12G-SDI', 'HD-BNC', 2, 'MV Out'),
+    [R('in', '12G-SDI', 'HD-BNC', 24, 'SDI In'), R('out', '12G-SDI', 'HD-BNC', 10, 'SDI Out'), R('out', '12G-SDI', 'HD-BNC', 4, 'MV Out'),
      R('in', 'Reference', 'HD-BNC', 1, 'Ref In'), R('out', 'Reference', 'HD-BNC', 1, 'Ref Out'), R('in', 'Timecode', 'Other', 1, 'LTC In'),
      R('io', 'Ethernet', 'RJ45', 1, 'Ethernet'), R('io', 'RS-422', 'RJ45', 1, 'Editor'), R('io', 'Other', 'DB25', 1, 'GPI/O (24)'),
-     R('out', 'Other', 'DB25', 1, 'Tally (24)'), R('out', 'AES/EBU', 'Other', 2, 'AES Out'), R('in', 'Power', 'DC locking', 1, 'DC In')],
+     R('out', 'Other', 'DB25', 1, 'Tally (24)'), R('out', 'AES/EBU', 'Other', 2, 'AES Out'), R('in', 'Power', 'DC locking', 2, 'DC In')],
     '1RU, 254 mm deep, 5.9 kg. 24 HD-BNC inputs (18 at UHD), 12 outputs: 10 assignable plus 2 dedicated MultiViewer (11 at UHD). '
     'Up to 3 MEs and 4 MiniMEs, up to 4 MultiViewers. 24 GPI/O and 24 tallies, RS-422 editor port, LTC input, 2 AES outputs. '
     '114 W from the standard external supply or optional Ultripower. Also the frame for Carbonite Mosaic. '
-    'Optional 1RU Audio Breakout Module (8 analog in, 5 out, AES in/out). Check: GPI/tally, LTC and AES connector types.',
-    'Ross Carbonite Ultra specifications page', CU)
+    'Optional 1RU Audio Breakout Module (8 analog in, 5 out, AES in/out). '
+    'Rear panel (Quick Start 4841DR-200): MV Out 1-4 (1-2 the I/O MultiViewers, 3-4 the video processor MultiViewers), the assignable '
+    'outputs printed 5-14 (SDI Out 1-10 here) and two DC inputs, PS1 and PS2. Check: GPI/tally, LTC and AES connector types.',
+    'Ross Carbonite Ultra specifications page', CU, renamedPorts={'DC In': 'DC In 1'})
 add('carbonite-ultra-solo', 'Carbonite Ultra Solo', 'Carbonite Ultra Solo switcher', 'Carbonite', 'switcher', 1,
     [R('in', '12G-SDI', 'HD-BNC', 12, 'SDI In'), R('out', '12G-SDI', 'HD-BNC', 6, 'SDI Out'),
      R('in', 'Reference', 'HD-BNC', 1, 'Ref In'), R('io', 'Ethernet', 'RJ45', 1, 'Ethernet'), R('in', 'Power', 'DC locking', 1, 'DC In')],
@@ -161,15 +168,17 @@ add('carbonite-ultra-60', 'Carbonite Ultra 60', 'Carbonite Ultra 60 3RU switcher
     'Ross Ultra 60 / Ultrix Carbonite / Acuity product matrix (2024)', 'https://www.rossvideo.com/live-production/production-switchers/carbonite-ultra-60/')
 add('carbonite-black-x36', 'Carbonite Black (x36 / x36+ / x36+12G)', 'Carbonite Black frame (x36 family)', 'Carbonite', 'switcher', 2,
     [R('in', '3G-SDI', 'BNC', 36, 'SDI In'), R('out', '3G-SDI', 'BNC', 17, 'SDI Out'), R('out', '3G-SDI', 'BNC', 5, 'MV Out'),
-     R('in', 'Reference', 'BNC', 1, 'Ref In'), R('out', 'Reference', 'BNC', 1, 'Ref Loop'), R('out', 'Reference', 'BNC', 1, 'Ref Out'),
+     R('in', 'Reference', 'BNC', 1, 'Ref In'), R('out', 'Reference', 'BNC', 2, 'Ref Out'),
      R('in', 'Timecode', 'Other', 1, 'LTC In'), R('io', 'Ethernet', 'RJ45', 2, 'LAN'), R('io', 'RS-422', 'RJ45', 1, 'Serial'),
-     R('io', 'Other', 'DB37', 1, 'GPI/O (34)'), R('out', 'Other', 'DB37', 1, 'Tally (34)'), R('out', 'AES/EBU', 'Other', 1, 'AES Out'),
-     R('in', 'Power', 'IEC', 2, 'PS')],
+     R('io', 'Ethernet', 'RJ45', 1, 'Panel'),
+     R('io', 'Other', 'DB37', 1, 'GPI/O (34)'), R('out', 'Other', 'DB37', 1, 'Tally (34)'), R('out', 'AES/EBU', 'Other', 2, 'AES Out'),
+     R('in', 'Power', '4-pin DC', 2, 'PS')],
     'Carbonite Black / Black+ / Black+ 12G frame (x36, x36+, x36+12G). 36 BNC inputs, outputs up to 22 (11-22 have format converters on '
     'x36+), MultiViewers on outputs 1-2 plus MV3-MV5 on x36+ frames. GPI/O DB37 (34 lines), Tally DB37 (34), RS-422 on RJ45, LAN1/LAN2, '
-    'AES stereo out, LTC in, PS1/PS2 supplies. 120 W (x36), 180 W (x36+), 206 W (x36+12G); x36+12G inputs are 12G. '
+    '2 AES outputs, LTC in, PS1/PS2 supplies (4-pin DC on the rear photo). The rear has REF IN with REF OUT 1 and OUT 2 (2 independent outputs, not a loop) and a PANEL RJ45 for the control panel. 120 W (x36), 180 W (x36+), 206 W (x36+12G); x36+12G inputs are 12G. '
     'Check: rack height and exact output count for your frame.',
-    'Carbonite Black hardware quick start (4804DR-200-11)', 'https://www.rossvideo.com/products/production-switchers/carbonite-ultra/', verified=False)
+    'Carbonite Black hardware quick start (4804DR-200-11)', 'https://www.rossvideo.com/products/production-switchers/carbonite-ultra/', verified=False,
+    renamedPorts={'Ref Out': 'Ref Out 1', 'Ref Loop': 'Ref Out 2', 'AES Out': 'AES Out 1'})
 add('graphite', 'Graphite', 'Graphite all-in-one production system', 'Graphite', 'switcher', 4,
     [R('in', 'Power', 'IEC', 2, 'Power')],
     '4RU all-in-one system: Carbonite switcher, audio mixer, XPression graphics and clip player. '

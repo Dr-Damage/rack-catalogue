@@ -966,7 +966,7 @@
   "verified": false,
   "source": "Riedel MicroN UHD page and MediorNet brochure",
   "productUrl": "https://www.riedel.net/mediornet/mediornet-micron-uhd/",
-  "notes": "1RU, 48 SDI ports: 8 in + 8 out at 12G, 8 in + 8 out at 3G, 16 switchable 3G. 4 x 100G links (400G), 2 MADI (128 ch), 3 x 1G Ethernet tunnels, sync reference (black burst, tri-level, word clock). Check: connector types (HD-BNC assumed), link port form factor and PSU count.",
+  "notes": "1RU, 48 SDI ports: 8 in + 8 out at 12G, 8 in + 8 out at 3G, 16 switchable 3G. 4 x 100G links (400G), 2 MADI (128 ch), 3 x 1G Ethernet tunnels plus a 4th RJ45 for management (printed 4/MGMT on the rear), sync reference (black burst, tri-level, word clock). Check: connector types (HD-BNC assumed), link port form factor and PSU count.",
   "portGroups": [
    {
     "face": "rear",
@@ -1031,6 +1031,14 @@
     "connector": "RJ45",
     "count": 3,
     "prefix": "GbE Tunnel"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Mgmt"
    },
    {
     "face": "rear",
