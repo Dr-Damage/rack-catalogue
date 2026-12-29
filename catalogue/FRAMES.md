@@ -67,7 +67,7 @@ PCIe slots list only PCIe cards and PCIe cards go only in PCIe slots. USB and Th
 | `partNumber`, `name` | as ordered, e.g. `R3S-8901-4`, `XVP-3901-75-3TRP` |
 | `width` | frame slots the module covers at the rear |
 | `cardsPerModule` | 1 = full module (one card). 2 = split module shared by the cards in the slots it covers; each card gets `width / cardsPerModule` positions and its own copy of `portGroups` |
-| `cardOffset` | which slot of the module's span the card plugs into, counted from the left seen from the front (0 = first). Densité triple panels: 2 (right-most slot). Cobalt double-width B/C/N: 1 |
+| `cardOffset` | which slot of the module's span the card plugs into, counted from the left seen from the front (0 = first). Densité triple panels: 2 (right-most slot). Cobalt standard modules (2 slots): 1 when the card takes the even-numbered slot, 0 for the odd one; Cobalt double width (4 slots): 1, or 2 for the modules Cobalt marks "slot 3 of 4"; split modules: 0 |
 | `gen` | openGear generation of the module (R2 = 2, R3 = 3, R4 = 4) |
 | `layout` | optional `{cols, rows}` hint for drawing the connectors; ports fill column 1 top to bottom, then column 2, columns counted left to right seen from behind. openGear modules are columns of 5 |
 | `portGroups` | the connectors on the module for one card, all face `rear` |

@@ -14,7 +14,8 @@ This repository holds data only: one JSON file per manufacturer describing each 
 | `catalogue/manifest.json` | `version` stamp plus the SHA-256, entry count and size of every listed file |
 | `tools/*.py` | Generators that write the brand files (`python3 tools/<brand>.py`) |
 | `tools/layouts.py` | Adds traced panel layouts (`layout`) to entries; run it after any generator |
-| `tools/manifest.py` | Rebuilds `manifest.json`; run it after `layouts.py` |
+| `tools/cobalt_rears.py` | Replaces the rear modules of the Cobalt openGear cards with every module Cobalt lists for each card; run it after `layouts.py` |
+| `tools/manifest.py` | Rebuilds `manifest.json`; run it last |
 
 ## How the app uses it
 
@@ -33,4 +34,4 @@ This repository holds data only: one JSON file per manufacturer describing each 
 
 ## Adding equipment
 
-Edit or add a generator in `tools/`, run it, then run `python3 tools/layouts.py && python3 tools/manifest.py`, and commit the JSON and the manifest. Generators append new file names to `index.json` and never rewrite it.
+Edit or add a generator in `tools/`, run it, then run `python3 tools/layouts.py && python3 tools/cobalt_rears.py && python3 tools/manifest.py`, and commit the JSON and the manifest. Generators append new file names to `index.json` and never rewrite it.
