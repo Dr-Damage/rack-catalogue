@@ -864,7 +864,7 @@
   "verified": true,
   "source": "Evertz 7812UDX-AAV series manual v1.0",
   "productUrl": "https://evertz.com/products/7812UDX-AAV-3G",
-  "notes": "Up/down/cross converter with frame sync, analog audio/video I/O. Occupies 2 slots in 7800FR (3 in 7700FR-C). -F versions add dual SFP fibre in/out. Check: the AES8 ports are on DB15 connectors (counted as 8 in and 8 out here).",
+  "notes": "Up/down/cross converter with frame sync, analog audio/video I/O. Occupies 2 slots in 7800FR (3 in 7700FR-C). -F versions add dual SFP fibre in/out. Check: the AES8 ports are on DB15 connectors (counted as 8 in and 8 out here). The AES8 rear plate takes 3 slots in a 7800FR (Evertz frame layout tool).",
   "portGroups": [],
   "card": {
    "fits": [
@@ -958,8 +958,8 @@
    },
    {
     "partNumber": "7812UDX-AES8-AAV-3G+3RU",
-    "name": "Dual-slot rear plate with AES",
-    "width": 2,
+    "name": "Triple-slot rear plate with AES",
+    "width": 3,
     "cardsPerModule": 1,
     "cardOffset": 0,
     "default": false,
@@ -1196,19 +1196,19 @@
   "verified": false,
   "source": "Evertz 3405/7708SFP product page",
   "productUrl": "https://evertz.com/products/7708SFP-2",
-  "notes": "Card carrier for 2 Evertz 3405-series SFPs (fibre transmitters, receivers or regenerators). The SFPs fitted decide the direction of each SDI and fibre port: set the ports to in or out to match. 7708SFP has 1 SFP; 7708SFP-2-DIN uses DIN connectors.",
+  "notes": "Card carrier for 2 Evertz 3405-series SFPs (fibre transmitters, receivers or regenerators). The SFPs fitted decide the direction of each SDI and fibre port: set the ports to in or out to match. 7708SFP has 1 SFP; 7708SFP-2-DIN uses DIN connectors. Its rear plate takes 2 slots (Evertz frame layout tool).",
   "portGroups": [],
   "card": {
    "fits": [
     "Evertz 7700/7800"
    ],
-   "slotWidth": 1
+   "slotWidth": 2
   },
   "rearModules": [
    {
     "partNumber": "7708SFP-2+3RU",
-    "name": "Single-slot rear plate",
-    "width": 1,
+    "name": "Dual-slot rear plate",
+    "width": 2,
     "cardsPerModule": 1,
     "cardOffset": 0,
     "default": true,
