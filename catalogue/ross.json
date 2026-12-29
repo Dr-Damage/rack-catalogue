@@ -14,7 +14,7 @@
   "verified": true,
   "source": "Ross Ultrix specifications page, Ultrix FR1/FR2 Quick Start Guide (2101DR-002) and Ultrix Installation Guide (2101DR-003)",
   "productUrl": "https://www.rossvideo.com/infrastructure/routing-systems/ultrix/specifications/",
-  "notes": "1RU hyperconverged router frame. Built-in 16 x 16 HD-BNC (bottom row: OUT 1-16 then IN 1-16) plus 2 AUX SFP ports (SDI, HDMI or 64 ch MADI), 1 I/O/processing card slot above it, max matrix 36x36. ENET 1 primary, ENET 2 backup 1GbE. USB-A for a USB-serial adapter. Four 15V DC PSU inputs numbered 1-4 from the left, fed by external supplies (brick or Ultripower); ships with one supply. Frame weight 4.06 kg. Card I/O (HDX-IO, MODX-IO, IP cards) is not included: add it to the device as extra ports. Check: any GPI ports on your hardware revision.",
+  "notes": "1RU hyperconverged router frame. Built-in 16 x 16 HD-BNC (bottom row: OUT 1-16 then IN 1-16) plus 2 AUX SFP ports (SDI, HDMI or 64 ch MADI), 1 I/O/processing card slot above it, max matrix 36x36. ENET 1 primary, ENET 2 backup 1GbE. USB-A for a USB-serial adapter. Four 15V DC PSU inputs numbered 1-4 from the left, fed by external supplies (brick or Ultripower); ships with one supply. Frame weight 4.06 kg. Card I/O (HDX-IO, MODX-IO, IP cards) is not included: add it to the device as extra ports. Two reference inputs, REF A and REF B, with a termination switch between them (the rear photo; was listed as a ref loop until 2026-12-29). Check: any GPI ports on your hardware revision.",
   "portGroups": [
    {
     "face": "rear",
@@ -50,11 +50,11 @@
    },
    {
     "face": "rear",
-    "dir": "out",
+    "dir": "in",
     "type": "Reference",
     "connector": "HD-BNC",
     "count": 1,
-    "prefix": "Ref Loop"
+    "prefix": "Ref B"
    },
    {
     "face": "rear",
@@ -81,6 +81,9 @@
     "prefix": "PSU 15V"
    }
   ],
+  "renamedPorts": {
+   "Ref Loop": "Ref B"
+  },
   "layout": {
    "rear": [
     {
@@ -231,7 +234,7 @@
   "verified": true,
   "source": "Ross Ultrix specifications page, Ultrix FR1/FR2 Quick Start Guide (2101DR-002) and Ultrix Installation Guide (2101DR-003)",
   "productUrl": "https://www.rossvideo.com/infrastructure/routing-systems/ultrix/specifications/",
-  "notes": "2RU hyperconverged router frame. Built-in 16 x 16 HD-BNC (bottom row: OUT 1-16 then IN 1-16) plus 2 AUX SFP ports (SDI, HDMI or 64 ch MADI), 3 I/O/processing card slots above it, max matrix 72x72. ENET 1 primary, ENET 2 backup 1GbE. USB-A for a USB-serial adapter. Four 15V DC PSU inputs numbered 1-4 from the left, fed by external supplies (brick or Ultripower); ships with two supplies. Frame weight 5.44 kg. Card I/O (HDX-IO, MODX-IO, IP cards) is not included: add it to the device as extra ports. Also the host frame for Ultrix Carbonite (up to 2 SDPE switcher blades). Check: any GPI ports on your hardware revision.",
+  "notes": "2RU hyperconverged router frame. Built-in 16 x 16 HD-BNC (bottom row: OUT 1-16 then IN 1-16) plus 2 AUX SFP ports (SDI, HDMI or 64 ch MADI), 3 I/O/processing card slots above it, max matrix 72x72. ENET 1 primary, ENET 2 backup 1GbE. USB-A for a USB-serial adapter. Four 15V DC PSU inputs numbered 1-4 from the left, fed by external supplies (brick or Ultripower); ships with two supplies. Frame weight 5.44 kg. Card I/O (HDX-IO, MODX-IO, IP cards) is not included: add it to the device as extra ports. Also the host frame for Ultrix Carbonite (up to 2 SDPE switcher blades). Two reference inputs, REF A and REF B, with a termination switch between them (the rear photo; was listed as a ref loop until 2026-12-29). Check: any GPI ports on your hardware revision.",
   "portGroups": [
    {
     "face": "rear",
@@ -267,11 +270,11 @@
    },
    {
     "face": "rear",
-    "dir": "out",
+    "dir": "in",
     "type": "Reference",
     "connector": "HD-BNC",
     "count": 1,
-    "prefix": "Ref Loop"
+    "prefix": "Ref B"
    },
    {
     "face": "rear",
@@ -298,6 +301,9 @@
     "prefix": "PSU 15V"
    }
   ],
+  "renamedPorts": {
+   "Ref Loop": "Ref B"
+  },
   "layout": {
    "rear": [
     {
@@ -1133,7 +1139,7 @@
   "verified": false,
   "source": "Ross NK series product pages",
   "productUrl": "https://www.rossvideo.com/products/routing-systems/nk-3g-series/",
-  "notes": "1RU 16x4 3G-SDI utility router, 75 ohm BNC, cable-equalised inputs, reclocking outputs. +15V DC from the included universal supply, 16 W; optional redundant NK-RP1/P (1RU) or a second NK-P1. Set up by web browser or DashBoard via NK-IPS. Check: T-Bus and reference connectors on the rear (not listed on the Ross page).",
+  "notes": "1RU 16x4 3G-SDI utility router, 75 ohm BNC, cable-equalised inputs, reclocking outputs. +15V DC from the included universal supply, 16 W; optional redundant NK-RP1/P (1RU) or a second NK-P1. Set up by web browser or DashBoard via NK-IPS. Video reference in on a looping BNC pair (Vid Ref, NK Series User Guide); the redundant supply joins through the NK-RP1 cable, so Redundant DC has no socket of its own on the panel.",
   "portGroups": [
    {
     "face": "rear",
@@ -1158,6 +1164,14 @@
     "connector": "RJ45",
     "count": 2,
     "prefix": "T-Bus"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Reference",
+    "connector": "BNC",
+    "count": 2,
+    "prefix": "Vid Ref (loop)"
    },
    {
     "face": "rear",
@@ -1190,7 +1204,7 @@
   "verified": false,
   "source": "Ross NK series product pages",
   "productUrl": "https://www.rossvideo.com/products/routing-systems/nk-3g-series/",
-  "notes": "1RU 16x16 3G-SDI utility router, 75 ohm BNC, cable-equalised inputs, reclocking outputs. +15V DC from the included universal supply, 16 W; optional redundant NK-RP1/P (1RU) or a second NK-P1. Set up by web browser or DashBoard via NK-IPS. Check: T-Bus and reference connectors on the rear (not listed on the Ross page).",
+  "notes": "1RU 16x16 3G-SDI utility router, 75 ohm BNC, cable-equalised inputs, reclocking outputs. +15V DC from the included universal supply, 16 W; optional redundant NK-RP1/P (1RU) or a second NK-P1. Set up by web browser or DashBoard via NK-IPS. Video reference in on a looping BNC pair (Vid Ref, NK Series User Guide); the redundant supply joins through the NK-RP1 cable, so Redundant DC has no socket of its own on the panel.",
   "portGroups": [
    {
     "face": "rear",
@@ -1215,6 +1229,14 @@
     "connector": "RJ45",
     "count": 2,
     "prefix": "T-Bus"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Reference",
+    "connector": "BNC",
+    "count": 2,
+    "prefix": "Vid Ref (loop)"
    },
    {
     "face": "rear",
@@ -1247,7 +1269,7 @@
   "verified": false,
   "source": "Ross NK series product pages",
   "productUrl": "https://www.rossvideo.com/products/routing-systems/nk-3g-series/",
-  "notes": "2RU 34x34 3G-SDI utility router, 75 ohm BNC, cable-equalised inputs, reclocking outputs. +15V DC from the included universal supply, 30 W; optional redundant NK-RP1/P (1RU) or a second NK-P1. Set up by web browser or DashBoard via NK-IPS. Check: T-Bus and reference connectors on the rear (not listed on the Ross page).",
+  "notes": "2RU 34x34 3G-SDI utility router, 75 ohm BNC, cable-equalised inputs, reclocking outputs. +15V DC from the included universal supply, 30 W; optional redundant NK-RP1/P (1RU) or a second NK-P1. Set up by web browser or DashBoard via NK-IPS. Video reference in on a looping BNC pair (Vid Ref, NK Series User Guide); the redundant supply joins through the NK-RP1 cable, so Redundant DC has no socket of its own on the panel.",
   "portGroups": [
    {
     "face": "rear",
@@ -1272,6 +1294,14 @@
     "connector": "RJ45",
     "count": 2,
     "prefix": "T-Bus"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Reference",
+    "connector": "BNC",
+    "count": 2,
+    "prefix": "Vid Ref (loop)"
    },
    {
     "face": "rear",
@@ -1304,7 +1334,7 @@
   "verified": false,
   "source": "Ross NK series product pages",
   "productUrl": "https://www.rossvideo.com/products/routing-systems/nk-3g64/",
-  "notes": "3RU 64x64 3G-SDI utility router, 75 ohm BNC, cable-equalised inputs, reclocking outputs. +15V DC from the included universal supply, 60 W; optional redundant NK-RP1/P (1RU) or a second NK-P1. Set up by web browser or DashBoard via NK-IPS. Expandable in groups of 8 in and 8 out. Check: rack height. Check: T-Bus and reference connectors on the rear (not listed on the Ross page).",
+  "notes": "3RU 64x64 3G-SDI utility router, 75 ohm BNC, cable-equalised inputs, reclocking outputs. +15V DC from the included universal supply, 60 W; optional redundant NK-RP1/P (1RU) or a second NK-P1. Set up by web browser or DashBoard via NK-IPS. Expandable in groups of 8 in and 8 out. Check: rack height. Video reference in on a looping BNC pair (Vid Ref, NK Series User Guide); alarm GPI on a 3-pin terminal block; the redundant supply joins through the NK-RP1 cable, so Redundant DC has no socket of its own on the panel.",
   "portGroups": [
    {
     "face": "rear",
@@ -1332,6 +1362,14 @@
    },
    {
     "face": "rear",
+    "dir": "io",
+    "type": "Reference",
+    "connector": "BNC",
+    "count": 2,
+    "prefix": "Vid Ref (loop)"
+   },
+   {
+    "face": "rear",
     "dir": "in",
     "type": "Power",
     "connector": "DC locking",
@@ -1345,6 +1383,14 @@
     "connector": "DC locking",
     "count": 1,
     "prefix": "Redundant DC"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Other",
+    "connector": "Terminal block",
+    "count": 1,
+    "prefix": "Alarm GPI"
    }
   ]
  },
@@ -1361,7 +1407,7 @@
   "verified": false,
   "source": "Ross NK series product pages",
   "productUrl": "https://www.rossvideo.com/products/routing-systems/nk-3g72/",
-  "notes": "3RU 72x72 3G-SDI utility router, 75 ohm BNC, cable-equalised inputs, reclocking outputs. +15V DC from the included universal supply, 60 W; optional redundant NK-RP1/P (1RU) or a second NK-P1. Set up by web browser or DashBoard via NK-IPS. Expandable in groups of 8 in and 8 out, 12 cm deep. Check: T-Bus and reference connectors on the rear (not listed on the Ross page).",
+  "notes": "3RU 72x72 3G-SDI utility router, 75 ohm BNC, cable-equalised inputs, reclocking outputs. +15V DC from the included universal supply, 60 W; optional redundant NK-RP1/P (1RU) or a second NK-P1. Set up by web browser or DashBoard via NK-IPS. Expandable in groups of 8 in and 8 out, 12 cm deep. Video reference in on a looping BNC pair (Vid Ref, NK Series User Guide); alarm GPI on a 3-pin terminal block; the redundant supply joins through the NK-RP1 cable, so Redundant DC has no socket of its own on the panel.",
   "portGroups": [
    {
     "face": "rear",
@@ -1389,6 +1435,14 @@
    },
    {
     "face": "rear",
+    "dir": "io",
+    "type": "Reference",
+    "connector": "BNC",
+    "count": 2,
+    "prefix": "Vid Ref (loop)"
+   },
+   {
+    "face": "rear",
     "dir": "in",
     "type": "Power",
     "connector": "DC locking",
@@ -1402,6 +1456,14 @@
     "connector": "DC locking",
     "count": 1,
     "prefix": "Redundant DC"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Other",
+    "connector": "Terminal block",
+    "count": 1,
+    "prefix": "Alarm GPI"
    }
   ]
  },
@@ -1714,7 +1776,7 @@
   "verified": true,
   "source": "Ross Carbonite Ultra specifications page",
   "productUrl": "https://www.rossvideo.com/live-production/production-switchers/carbonite-ultra/specifications/",
-  "notes": "1RU, 254 mm deep, 5.9 kg. 24 HD-BNC inputs (18 at UHD), 12 outputs: 10 assignable plus 2 dedicated MultiViewer (11 at UHD). Up to 3 MEs and 4 MiniMEs, up to 4 MultiViewers. 24 GPI/O and 24 tallies, RS-422 editor port, LTC input, 2 AES outputs. 114 W from the standard external supply or optional Ultripower. Also the frame for Carbonite Mosaic. Optional 1RU Audio Breakout Module (8 analog in, 5 out, AES in/out). Check: GPI/tally, LTC and AES connector types.",
+  "notes": "1RU, 254 mm deep, 5.9 kg. 24 HD-BNC inputs (18 at UHD), 12 outputs: 10 assignable plus 2 dedicated MultiViewer (11 at UHD). Up to 3 MEs and 4 MiniMEs, up to 4 MultiViewers. 24 GPI/O and 24 tallies, RS-422 editor port, LTC input, 2 AES outputs. 114 W from the standard external supply or optional Ultripower. Also the frame for Carbonite Mosaic. Optional 1RU Audio Breakout Module (8 analog in, 5 out, AES in/out). Rear panel (Quick Start 4841DR-200): MV Out 1-4 (1-2 the I/O MultiViewers, 3-4 the video processor MultiViewers), the assignable outputs printed 5-14 (SDI Out 1-10 here) and two DC inputs, PS1 and PS2. Check: GPI/tally, LTC and AES connector types.",
   "portGroups": [
    {
     "face": "rear",
@@ -1737,7 +1799,7 @@
     "dir": "out",
     "type": "12G-SDI",
     "connector": "HD-BNC",
-    "count": 2,
+    "count": 4,
     "prefix": "MV Out"
    },
    {
@@ -1809,10 +1871,13 @@
     "dir": "in",
     "type": "Power",
     "connector": "DC locking",
-    "count": 1,
+    "count": 2,
     "prefix": "DC In"
    }
-  ]
+  ],
+  "renamedPorts": {
+   "DC In": "DC In 1"
+  }
  },
  {
   "id": "ross-carbonite-ultra-solo",
@@ -1999,7 +2064,7 @@
   "verified": false,
   "source": "Carbonite Black hardware quick start (4804DR-200-11)",
   "productUrl": "https://www.rossvideo.com/products/production-switchers/carbonite-ultra/",
-  "notes": "Carbonite Black / Black+ / Black+ 12G frame (x36, x36+, x36+12G). 36 BNC inputs, outputs up to 22 (11-22 have format converters on x36+), MultiViewers on outputs 1-2 plus MV3-MV5 on x36+ frames. GPI/O DB37 (34 lines), Tally DB37 (34), RS-422 on RJ45, LAN1/LAN2, AES stereo out, LTC in, PS1/PS2 supplies. 120 W (x36), 180 W (x36+), 206 W (x36+12G); x36+12G inputs are 12G. Check: rack height and exact output count for your frame.",
+  "notes": "Carbonite Black / Black+ / Black+ 12G frame (x36, x36+, x36+12G). 36 BNC inputs, outputs up to 22 (11-22 have format converters on x36+), MultiViewers on outputs 1-2 plus MV3-MV5 on x36+ frames. GPI/O DB37 (34 lines), Tally DB37 (34), RS-422 on RJ45, LAN1/LAN2, 2 AES outputs, LTC in, PS1/PS2 supplies (4-pin DC on the rear photo). The rear has REF IN with REF OUT 1 and OUT 2 (2 independent outputs, not a loop) and a PANEL RJ45 for the control panel. 120 W (x36), 180 W (x36+), 206 W (x36+12G); x36+12G inputs are 12G. Check: rack height and exact output count for your frame.",
   "portGroups": [
    {
     "face": "rear",
@@ -2038,15 +2103,7 @@
     "dir": "out",
     "type": "Reference",
     "connector": "BNC",
-    "count": 1,
-    "prefix": "Ref Loop"
-   },
-   {
-    "face": "rear",
-    "dir": "out",
-    "type": "Reference",
-    "connector": "BNC",
-    "count": 1,
+    "count": 2,
     "prefix": "Ref Out"
    },
    {
@@ -2076,6 +2133,14 @@
    {
     "face": "rear",
     "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "Panel"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
     "type": "Other",
     "connector": "DB37",
     "count": 1,
@@ -2094,18 +2159,23 @@
     "dir": "out",
     "type": "AES/EBU",
     "connector": "Other",
-    "count": 1,
+    "count": 2,
     "prefix": "AES Out"
    },
    {
     "face": "rear",
     "dir": "in",
     "type": "Power",
-    "connector": "IEC",
+    "connector": "4-pin DC",
     "count": 2,
     "prefix": "PS"
    }
-  ]
+  ],
+  "renamedPorts": {
+   "Ref Out": "Ref Out 1",
+   "Ref Loop": "Ref Out 2",
+   "AES Out": "AES Out 1"
+  }
  },
  {
   "id": "ross-graphite",

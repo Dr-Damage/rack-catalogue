@@ -71,9 +71,9 @@ RI('micron', 'MicroN', 'MediorNet MicroN', 'MediorNet', 'router', 1,
 RI('micron-uhd', 'MicroN UHD', 'MediorNet MicroN UHD', 'MediorNet', 'router', 1,
    [R('in', '12G-SDI', 'HD-BNC', 8, '12G In'), R('out', '12G-SDI', 'HD-BNC', 8, '12G Out'), R('in', '3G-SDI', 'HD-BNC', 8, '3G In'),
     R('out', '3G-SDI', 'HD-BNC', 8, '3G Out'), R('io', '3G-SDI', 'HD-BNC', 16, '3G In/Out'), R('io', 'Fibre', 'QSFP28', 4, '100G Link'),
-    R('io', 'MADI audio', 'SFP', 2, 'MADI'), R('io', 'Ethernet', 'RJ45', 3, 'GbE Tunnel'), R('io', 'Reference', 'HD-BNC', 1, 'Sync In/Out'),
-    R('out', 'Reference', 'HD-BNC', 1, 'Sync Out'), R('in', 'Power', 'IEC', 2, 'PSU')],
-   '1RU, 48 SDI ports: 8 in + 8 out at 12G, 8 in + 8 out at 3G, 16 switchable 3G. 4 x 100G links (400G), 2 MADI (128 ch), 3 x 1G Ethernet tunnels, '
+    R('io', 'MADI audio', 'SFP', 2, 'MADI'), R('io', 'Ethernet', 'RJ45', 3, 'GbE Tunnel'), R('io', 'Ethernet', 'RJ45', 1, 'Mgmt'),
+    R('io', 'Reference', 'HD-BNC', 1, 'Sync In/Out'), R('out', 'Reference', 'HD-BNC', 1, 'Sync Out'), R('in', 'Power', 'IEC', 2, 'PSU')],
+   '1RU, 48 SDI ports: 8 in + 8 out at 12G, 8 in + 8 out at 3G, 16 switchable 3G. 4 x 100G links (400G), 2 MADI (128 ch), 3 x 1G Ethernet tunnels plus a 4th RJ45 for management (printed 4/MGMT on the rear), '
    'sync reference (black burst, tri-level, word clock). Check: connector types (HD-BNC assumed), link port form factor and PSU count.',
    'Riedel MicroN UHD page and MediorNet brochure', MN + 'mediornet-micron-uhd/', verified=False, full=True)
 RI('horizon', 'HorizoN', 'MediorNet HorizoN', 'MediorNet', 'router', 1,
