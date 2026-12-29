@@ -450,9 +450,9 @@ UDX = [R('in', '3G-SDI', 'BNC', 1, 'PGM In A'), R('in', '3G-SDI', 'BNC', 1, 'PGM
        R('io', 'GPIO', 'DB15', 1, 'GPIO'), R('io', 'Ethernet', 'RJ45', 1, 'Ethernet')]
 ev('7812udx-aav', '7812UDX-AAV-3G', '7812UDX-AAV 3G/HD up/down/cross converter', 'Evertz 7700/7800 conversion',
    [rm('7812UDX-AAV-3G+3RU', 'Dual-slot rear plate', 2, UDX, default=True),
-    rm('7812UDX-AES8-AAV-3G+3RU', 'Dual-slot rear plate with AES', 2, UDX + [R('in', 'AES/EBU', 'DB15', 8, 'AES In'), R('out', 'AES/EBU', 'DB15', 8, 'AES Out')])],
+    rm('7812UDX-AES8-AAV-3G+3RU', 'Triple-slot rear plate with AES', 3, UDX + [R('in', 'AES/EBU', 'DB15', 8, 'AES In'), R('out', 'AES/EBU', 'DB15', 8, 'AES Out')])],
    'Up/down/cross converter with frame sync, analog audio/video I/O. Occupies 2 slots in 7800FR (3 in 7700FR-C). -F versions add dual SFP fibre in/out. '
-   'Check: the AES8 ports are on DB15 connectors (counted as 8 in and 8 out here).',
+   'Check: the AES8 ports are on DB15 connectors (counted as 8 in and 8 out here). The AES8 rear plate takes 3 slots in a 7800FR (Evertz frame layout tool).',
    'Evertz 7812UDX-AAV series manual v1.0', slotWidth=2)
 ev('7812udx-3g', '7812UDX-3G', '7812UDX-3G 3G/HD up/down/cross converter', 'Evertz 7700/7800 conversion',
    [rm('7812UDX-3G+3RU', 'Dual-slot rear plate', 2, [R('in', '3G-SDI', 'BNC', 1, 'PGM In A'), R('in', '3G-SDI', 'BNC', 1, 'PGM In B'), R('out', '3G-SDI', 'BNC', 4, 'PGM Out'),
@@ -462,9 +462,9 @@ ev('7812udx-3g', '7812UDX-3G', '7812UDX-3G 3G/HD up/down/cross converter', 'Ever
    'Up/down/cross converter with frame sync and external genlock. Check: ports are assumed to match the 7812UDX-AAV manual without the analog I/O; '
    'confirm against your rear plate.', 'Evertz 7812 series page and 7812UDX-AAV manual', verified=False, slotWidth=2)
 ev('7708sfp-2', '7708SFP-2', '7708SFP-2 dual SFP carrier', 'Evertz 7700/7800 fibre',
-   [rm('7708SFP-2+3RU', 'Single-slot rear plate', 1, [R('io', '3G-SDI', 'BNC', 2, 'SDI'), R('io', 'Fibre', 'LC (SFP)', 2, 'Fibre')], default=True, cols=1)],
+   [rm('7708SFP-2+3RU', 'Dual-slot rear plate', 2, [R('io', '3G-SDI', 'BNC', 2, 'SDI'), R('io', 'Fibre', 'LC (SFP)', 2, 'Fibre')], default=True, cols=1)],
    'Card carrier for 2 Evertz 3405-series SFPs (fibre transmitters, receivers or regenerators). The SFPs fitted decide the direction of each SDI and fibre port: '
-   'set the ports to in or out to match. 7708SFP has 1 SFP; 7708SFP-2-DIN uses DIN connectors.', 'Evertz 3405/7708SFP product page', verified=False)
+   'set the ports to in or out to match. 7708SFP has 1 SFP; 7708SFP-2-DIN uses DIN connectors. Its rear plate takes 2 slots (Evertz frame layout tool).', 'Evertz 3405/7708SFP product page', verified=False, slotWidth=2)
 # ---- multiviewer and intercom fibre (added 2026-11-17) ----
 ev('7867vipa16-duo-hs', '7867VIPA16-DUO-HS', '7867VIPA16-DUO-HS 16-input dual-head multiviewer', 'Evertz 7800 multiviewers',
    [rm('7867VIPA16-DUO-HS+3RU', 'Rear plate (4 slots)', 4, [R('in', '3G-SDI', 'BNC', 16, 'Video In'), R('in', 'Other', 'BNC', 1, 'GLINK Background In'),
