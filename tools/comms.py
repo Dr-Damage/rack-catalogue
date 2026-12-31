@@ -139,22 +139,28 @@ CC('hms-4x', 'HMS-4X', 'HelixNet HMS-4X main station (discontinued)', 'HelixNet'
 # ======================= RTS =======================
 RT = lambda *a, **k: add('rts.json', 'rts-', 'RTS', *a, **k)
 RT('odin', 'ODIN', 'ODIN digital matrix intercom', 'OMNEO', 'audio', 1,
-   [R('io', 'Dante/AES67', 'RJ45', 2, 'OMNEO Pri/Sec'), R('io', AA, 'RJ45', 16, 'AIO 4-wire'), R('io', AA, 'XLR3F', 2, '2-wire PL'),
-    R('io', 'Fibre', 'SFP', 4, 'Inter-Frame (2 up/2 down)'), R('io', 'Other', 'RJ45', 1, 'PAP/LCP/GPIO'), R('io', 'Other', 'Other', 1, 'GPIO (4 relay/4 opto)'),
-    R('io', 'Ethernet', 'RJ45', 1, 'Control'), R('io', 'Ethernet', 'RJ45', 1, 'Front Panel Mgmt'), R('in', 'Reference', 'BNC', 1, 'Sync In'),
-    R('in', 'Power', 'IEC', 2, 'PSU')],
+   [R('io', 'Dante/AES67', 'RJ45', 2, 'OMNEO Pri/Sec'), R('io', 'Dante/AES67', 'SFP', 2, 'OMNEO SFP Pri/Sec'), R('io', AA, 'RJ45', 16, 'AIO 4-wire'),
+    R('io', AA, 'XLR3F', 2, '2-wire PL'), R('io', 'Fibre', 'SFP', 4, 'Inter-Frame (2 up/2 down)'), R('io', 'Other', 'RJ45', 1, 'PAP/LCP/GPIO'),
+    R('io', 'Other', 'Terminal block', 1, 'GPIO (4 relay/4 opto)'), R('io', 'Ethernet', 'RJ45', 1, 'Control'), R('io', 'Ethernet', 'RJ45', 1, 'RVON'),
+    F('io', 'Ethernet', 'RJ45', 1, 'Front Panel Mgmt'), R('in', 'Reference', 'BNC', 1, 'Sync In'), R('in', 'Power', 'IEC', 2, 'PSU')],
    '1RU, 482.6 x 43.7 x 363.5 mm, 5.2 kg, 47 W. 16 to 128 licensed ports per frame, up to 8 frames (1024 ports). OMNEO (Dante) primary/secondary on '
-   'RJ45 or optional SFP, 16 analog 4-wire RJ45, 2 partyline XLR, 4 inter-frame SFP, GPIO, BNC sync, 2 redundant load-sharing PSUs on locking IEC C14. '
-   'Check: GPIO connector type.', 'RTS ODIN technical data sheet (Rev 08, 2023)', 'https://products.rtsintercoms.com/r/odin')
+   'RJ45 (J10) and SFP (J11), 16 analog 4-wire RJ45, 2 partyline XLR, 4 inter-frame SFP, PAP/LCP/GPIO16 RJ45 (RS-485 data only), GPIO on a terminal '
+   'block (4 relays, 4 opto inputs), Control and RVON RJ45 (J8), BNC sync, 2 redundant load-sharing PSUs on locking IEC C14. '
+   'The management RJ45 is on the front panel.', 'RTS ODIN technical data sheet (Rev 08, 2023)', 'https://products.rtsintercoms.com/r/odin')
 for code, ru, keys, h in [('KP-5032', 2, 32, 87.96), ('KP-4016', 1, 16, 43.8)]:
     RT(code.lower(), code, f'{code} OMNEO keypanel', 'KP-Series', 'control', ru,
        [F('io', AA, 'XLR5F', 1, 'Headset'), F('in', AA, 'Other', 1, 'Panel Mic'), R('io', 'Dante/AES67', 'RJ45', 2, 'OMNEO'),
-        R('io', AA, 'RJ45', 1, 'Analog Matrix'), R('io', AA, 'Other', 1, 'Headset (rear)'), R('in', AA, 'Other', 2, 'Aux In'),
-        R('out', AA, 'Other', 1, 'Speaker Out'), R('io', 'Other', 'Other', 1, 'GPIO/RC'), R('in', 'Power', 'DC locking', 1, 'DC In')],
+        R('io', 'Dante/AES67', 'SFP', 1, 'OMNEO Optical'), R('io', AA, 'RJ45', 1, 'Analog Matrix'), R('io', 'Other', 'RJ45', 1, 'EXP/LCP'),
+        R('io', AA, 'XLR5F', 1, 'Headset (rear)'), R('in', AA, 'XLR3F', 1, 'Ext Mic'), R('out', AA, 'XLR3M', 1, 'Line Out/Mic Out'),
+        R('in', AA, 'XLR3F', 2, 'Aux In'), R('out', AA, 'Phoenix', 1, 'Speaker Out'), R('io', 'Other', 'Terminal block', 1, 'GPIO/RC'),
+        R('in', 'Power', 'DC locking', 1, 'DC In')],
        f'{ru}RU ({h} mm high, 98.5 mm deep), {keys} lever keys with HD colour displays. OMNEO (Dante) IP plus analog matrix connection, '
        'aux 1/2 balanced inputs, rear headset and speaker, GPIO (SPDT relays, opto inputs) and RC standard, external DC supply. '
        f'Headset 5-pin XLR (4-pin option). Up to {6 if keys == 32 else 7} expansion panels. '
-       'Check: rear connector counts and types (RTS lists features, not counts).', f'RTS {code} product page and KP-Series brochure',
+       'Rear, as RTS\'s rear panel picture labels it: J1 POWER (24 V DC, locking), J2 SPEAKER (2-pin terminal), J3/J4 AUX1/AUX2 (XLR3F), '
+       'J5 HEADSET (XLR), J6 EXT MIC (rear panel mic, XLR3F), J7 LINE OUT/MIC OUT (XLR3M), J8 FRAME (RJ45 to the matrix, analog 4-wire and data), '
+       'J9 EXP/LCP (RJ45 to expansion and level control panels), J10 GPIO (12-pin terminal block: 2 relays, 2 opto inputs), '
+       'J11/J12 OMNEO Ethernet (RJ45), J13 OMNEO optical (SFP). Check: rear headset pin count (shown as 5-pin, like the front).', f'RTS {code} product page and KP-Series brochure',
        f'https://products.rtsintercoms.com/na/en/{code.lower()}', verified=False)
 
 # ---- RTS / RTS Telex matrix frames, legacy keypanels, TW (added 2026-11-11) ----
@@ -199,7 +205,7 @@ for code, n, ru_note in [('Zeus III', 32, ''), ('Zeus III LE+', 16, ' LE+ is the
        'RTS Zeus III technical data sheet', 'https://www.fullcompass.com/common/files/13743-ZEUSIIITechnicalDataSheet.pdf',
        verified=(n == 32))
 RT('kp-32', 'KP-32', 'KP-32 legacy 32-key keypanel', 'KP-Series (legacy)', 'control', 2,
-   [F('io', AA, 'XLR4', 1, 'Headset'), R('io', AA, 'DB9', 1, 'Matrix'), R('io', 'Other', 'Other', 1, 'Expansion (EPAP)'),
+   [F('io', AA, 'XLR4', 1, 'Headset'), F('in', AA, 'Other', 1, 'Panel mic'), R('io', AA, 'DB9', 1, 'Matrix'), R('io', 'Other', 'Other', 1, 'Expansion (EPAP)'),
     R('in', 'Power', 'IEC', 1, 'AC In')],
    'Legacy RTS Telex 32-key rackmount keypanel with per-key alphanumeric displays (KP-32, KP-632, KP-832 variants); takes EPAP-32 '
    'expansion panels (20 keys each, up to 2). Optional RVON-1 card adds RJ45 VoIP. Check: rack height (sources disagree, 1RU or 2RU), '
@@ -238,6 +244,7 @@ for code, name, extra in [
         ('PAM-32', 'PAM-32 32-key panel with headset (legacy)', '32 lever keys with alphanumeric displays, keypad and a front headset jack.'),
         ('EKP-32', 'EKP-32 32-key expansion panel (legacy)', 'Adds 32 lever keys with displays to a KP-32 family keypanel.')]:
     ports = KPREAR() if code != 'EKP-32' else [R('io', 'Other', 'Other', 1, 'Expansion link')]
+    if code == 'KP-32 CLD': ports.insert(2, F('io', 'USB', 'USB-A', 1, 'USB'))  # the USB-A socket between the mic and headset on the front
     RT(code.lower().replace('/', '-').replace(' ', '-'), code, name, 'KP-Series (legacy)', 'control', 2, ports,
        f'2RU full width (from the RTS drawing). {extra} Check: rear connectors (the drawing shows the front only).', DWF, DWFURL, verified=False)
 RT('arp-32', 'ARP-32', 'ARP-32 32-key router control panel (legacy)', 'KP-Series (legacy)', 'control', 2,
@@ -270,7 +277,8 @@ for code, name, extra in [('MCE-325', 'MCE-325 TW user station', 'Two channels (
                           ('MRT-327', 'MRT-327 TW user station', 'Channel 1-2 select, call, panel mic, speaker and mic on keys, volume, sidetone, '
                                                                     'dynamic-mic headset XLR.')]:
     RT(code.lower(), code, name, 'TW', 'audio', 1,
-       [F('io', AA, 'XLR4F', 1, 'Headset'), R('io', AA, 'XLR3', 2, 'TW line'), R('in', 'Power', 'IEC', 1, 'AC In')],
+       [F('io', AA, 'XLR4F', 1, 'Headset')] + ([F('io', AA, 'Other', 1, 'Carbon mic headset')] if code == 'MCE-325' else [])
+       + [R('io', AA, 'XLR3', 2, 'TW line'), R('in', 'Power', 'IEC', 1, 'AC In')],
        f'{HALF}. {extra} Check: rear connectors.', DWF, DWFURL, verified=False, w=6)
 RT('ps-15', 'PS-15', 'PS-15 TW intercom power supply', 'TW', 'power', 1,
    [R('io', AA, 'XLR3M', 2, 'TW line'), R('in', 'Power', 'IEC', 1, 'AC In')],
