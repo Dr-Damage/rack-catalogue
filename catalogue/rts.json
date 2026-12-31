@@ -14,7 +14,7 @@
   "verified": true,
   "source": "RTS ODIN technical data sheet (Rev 08, 2023)",
   "productUrl": "https://products.rtsintercoms.com/r/odin",
-  "notes": "1RU, 482.6 x 43.7 x 363.5 mm, 5.2 kg, 47 W. 16 to 128 licensed ports per frame, up to 8 frames (1024 ports). OMNEO (Dante) primary/secondary on RJ45 or optional SFP, 16 analog 4-wire RJ45, 2 partyline XLR, 4 inter-frame SFP, GPIO, BNC sync, 2 redundant load-sharing PSUs on locking IEC C14. Check: GPIO connector type.",
+  "notes": "1RU, 482.6 x 43.7 x 363.5 mm, 5.2 kg, 47 W. 16 to 128 licensed ports per frame, up to 8 frames (1024 ports). OMNEO (Dante) primary/secondary on RJ45 (J10) and SFP (J11), 16 analog 4-wire RJ45, 2 partyline XLR, 4 inter-frame SFP, PAP/LCP/GPIO16 RJ45 (RS-485 data only), GPIO on a terminal block (4 relays, 4 opto inputs), Control and RVON RJ45 (J8), BNC sync, 2 redundant load-sharing PSUs on locking IEC C14. The management RJ45 is on the front panel.",
   "portGroups": [
    {
     "face": "rear",
@@ -23,6 +23,14 @@
     "connector": "RJ45",
     "count": 2,
     "prefix": "OMNEO Pri/Sec"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "SFP",
+    "count": 2,
+    "prefix": "OMNEO SFP Pri/Sec"
    },
    {
     "face": "rear",
@@ -60,7 +68,7 @@
     "face": "rear",
     "dir": "io",
     "type": "Other",
-    "connector": "Other",
+    "connector": "Terminal block",
     "count": 1,
     "prefix": "GPIO (4 relay/4 opto)"
    },
@@ -74,6 +82,14 @@
    },
    {
     "face": "rear",
+    "dir": "io",
+    "type": "Ethernet",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "RVON"
+   },
+   {
+    "face": "front",
     "dir": "io",
     "type": "Ethernet",
     "connector": "RJ45",
@@ -113,7 +129,7 @@
   "verified": false,
   "source": "RTS KP-5032 product page and KP-Series brochure",
   "productUrl": "https://products.rtsintercoms.com/na/en/kp-5032",
-  "notes": "2RU (87.96 mm high, 98.5 mm deep), 32 lever keys with HD colour displays. OMNEO (Dante) IP plus analog matrix connection, aux 1/2 balanced inputs, rear headset and speaker, GPIO (SPDT relays, opto inputs) and RC standard, external DC supply. Headset 5-pin XLR (4-pin option). Up to 6 expansion panels. Check: rear connector counts and types (RTS lists features, not counts).",
+  "notes": "2RU (87.96 mm high, 98.5 mm deep), 32 lever keys with HD colour displays. OMNEO (Dante) IP plus analog matrix connection, aux 1/2 balanced inputs, rear headset and speaker, GPIO (SPDT relays, opto inputs) and RC standard, external DC supply. Headset 5-pin XLR (4-pin option). Up to 6 expansion panels. Rear, as RTS's rear panel picture labels it: J1 POWER (24 V DC, locking), J2 SPEAKER (2-pin terminal), J3/J4 AUX1/AUX2 (XLR3F), J5 HEADSET (XLR), J6 EXT MIC (rear panel mic, XLR3F), J7 LINE OUT/MIC OUT (XLR3M), J8 FRAME (RJ45 to the matrix, analog 4-wire and data), J9 EXP/LCP (RJ45 to expansion and level control panels), J10 GPIO (12-pin terminal block: 2 relays, 2 opto inputs), J11/J12 OMNEO Ethernet (RJ45), J13 OMNEO optical (SFP). Check: rear headset pin count (shown as 5-pin, like the front).",
   "portGroups": [
    {
     "face": "front",
@@ -142,6 +158,14 @@
    {
     "face": "rear",
     "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "SFP",
+    "count": 1,
+    "prefix": "OMNEO Optical"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
     "type": "Analog audio",
     "connector": "RJ45",
     "count": 1,
@@ -150,8 +174,16 @@
    {
     "face": "rear",
     "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "EXP/LCP"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
     "type": "Analog audio",
-    "connector": "Other",
+    "connector": "XLR5F",
     "count": 1,
     "prefix": "Headset (rear)"
    },
@@ -159,7 +191,23 @@
     "face": "rear",
     "dir": "in",
     "type": "Analog audio",
-    "connector": "Other",
+    "connector": "XLR3F",
+    "count": 1,
+    "prefix": "Ext Mic"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 1,
+    "prefix": "Line Out/Mic Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
     "count": 2,
     "prefix": "Aux In"
    },
@@ -167,7 +215,7 @@
     "face": "rear",
     "dir": "out",
     "type": "Analog audio",
-    "connector": "Other",
+    "connector": "Phoenix",
     "count": 1,
     "prefix": "Speaker Out"
    },
@@ -175,7 +223,7 @@
     "face": "rear",
     "dir": "io",
     "type": "Other",
-    "connector": "Other",
+    "connector": "Terminal block",
     "count": 1,
     "prefix": "GPIO/RC"
    },
@@ -204,7 +252,7 @@
   "verified": false,
   "source": "RTS KP-4016 product page and KP-Series brochure",
   "productUrl": "https://products.rtsintercoms.com/na/en/kp-4016",
-  "notes": "1RU (43.8 mm high, 98.5 mm deep), 16 lever keys with HD colour displays. OMNEO (Dante) IP plus analog matrix connection, aux 1/2 balanced inputs, rear headset and speaker, GPIO (SPDT relays, opto inputs) and RC standard, external DC supply. Headset 5-pin XLR (4-pin option). Up to 7 expansion panels. Check: rear connector counts and types (RTS lists features, not counts).",
+  "notes": "1RU (43.8 mm high, 98.5 mm deep), 16 lever keys with HD colour displays. OMNEO (Dante) IP plus analog matrix connection, aux 1/2 balanced inputs, rear headset and speaker, GPIO (SPDT relays, opto inputs) and RC standard, external DC supply. Headset 5-pin XLR (4-pin option). Up to 7 expansion panels. Rear, as RTS's rear panel picture labels it: J1 POWER (24 V DC, locking), J2 SPEAKER (2-pin terminal), J3/J4 AUX1/AUX2 (XLR3F), J5 HEADSET (XLR), J6 EXT MIC (rear panel mic, XLR3F), J7 LINE OUT/MIC OUT (XLR3M), J8 FRAME (RJ45 to the matrix, analog 4-wire and data), J9 EXP/LCP (RJ45 to expansion and level control panels), J10 GPIO (12-pin terminal block: 2 relays, 2 opto inputs), J11/J12 OMNEO Ethernet (RJ45), J13 OMNEO optical (SFP). Check: rear headset pin count (shown as 5-pin, like the front).",
   "portGroups": [
    {
     "face": "front",
@@ -233,6 +281,14 @@
    {
     "face": "rear",
     "dir": "io",
+    "type": "Dante/AES67",
+    "connector": "SFP",
+    "count": 1,
+    "prefix": "OMNEO Optical"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
     "type": "Analog audio",
     "connector": "RJ45",
     "count": 1,
@@ -241,8 +297,16 @@
    {
     "face": "rear",
     "dir": "io",
+    "type": "Other",
+    "connector": "RJ45",
+    "count": 1,
+    "prefix": "EXP/LCP"
+   },
+   {
+    "face": "rear",
+    "dir": "io",
     "type": "Analog audio",
-    "connector": "Other",
+    "connector": "XLR5F",
     "count": 1,
     "prefix": "Headset (rear)"
    },
@@ -250,7 +314,23 @@
     "face": "rear",
     "dir": "in",
     "type": "Analog audio",
-    "connector": "Other",
+    "connector": "XLR3F",
+    "count": 1,
+    "prefix": "Ext Mic"
+   },
+   {
+    "face": "rear",
+    "dir": "out",
+    "type": "Analog audio",
+    "connector": "XLR3M",
+    "count": 1,
+    "prefix": "Line Out/Mic Out"
+   },
+   {
+    "face": "rear",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "XLR3F",
     "count": 2,
     "prefix": "Aux In"
    },
@@ -258,7 +338,7 @@
     "face": "rear",
     "dir": "out",
     "type": "Analog audio",
-    "connector": "Other",
+    "connector": "Phoenix",
     "count": 1,
     "prefix": "Speaker Out"
    },
@@ -266,7 +346,7 @@
     "face": "rear",
     "dir": "io",
     "type": "Other",
-    "connector": "Other",
+    "connector": "Terminal block",
     "count": 1,
     "prefix": "GPIO/RC"
    },
@@ -657,6 +737,14 @@
     "prefix": "Headset"
    },
    {
+    "face": "front",
+    "dir": "in",
+    "type": "Analog audio",
+    "connector": "Other",
+    "count": 1,
+    "prefix": "Panel mic"
+   },
+   {
     "face": "rear",
     "dir": "io",
     "type": "Analog audio",
@@ -1032,6 +1120,14 @@
     "prefix": "Panel mic"
    },
    {
+    "face": "front",
+    "dir": "io",
+    "type": "USB",
+    "connector": "USB-A",
+    "count": 1,
+    "prefix": "USB"
+   },
+   {
     "face": "rear",
     "dir": "io",
     "type": "Analog audio",
@@ -1399,6 +1495,14 @@
     "connector": "XLR4F",
     "count": 1,
     "prefix": "Headset"
+   },
+   {
+    "face": "front",
+    "dir": "io",
+    "type": "Analog audio",
+    "connector": "Other",
+    "count": 1,
+    "prefix": "Carbon mic headset"
    },
    {
     "face": "rear",
